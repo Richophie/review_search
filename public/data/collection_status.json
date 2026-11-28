@@ -1,6 +1,6 @@
 {
   "as_of_date_kst": "2026-11-29",
-  "snapshot_records": 22245,
+  "snapshot_records": 22253,
   "target_records": 20000,
   "records_to_target": 0,
   "target_progress_pct": 100.0,
@@ -130,9 +130,9 @@
       "full_coverage_proven": false
     },
     "popomon": {
-      "retained_records": 85,
-      "seen_last_24h": 18,
-      "seen_last_48h": 30,
+      "retained_records": 91,
+      "seen_last_24h": 24,
+      "seen_last_48h": 36,
       "not_reverified_last_48h": 55,
       "full_coverage_proven": false
     },
@@ -158,9 +158,9 @@
       "full_coverage_proven": false
     },
     "revu": {
-      "retained_records": 90,
-      "seen_last_24h": 44,
-      "seen_last_48h": 71,
+      "retained_records": 92,
+      "seen_last_24h": 46,
+      "seen_last_48h": 73,
       "not_reverified_last_48h": 19,
       "full_coverage_proven": false
     },
@@ -203,26 +203,27 @@
     "mrblog": "2026-11-29T02:28:42.718310+09:00",
     "ohmyblog": "2026-11-28T18:15:18.762179+09:00",
     "openreview": "2026-11-29T02:28:42.718310+09:00",
-    "popomon": "2026-11-28T17:56:38.048865+09:00",
+    "popomon": "2026-11-29T05:58:57.277410+09:00",
     "realreview": "2026-11-29T05:30:51.456269+09:00",
     "reviewnote": "2026-11-29T02:28:42.718310+09:00",
     "reviewplace": "2026-11-29T02:28:42.718310+09:00",
-    "revu": "2026-11-28T17:56:38.048865+09:00",
+    "revu": "2026-11-29T05:58:57.277410+09:00",
     "ringble": "2026-11-29T02:28:42.718310+09:00",
     "storyn": "2026-11-29T02:28:42.718310+09:00",
     "tqueens": "2026-11-29T02:28:42.718310+09:00"
   },
   "media_counts": {
     "네이버클립": 4193,
-    "블로그": 10862,
+    "블로그": 10868,
     "쇼츠": 27,
+    "스레드": 1,
     "유튜브": 40,
-    "인스타그램": 4684,
+    "인스타그램": 4685,
     "틱톡": 8
   },
   "media_unknown": 3791,
-  "deadline_unknown": 71,
-  "images_present": 22201,
+  "deadline_unknown": 92,
+  "images_present": 22209,
   "images_missing": 44,
   "images_missing_sources": {
     "ohmyblog": 1,
@@ -359,8 +360,8 @@
       "deadline_unknown": 0
     },
     "popomon": {
-      "records": 85,
-      "images_present": 85,
+      "records": 91,
+      "images_present": 91,
       "images_missing": 0,
       "media_unknown": 8,
       "deadline_unknown": 0
@@ -387,11 +388,11 @@
       "deadline_unknown": 0
     },
     "revu": {
-      "records": 90,
-      "images_present": 47,
+      "records": 92,
+      "images_present": 49,
       "images_missing": 43,
       "media_unknown": 4,
-      "deadline_unknown": 19
+      "deadline_unknown": 40
     },
     "ringble": {
       "records": 114,
