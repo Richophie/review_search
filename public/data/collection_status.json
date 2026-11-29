@@ -7,8 +7,8 @@
   "platforms_with_records": 24,
   "source_scan_status": {
     "gangnammat": {
-      "last_scan_at": "2026-11-28T09:12:54.253569+00:00",
-      "verified_during_last_scan": 306,
+      "last_scan_at": "2026-11-29T09:08:24.790179+00:00",
+      "verified_during_last_scan": 273,
       "discovered_list_urls": 19,
       "scan_complete": false,
       "traversal_capped": false,
@@ -131,7 +131,7 @@
     },
     "popomon": {
       "retained_records": 97,
-      "seen_last_24h": 24,
+      "seen_last_24h": 18,
       "seen_last_48h": 36,
       "not_reverified_last_48h": 61,
       "full_coverage_proven": false
@@ -159,7 +159,7 @@
     },
     "revu": {
       "retained_records": 79,
-      "seen_last_24h": 44,
+      "seen_last_24h": 43,
       "seen_last_48h": 47,
       "not_reverified_last_48h": 32,
       "full_coverage_proven": false
@@ -196,7 +196,7 @@
     "dinnerqueen": "2026-11-29T16:08:03.312423+09:00",
     "fourblog": "2026-11-29T16:08:03.312423+09:00",
     "gaboja": "2026-11-29T16:08:03.312423+09:00",
-    "gangnammat": "2026-11-29T16:08:03.312423+09:00",
+    "gangnammat": "2026-11-29T18:07:28.876788+09:00",
     "huki": "2026-11-29T16:08:03.312423+09:00",
     "modan": "2026-11-29T16:59:58.593942+09:00",
     "modootogether": "2026-11-29T16:08:03.312423+09:00",
