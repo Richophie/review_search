@@ -62,8 +62,8 @@
     "dinnerqueen": {
       "retained_records": 9285,
       "seen_last_24h": 3150,
-      "seen_last_48h": 7460,
-      "not_reverified_last_48h": 1825,
+      "seen_last_48h": 6020,
+      "not_reverified_last_48h": 3265,
       "full_coverage_proven": false
     },
     "fourblog": {
@@ -111,8 +111,8 @@
     "mrblog": {
       "retained_records": 23,
       "seen_last_24h": 15,
-      "seen_last_48h": 22,
-      "not_reverified_last_48h": 1,
+      "seen_last_48h": 21,
+      "not_reverified_last_48h": 2,
       "full_coverage_proven": false
     },
     "ohmyblog": {
@@ -146,8 +146,8 @@
     "reviewnote": {
       "retained_records": 8006,
       "seen_last_24h": 1551,
-      "seen_last_48h": 1951,
-      "not_reverified_last_48h": 6055,
+      "seen_last_48h": 1896,
+      "not_reverified_last_48h": 6110,
       "full_coverage_proven": false
     },
     "reviewplace": {
