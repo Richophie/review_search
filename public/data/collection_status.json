@@ -19,7 +19,7 @@
   "source_observation_freshness": {
     "assaview": {
       "retained_records": 662,
-      "seen_last_24h": 458,
+      "seen_last_24h": 457,
       "seen_last_48h": 464,
       "not_reverified_last_48h": 198,
       "full_coverage_proven": false
@@ -33,7 +33,7 @@
     },
     "cherivu": {
       "retained_records": 206,
-      "seen_last_24h": 70,
+      "seen_last_24h": 57,
       "seen_last_48h": 98,
       "not_reverified_last_48h": 108,
       "full_coverage_proven": false
@@ -199,7 +199,7 @@
     "gangnammat": "2026-11-30T02:40:41.028199+09:00",
     "huki": "2026-11-30T02:40:41.028199+09:00",
     "modan": "2026-11-30T05:58:41.623224+09:00",
-    "modootogether": "2026-11-30T02:40:41.028199+09:00",
+    "modootogether": "2026-11-30T06:26:41.601788+09:00",
     "mrblog": "2026-11-30T02:40:41.028199+09:00",
     "ohmyblog": "2026-11-29T18:10:57.289570+09:00",
     "openreview": "2026-11-30T02:40:41.028199+09:00",
