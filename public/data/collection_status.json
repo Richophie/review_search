@@ -26,7 +26,7 @@
     },
     "bqueens": {
       "retained_records": 127,
-      "seen_last_24h": 120,
+      "seen_last_24h": 119,
       "seen_last_48h": 120,
       "not_reverified_last_48h": 7,
       "full_coverage_proven": false
@@ -61,7 +61,7 @@
     },
     "dinnerqueen": {
       "retained_records": 9075,
-      "seen_last_24h": 4651,
+      "seen_last_24h": 3210,
       "seen_last_48h": 7520,
       "not_reverified_last_48h": 1555,
       "full_coverage_proven": false
@@ -75,7 +75,7 @@
     },
     "gaboja": {
       "retained_records": 19,
-      "seen_last_24h": 16,
+      "seen_last_24h": 8,
       "seen_last_48h": 18,
       "not_reverified_last_48h": 1,
       "full_coverage_proven": false
@@ -96,7 +96,7 @@
     },
     "modan": {
       "retained_records": 49,
-      "seen_last_24h": 47,
+      "seen_last_24h": 41,
       "seen_last_48h": 48,
       "not_reverified_last_48h": 1,
       "full_coverage_proven": false
@@ -110,7 +110,7 @@
     },
     "mrblog": {
       "retained_records": 65,
-      "seen_last_24h": 39,
+      "seen_last_24h": 13,
       "seen_last_48h": 60,
       "not_reverified_last_48h": 5,
       "full_coverage_proven": false
@@ -152,7 +152,7 @@
     },
     "reviewplace": {
       "retained_records": 24,
-      "seen_last_24h": 22,
+      "seen_last_24h": 21,
       "seen_last_48h": 22,
       "not_reverified_last_48h": 2,
       "full_coverage_proven": false
@@ -166,7 +166,7 @@
     },
     "ringble": {
       "retained_records": 114,
-      "seen_last_24h": 36,
+      "seen_last_24h": 31,
       "seen_last_48h": 41,
       "not_reverified_last_48h": 73,
       "full_coverage_proven": false
@@ -180,7 +180,7 @@
     },
     "tqueens": {
       "retained_records": 96,
-      "seen_last_24h": 93,
+      "seen_last_24h": 84,
       "seen_last_48h": 93,
       "not_reverified_last_48h": 3,
       "full_coverage_proven": false
@@ -204,7 +204,7 @@
     "ohmyblog": "2026-11-29T06:12:44.431913+09:00",
     "openreview": "2026-11-29T16:08:03.312423+09:00",
     "popomon": "2026-11-29T05:58:57.277410+09:00",
-    "realreview": "2026-11-29T16:08:03.312423+09:00",
+    "realreview": "2026-11-29T16:54:18.838541+09:00",
     "reviewnote": "2026-11-29T16:08:03.312423+09:00",
     "reviewplace": "2026-11-29T16:08:03.312423+09:00",
     "revu": "2026-11-29T05:58:57.277410+09:00",
