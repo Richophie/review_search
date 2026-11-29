@@ -1,6 +1,6 @@
 {
   "as_of_date_kst": "2026-11-29",
-  "snapshot_records": 22277,
+  "snapshot_records": 22283,
   "target_records": 20000,
   "records_to_target": 0,
   "target_progress_pct": 100.0,
@@ -62,15 +62,15 @@
     "dinnerqueen": {
       "retained_records": 9075,
       "seen_last_24h": 3210,
-      "seen_last_48h": 7520,
-      "not_reverified_last_48h": 1555,
+      "seen_last_48h": 6091,
+      "not_reverified_last_48h": 2984,
       "full_coverage_proven": false
     },
     "fourblog": {
       "retained_records": 275,
       "seen_last_24h": 102,
-      "seen_last_48h": 108,
-      "not_reverified_last_48h": 167,
+      "seen_last_48h": 102,
+      "not_reverified_last_48h": 173,
       "full_coverage_proven": false
     },
     "gaboja": {
@@ -83,8 +83,8 @@
     "gangnammat": {
       "retained_records": 1185,
       "seen_last_24h": 306,
-      "seen_last_48h": 388,
-      "not_reverified_last_48h": 797,
+      "seen_last_48h": 364,
+      "not_reverified_last_48h": 821,
       "full_coverage_proven": false
     },
     "huki": {
@@ -111,8 +111,8 @@
     "mrblog": {
       "retained_records": 65,
       "seen_last_24h": 13,
-      "seen_last_48h": 60,
-      "not_reverified_last_48h": 5,
+      "seen_last_48h": 52,
+      "not_reverified_last_48h": 13,
       "full_coverage_proven": false
     },
     "ohmyblog": {
@@ -130,9 +130,9 @@
       "full_coverage_proven": false
     },
     "popomon": {
-      "retained_records": 91,
-      "seen_last_24h": 18,
-      "seen_last_48h": 30,
+      "retained_records": 97,
+      "seen_last_24h": 24,
+      "seen_last_48h": 36,
       "not_reverified_last_48h": 61,
       "full_coverage_proven": false
     },
@@ -146,8 +146,8 @@
     "reviewnote": {
       "retained_records": 8626,
       "seen_last_24h": 1533,
-      "seen_last_48h": 2091,
-      "not_reverified_last_48h": 6535,
+      "seen_last_48h": 2090,
+      "not_reverified_last_48h": 6536,
       "full_coverage_proven": false
     },
     "reviewplace": {
@@ -167,8 +167,8 @@
     "ringble": {
       "retained_records": 114,
       "seen_last_24h": 31,
-      "seen_last_48h": 41,
-      "not_reverified_last_48h": 73,
+      "seen_last_48h": 36,
+      "not_reverified_last_48h": 78,
       "full_coverage_proven": false
     },
     "storyn": {
@@ -203,27 +203,27 @@
     "mrblog": "2026-11-29T16:08:03.312423+09:00",
     "ohmyblog": "2026-11-29T06:12:44.431913+09:00",
     "openreview": "2026-11-29T16:08:03.312423+09:00",
-    "popomon": "2026-11-29T05:58:57.277410+09:00",
+    "popomon": "2026-11-29T17:50:34.537271+09:00",
     "realreview": "2026-11-29T16:54:18.838541+09:00",
     "reviewnote": "2026-11-29T16:08:03.312423+09:00",
     "reviewplace": "2026-11-29T16:08:03.312423+09:00",
-    "revu": "2026-11-29T05:58:57.277410+09:00",
+    "revu": "2026-11-29T17:50:34.537271+09:00",
     "ringble": "2026-11-29T16:08:03.312423+09:00",
     "storyn": "2026-11-29T16:08:03.312423+09:00",
     "tqueens": "2026-11-29T16:08:03.312423+09:00"
   },
   "media_counts": {
     "네이버클립": 4203,
-    "블로그": 10890,
+    "블로그": 10893,
     "쇼츠": 27,
     "스레드": 1,
     "유튜브": 40,
-    "인스타그램": 4684,
+    "인스타그램": 4686,
     "틱톡": 8
   },
-  "media_unknown": 3794,
-  "deadline_unknown": 78,
-  "images_present": 22233,
+  "media_unknown": 3795,
+  "deadline_unknown": 79,
+  "images_present": 22239,
   "images_missing": 44,
   "images_missing_sources": {
     "ohmyblog": 1,
@@ -238,7 +238,7 @@
     "modan": 49,
     "ohmyblog": 13,
     "openreview": 2,
-    "popomon": 8,
+    "popomon": 9,
     "realreview": 48,
     "reviewplace": 11,
     "revu": 4,
@@ -360,10 +360,10 @@
       "deadline_unknown": 0
     },
     "popomon": {
-      "records": 91,
-      "images_present": 91,
+      "records": 97,
+      "images_present": 97,
       "images_missing": 0,
-      "media_unknown": 8,
+      "media_unknown": 9,
       "deadline_unknown": 0
     },
     "realreview": {
@@ -392,7 +392,7 @@
       "images_present": 36,
       "images_missing": 43,
       "media_unknown": 4,
-      "deadline_unknown": 27
+      "deadline_unknown": 28
     },
     "ringble": {
       "records": 114,
