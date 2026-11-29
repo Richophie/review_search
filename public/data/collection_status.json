@@ -1,6 +1,6 @@
 {
   "as_of_date_kst": "2026-11-29",
-  "snapshot_records": 22260,
+  "snapshot_records": 22247,
   "target_records": 20000,
   "records_to_target": 0,
   "target_progress_pct": 100.0,
@@ -158,10 +158,10 @@
       "full_coverage_proven": false
     },
     "revu": {
-      "retained_records": 92,
+      "retained_records": 79,
       "seen_last_24h": 44,
       "seen_last_48h": 47,
-      "not_reverified_last_48h": 45,
+      "not_reverified_last_48h": 32,
       "full_coverage_proven": false
     },
     "ringble": {
@@ -214,16 +214,16 @@
   },
   "media_counts": {
     "네이버클립": 4193,
-    "블로그": 10876,
+    "블로그": 10865,
     "쇼츠": 27,
     "스레드": 1,
     "유튜브": 40,
-    "인스타그램": 4685,
+    "인스타그램": 4683,
     "틱톡": 8
   },
   "media_unknown": 3790,
-  "deadline_unknown": 91,
-  "images_present": 22216,
+  "deadline_unknown": 78,
+  "images_present": 22203,
   "images_missing": 44,
   "images_missing_sources": {
     "ohmyblog": 1,
@@ -388,11 +388,11 @@
       "deadline_unknown": 0
     },
     "revu": {
-      "records": 92,
-      "images_present": 49,
+      "records": 79,
+      "images_present": 36,
       "images_missing": 43,
       "media_unknown": 4,
-      "deadline_unknown": 40
+      "deadline_unknown": 27
     },
     "ringble": {
       "records": 114,
