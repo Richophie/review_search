@@ -20,8 +20,8 @@
     "assaview": {
       "retained_records": 662,
       "seen_last_24h": 457,
-      "seen_last_48h": 464,
-      "not_reverified_last_48h": 198,
+      "seen_last_48h": 459,
+      "not_reverified_last_48h": 203,
       "full_coverage_proven": false
     },
     "bqueens": {
@@ -34,8 +34,8 @@
     "cherivu": {
       "retained_records": 216,
       "seen_last_24h": 74,
-      "seen_last_48h": 111,
-      "not_reverified_last_48h": 105,
+      "seen_last_48h": 98,
+      "not_reverified_last_48h": 118,
       "full_coverage_proven": false
     },
     "cherrycook": {
@@ -132,8 +132,8 @@
     "popomon": {
       "retained_records": 98,
       "seen_last_24h": 18,
-      "seen_last_48h": 36,
-      "not_reverified_last_48h": 62,
+      "seen_last_48h": 30,
+      "not_reverified_last_48h": 68,
       "full_coverage_proven": false
     },
     "realreview": {
@@ -160,8 +160,8 @@
     "revu": {
       "retained_records": 57,
       "seen_last_24h": 43,
-      "seen_last_48h": 45,
-      "not_reverified_last_48h": 12,
+      "seen_last_48h": 44,
+      "not_reverified_last_48h": 13,
       "full_coverage_proven": false
     },
     "ringble": {
