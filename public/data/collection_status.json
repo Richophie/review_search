@@ -1,6 +1,6 @@
 {
   "as_of_date_kst": "2026-11-30",
-  "snapshot_records": 22068,
+  "snapshot_records": 22081,
   "target_records": 20000,
   "records_to_target": 0,
   "target_progress_pct": 100.0,
@@ -18,9 +18,9 @@
   },
   "source_observation_freshness": {
     "assaview": {
-      "retained_records": 667,
-      "seen_last_24h": 403,
-      "seen_last_48h": 463,
+      "retained_records": 680,
+      "seen_last_24h": 416,
+      "seen_last_48h": 476,
       "not_reverified_last_48h": 204,
       "full_coverage_proven": false
     },
@@ -145,9 +145,9 @@
     },
     "reviewnote": {
       "retained_records": 8093,
-      "seen_last_24h": 1638,
-      "seen_last_48h": 1983,
-      "not_reverified_last_48h": 6110,
+      "seen_last_24h": 182,
+      "seen_last_48h": 1638,
+      "not_reverified_last_48h": 6455,
       "full_coverage_proven": false
     },
     "reviewplace": {
@@ -187,7 +187,7 @@
     }
   },
   "source_last_observed": {
-    "assaview": "2026-11-30T16:56:37.338315+09:00",
+    "assaview": "2026-11-30T19:40:36.752133+09:00",
     "bqueens": "2026-11-30T16:56:37.338315+09:00",
     "cherivu": "2026-11-30T19:36:54.814025+09:00",
     "cherrycook": "2026-11-30T16:56:37.338315+09:00",
@@ -214,23 +214,23 @@
   },
   "media_counts": {
     "네이버클립": 4220,
-    "블로그": 10379,
+    "블로그": 10387,
     "쇼츠": 61,
     "스레드": 1,
     "유튜브": 73,
-    "인스타그램": 4682,
+    "인스타그램": 4685,
     "틱톡": 7
   },
-  "media_unknown": 3945,
+  "media_unknown": 3947,
   "deadline_unknown": 116,
-  "images_present": 22030,
+  "images_present": 22043,
   "images_missing": 38,
   "images_missing_sources": {
     "ohmyblog": 1,
     "revu": 37
   },
   "media_unknown_sources": {
-    "assaview": 82,
+    "assaview": 84,
     "bqueens": 66,
     "chvu": 4,
     "dinnerqueen": 3592,
@@ -248,10 +248,10 @@
   "duplicate_id_or_original_url_count": 0,
   "sources": {
     "assaview": {
-      "records": 667,
-      "images_present": 667,
+      "records": 680,
+      "images_present": 680,
       "images_missing": 0,
-      "media_unknown": 82,
+      "media_unknown": 84,
       "deadline_unknown": 0
     },
     "bqueens": {
