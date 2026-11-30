@@ -1,6 +1,6 @@
 {
   "as_of_date_kst": "2026-11-30",
-  "snapshot_records": 21739,
+  "snapshot_records": 21740,
   "target_records": 20000,
   "records_to_target": 0,
   "target_progress_pct": 100.0,
@@ -131,15 +131,15 @@
     },
     "popomon": {
       "retained_records": 98,
-      "seen_last_24h": 18,
+      "seen_last_24h": 12,
       "seen_last_48h": 30,
       "not_reverified_last_48h": 68,
       "full_coverage_proven": false
     },
     "realreview": {
-      "retained_records": 50,
-      "seen_last_24h": 50,
-      "seen_last_48h": 50,
+      "retained_records": 51,
+      "seen_last_24h": 51,
+      "seen_last_48h": 51,
       "not_reverified_last_48h": 0,
       "full_coverage_proven": false
     },
@@ -159,7 +159,7 @@
     },
     "revu": {
       "retained_records": 57,
-      "seen_last_24h": 43,
+      "seen_last_24h": 42,
       "seen_last_48h": 44,
       "not_reverified_last_48h": 13,
       "full_coverage_proven": false
@@ -204,7 +204,7 @@
     "ohmyblog": "2026-11-30T06:25:27.161917+09:00",
     "openreview": "2026-11-30T16:56:37.338315+09:00",
     "popomon": "2026-11-30T06:20:32.504503+09:00",
-    "realreview": "2026-11-30T16:56:37.338315+09:00",
+    "realreview": "2026-11-30T17:55:55.718545+09:00",
     "reviewnote": "2026-11-30T16:56:37.338315+09:00",
     "reviewplace": "2026-11-30T16:56:37.338315+09:00",
     "revu": "2026-11-30T06:20:32.504503+09:00",
@@ -221,9 +221,9 @@
     "인스타그램": 4662,
     "틱톡": 7
   },
-  "media_unknown": 3942,
-  "deadline_unknown": 96,
-  "images_present": 21713,
+  "media_unknown": 3943,
+  "deadline_unknown": 97,
+  "images_present": 21714,
   "images_missing": 26,
   "images_missing_sources": {
     "ohmyblog": 1,
@@ -239,7 +239,7 @@
     "ohmyblog": 12,
     "openreview": 2,
     "popomon": 10,
-    "realreview": 48,
+    "realreview": 49,
     "reviewplace": 6,
     "revu": 2,
     "tqueens": 69
@@ -367,11 +367,11 @@
       "deadline_unknown": 0
     },
     "realreview": {
-      "records": 50,
-      "images_present": 50,
+      "records": 51,
+      "images_present": 51,
       "images_missing": 0,
-      "media_unknown": 48,
-      "deadline_unknown": 49
+      "media_unknown": 49,
+      "deadline_unknown": 50
     },
     "reviewnote": {
       "records": 8093,
