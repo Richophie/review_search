@@ -67196,7 +67196,9 @@
 "region_text": "강원 강릉",
 "category": "기타",
 "campaign_type": "방문형",
-"channels": [],
+"channels": [
+"블로그"
+],
 "slots": 5,
 "applicants": 4,
 "apply_deadline": "2026-12-06",
@@ -67209,7 +67211,8 @@
 "competition_ratio": 0.8,
 "remaining_slots": 1,
 "dedupe_key": "강원강릉장미경양식강릉중앙시장점",
-"search_text": "장미경양식 강릉중앙시장점 ★ 치즈돈까스 1개 + 기본 돈까스 1개 ( 2인 기준 ) 강원 강릉 기타"
+"search_text": "장미경양식 강릉중앙시장점 ★ 치즈돈까스 1개 + 기본 돈까스 1개 ( 2인 기준 ) 강원 강릉 기타 블로그",
+"media_evidence": "dinnerqueen_detail:mandatory_blog_mission"
 },
 {
 "id": "dinnerqueen:1650495",
@@ -67254,7 +67257,9 @@
 "region_text": "서울 구로",
 "category": "식품",
 "campaign_type": "방문형",
-"channels": [],
+"channels": [
+"블로그"
+],
 "slots": 50,
 "applicants": 16,
 "apply_deadline": "2026-12-06",
@@ -67267,7 +67272,8 @@
 "competition_ratio": 0.32,
 "remaining_slots": 34,
 "dedupe_key": "서울구로부대찌개대사관구로디지털본점",
-"search_text": "부대찌개대사관 구로디지털본점 부대찌개2인 + 라면사리 + 음료 서울 구로 식품"
+"search_text": "부대찌개대사관 구로디지털본점 부대찌개2인 + 라면사리 + 음료 서울 구로 식품 블로그",
+"media_evidence": "dinnerqueen_detail:mandatory_blog_mission"
 },
 {
 "id": "dinnerqueen:1650499",
@@ -67282,7 +67288,9 @@
 "region_text": "부산 수영",
 "category": "기타",
 "campaign_type": "방문형",
-"channels": [],
+"channels": [
+"블로그"
+],
 "slots": 5,
 "applicants": 23,
 "apply_deadline": "2026-12-06",
@@ -67295,7 +67303,8 @@
 "competition_ratio": 4.6,
 "remaining_slots": 0,
 "dedupe_key": "부산수영부산댁광안리직영점",
-"search_text": "부산댁 광안리직영점 모듬 한판 (소) (550g) 부산 수영 기타"
+"search_text": "부산댁 광안리직영점 모듬 한판 (소) (550g) 부산 수영 기타 블로그",
+"media_evidence": "dinnerqueen_detail:mandatory_blog_mission"
 },
 {
 "id": "dinnerqueen:1650500",
@@ -70120,7 +70129,9 @@
 "region_text": "제주 제주시",
 "category": "숙박·여행",
 "campaign_type": "방문형",
-"channels": [],
+"channels": [
+"블로그"
+],
 "slots": 5,
 "applicants": 1,
 "apply_deadline": "2026-12-02",
@@ -70133,7 +70144,8 @@
 "competition_ratio": 0.2,
 "remaining_slots": 4,
 "dedupe_key": "제주제주시낯선단골게스트하우스",
-"search_text": "낯선단골 게스트하우스 낯선단골 도미토리 1박 숙박제공 제주 제주시 숙박·여행"
+"search_text": "낯선단골 게스트하우스 낯선단골 도미토리 1박 숙박제공 제주 제주시 숙박·여행 블로그",
+"media_evidence": "dinnerqueen_detail:mandatory_blog_mission"
 },
 {
 "id": "dinnerqueen:1658475",
