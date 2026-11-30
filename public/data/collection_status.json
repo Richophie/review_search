@@ -1,6 +1,6 @@
 {
   "as_of_date_kst": "2026-11-30",
-  "snapshot_records": 22081,
+  "snapshot_records": 22988,
   "target_records": 20000,
   "records_to_target": 0,
   "target_progress_pct": 100.0,
@@ -144,9 +144,9 @@
       "full_coverage_proven": false
     },
     "reviewnote": {
-      "retained_records": 8093,
-      "seen_last_24h": 182,
-      "seen_last_48h": 1638,
+      "retained_records": 9000,
+      "seen_last_24h": 1518,
+      "seen_last_48h": 2545,
       "not_reverified_last_48h": 6455,
       "full_coverage_proven": false
     },
@@ -205,7 +205,7 @@
     "openreview": "2026-11-30T16:56:37.338315+09:00",
     "popomon": "2026-11-30T18:55:03.977305+09:00",
     "realreview": "2026-11-30T17:55:55.718545+09:00",
-    "reviewnote": "2026-11-30T16:56:37.338315+09:00",
+    "reviewnote": "2026-11-30T20:53:13.331119+09:00",
     "reviewplace": "2026-11-30T16:56:37.338315+09:00",
     "revu": "2026-11-30T18:55:03.977305+09:00",
     "ringble": "2026-11-30T16:56:37.338315+09:00",
@@ -213,17 +213,17 @@
     "tqueens": "2026-11-30T16:56:37.338315+09:00"
   },
   "media_counts": {
-    "네이버클립": 4220,
-    "블로그": 10387,
-    "쇼츠": 61,
+    "네이버클립": 4334,
+    "블로그": 11159,
+    "쇼츠": 62,
     "스레드": 1,
-    "유튜브": 73,
-    "인스타그램": 4685,
+    "유튜브": 75,
+    "인스타그램": 4817,
     "틱톡": 7
   },
   "media_unknown": 3947,
   "deadline_unknown": 116,
-  "images_present": 22043,
+  "images_present": 22950,
   "images_missing": 38,
   "images_missing_sources": {
     "ohmyblog": 1,
@@ -374,8 +374,8 @@
       "deadline_unknown": 50
     },
     "reviewnote": {
-      "records": 8093,
-      "images_present": 8093,
+      "records": 9000,
+      "images_present": 9000,
       "images_missing": 0,
       "media_unknown": 0,
       "deadline_unknown": 0
