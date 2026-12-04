@@ -1,9 +1,9 @@
 {
   "as_of_date_kst": "2026-12-04",
-  "snapshot_records": 17042,
+  "snapshot_records": 18276,
   "target_records": 20000,
-  "records_to_target": 2958,
-  "target_progress_pct": 85.21,
+  "records_to_target": 1724,
+  "target_progress_pct": 91.38,
   "platforms_with_records": 24,
   "source_scan_status": {
     "gangnammat": {
@@ -144,9 +144,9 @@
       "full_coverage_proven": false
     },
     "reviewnote": {
-      "retained_records": 9267,
-      "seen_last_24h": 96,
-      "seen_last_48h": 2446,
+      "retained_records": 10501,
+      "seen_last_24h": 1945,
+      "seen_last_48h": 3680,
       "not_reverified_last_48h": 6821,
       "full_coverage_proven": false
     },
@@ -205,7 +205,7 @@
     "openreview": "2026-12-04T09:56:29.788351+09:00",
     "popomon": "2026-12-04T00:55:16.357636+09:00",
     "realreview": "2026-12-04T09:56:29.788351+09:00",
-    "reviewnote": "2026-12-04T09:56:29.788351+09:00",
+    "reviewnote": "2026-12-04T12:22:18.530214+09:00",
     "reviewplace": "2026-12-04T09:56:29.788351+09:00",
     "revu": "2026-12-04T00:55:16.357636+09:00",
     "ringble": "2026-12-04T09:56:29.788351+09:00",
@@ -213,17 +213,17 @@
     "tqueens": "2026-12-04T09:56:29.788351+09:00"
   },
   "media_counts": {
-    "네이버클립": 2953,
-    "블로그": 9941,
+    "네이버클립": 3113,
+    "블로그": 10978,
     "쇼츠": 60,
     "스레드": 1,
-    "유튜브": 70,
-    "인스타그램": 3972,
-    "틱톡": 7
+    "유튜브": 72,
+    "인스타그램": 4166,
+    "틱톡": 8
   },
   "media_unknown": 1498,
   "deadline_unknown": 97,
-  "images_present": 16999,
+  "images_present": 18233,
   "images_missing": 43,
   "images_missing_sources": {
     "revu": 43
@@ -372,8 +372,8 @@
       "deadline_unknown": 48
     },
     "reviewnote": {
-      "records": 9267,
-      "images_present": 9267,
+      "records": 10501,
+      "images_present": 10501,
       "images_missing": 0,
       "media_unknown": 0,
       "deadline_unknown": 0
