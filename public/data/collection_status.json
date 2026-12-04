@@ -1,9 +1,9 @@
 {
   "as_of_date_kst": "2026-12-04",
-  "snapshot_records": 18276,
+  "snapshot_records": 18282,
   "target_records": 20000,
-  "records_to_target": 1724,
-  "target_progress_pct": 91.38,
+  "records_to_target": 1718,
+  "target_progress_pct": 91.41,
   "platforms_with_records": 24,
   "source_scan_status": {
     "gangnammat": {
@@ -95,10 +95,10 @@
       "full_coverage_proven": false
     },
     "modan": {
-      "retained_records": 41,
-      "seen_last_24h": 30,
-      "seen_last_48h": 35,
-      "not_reverified_last_48h": 6,
+      "retained_records": 47,
+      "seen_last_24h": 44,
+      "seen_last_48h": 45,
+      "not_reverified_last_48h": 2,
       "full_coverage_proven": false
     },
     "modootogether": {
@@ -198,7 +198,7 @@
     "gaboja": "2026-12-04T09:56:29.788351+09:00",
     "gangnammat": "2026-12-04T09:56:29.788351+09:00",
     "huki": "2026-12-04T09:56:29.788351+09:00",
-    "modan": "2026-12-04T09:56:29.788351+09:00",
+    "modan": "2026-12-04T22:29:12.227789+09:00",
     "modootogether": "2026-12-04T09:56:29.788351+09:00",
     "mrblog": "2026-12-04T09:56:29.788351+09:00",
     "ohmyblog": "2026-11-30T19:22:11.629248+09:00",
@@ -214,16 +214,16 @@
   },
   "media_counts": {
     "네이버클립": 3112,
-    "블로그": 10957,
+    "블로그": 10958,
     "쇼츠": 60,
     "스레드": 1,
     "유튜브": 72,
     "인스타그램": 4164,
     "틱톡": 8
   },
-  "media_unknown": 1522,
+  "media_unknown": 1527,
   "deadline_unknown": 98,
-  "images_present": 18234,
+  "images_present": 18240,
   "images_missing": 42,
   "images_missing_sources": {
     "revu": 42
@@ -234,7 +234,7 @@
     "chvu": 3,
     "dinnerqueen": 1206,
     "fourblog": 2,
-    "modan": 39,
+    "modan": 44,
     "popomon": 8,
     "realreview": 71,
     "reviewplace": 6,
@@ -323,10 +323,10 @@
       "deadline_unknown": 0
     },
     "modan": {
-      "records": 41,
-      "images_present": 41,
+      "records": 47,
+      "images_present": 47,
       "images_missing": 0,
-      "media_unknown": 39,
+      "media_unknown": 44,
       "deadline_unknown": 0
     },
     "modootogether": {
