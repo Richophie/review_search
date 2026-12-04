@@ -1,9 +1,9 @@
 {
   "as_of_date_kst": "2026-12-05",
-  "snapshot_records": 18132,
+  "snapshot_records": 18124,
   "target_records": 20000,
-  "records_to_target": 1868,
-  "target_progress_pct": 90.66,
+  "records_to_target": 1876,
+  "target_progress_pct": 90.62,
   "platforms_with_records": 24,
   "source_scan_status": {
     "gangnammat": {
@@ -20,15 +20,15 @@
     "assaview": {
       "retained_records": 335,
       "seen_last_24h": 308,
-      "seen_last_48h": 318,
-      "not_reverified_last_48h": 17,
+      "seen_last_48h": 309,
+      "not_reverified_last_48h": 26,
       "full_coverage_proven": false
     },
     "bqueens": {
       "retained_records": 136,
       "seen_last_24h": 130,
-      "seen_last_48h": 133,
-      "not_reverified_last_48h": 3,
+      "seen_last_48h": 130,
+      "not_reverified_last_48h": 6,
       "full_coverage_proven": false
     },
     "cherivu": {
@@ -55,22 +55,22 @@
     "cometoplay": {
       "retained_records": 81,
       "seen_last_24h": 45,
-      "seen_last_48h": 53,
-      "not_reverified_last_48h": 28,
+      "seen_last_48h": 45,
+      "not_reverified_last_48h": 36,
       "full_coverage_proven": false
     },
     "dinnerqueen": {
       "retained_records": 5966,
       "seen_last_24h": 3235,
-      "seen_last_48h": 5034,
-      "not_reverified_last_48h": 932,
+      "seen_last_48h": 3235,
+      "not_reverified_last_48h": 2731,
       "full_coverage_proven": false
     },
     "fourblog": {
       "retained_records": 193,
       "seen_last_24h": 92,
-      "seen_last_48h": 114,
-      "not_reverified_last_48h": 79,
+      "seen_last_48h": 92,
+      "not_reverified_last_48h": 101,
       "full_coverage_proven": false
     },
     "gaboja": {
@@ -111,8 +111,8 @@
     "mrblog": {
       "retained_records": 50,
       "seen_last_24h": 47,
-      "seen_last_48h": 50,
-      "not_reverified_last_48h": 0,
+      "seen_last_48h": 47,
+      "not_reverified_last_48h": 3,
       "full_coverage_proven": false
     },
     "ohmyblog": {
@@ -137,17 +137,17 @@
       "full_coverage_proven": false
     },
     "realreview": {
-      "retained_records": 74,
+      "retained_records": 66,
       "seen_last_24h": 66,
-      "seen_last_48h": 74,
+      "seen_last_48h": 66,
       "not_reverified_last_48h": 0,
       "full_coverage_proven": false
     },
     "reviewnote": {
       "retained_records": 9343,
       "seen_last_24h": 2021,
-      "seen_last_48h": 3707,
-      "not_reverified_last_48h": 5636,
+      "seen_last_48h": 3702,
+      "not_reverified_last_48h": 5641,
       "full_coverage_proven": false
     },
     "reviewplace": {
@@ -167,15 +167,15 @@
     "ringble": {
       "retained_records": 109,
       "seen_last_24h": 38,
-      "seen_last_48h": 58,
-      "not_reverified_last_48h": 51,
+      "seen_last_48h": 38,
+      "not_reverified_last_48h": 71,
       "full_coverage_proven": false
     },
     "storyn": {
       "retained_records": 15,
       "seen_last_24h": 14,
-      "seen_last_48h": 15,
-      "not_reverified_last_48h": 0,
+      "seen_last_48h": 14,
+      "not_reverified_last_48h": 1,
       "full_coverage_proven": false
     },
     "tqueens": {
@@ -199,7 +199,7 @@
     "gangnammat": "2026-12-05T02:52:42.545874+09:00",
     "huki": "2026-12-04T09:56:29.788351+09:00",
     "modan": "2026-12-05T02:52:42.545874+09:00",
-    "modootogether": "2026-12-05T02:52:42.545874+09:00",
+    "modootogether": "2026-12-05T06:38:09.759921+09:00",
     "mrblog": "2026-12-05T02:52:42.545874+09:00",
     "ohmyblog": "2026-11-30T19:22:11.629248+09:00",
     "openreview": "2026-12-05T02:52:42.545874+09:00",
@@ -221,9 +221,9 @@
     "인스타그램": 4216,
     "틱톡": 4
   },
-  "media_unknown": 2169,
-  "deadline_unknown": 99,
-  "images_present": 18078,
+  "media_unknown": 2161,
+  "deadline_unknown": 91,
+  "images_present": 18070,
   "images_missing": 54,
   "images_missing_sources": {
     "revu": 54
@@ -237,7 +237,7 @@
     "modan": 42,
     "openreview": 1,
     "popomon": 6,
-    "realreview": 71,
+    "realreview": 63,
     "reviewplace": 8,
     "revu": 3,
     "ringble": 3,
@@ -366,11 +366,11 @@
       "deadline_unknown": 0
     },
     "realreview": {
-      "records": 74,
-      "images_present": 74,
+      "records": 66,
+      "images_present": 66,
       "images_missing": 0,
-      "media_unknown": 71,
-      "deadline_unknown": 74
+      "media_unknown": 63,
+      "deadline_unknown": 66
     },
     "reviewnote": {
       "records": 9343,
