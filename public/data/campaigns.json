@@ -38855,7 +38855,9 @@
 "region_text": "경기 용인",
 "category": "맛집",
 "campaign_type": "방문형",
-"channels": [],
+"channels": [
+"블로그"
+],
 "slots": 5,
 "applicants": 2,
 "apply_deadline": "2026-12-13",
@@ -38868,7 +38870,8 @@
 "competition_ratio": 0.4,
 "remaining_slots": 3,
 "dedupe_key": "경기용인달래해장죽전보정점",
-"search_text": "달래해장 죽전보정점 식사권 4만원 제공 ( 곱창전골 주문 시 식사권 5만원 제공 / 해장전골 주문 시 식사권 4만원 5천 제공 ) 경기 용인 맛집"
+"search_text": "달래해장 죽전보정점 식사권 4만원 제공 ( 곱창전골 주문 시 식사권 5만원 제공 / 해장전골 주문 시 식사권 4만원 5천 제공 ) 경기 용인 맛집 블로그",
+"media_evidence": "dinnerqueen_detail:mandatory_blog_mission"
 },
 {
 "id": "dinnerqueen:1637505",
@@ -38883,7 +38886,9 @@
 "region_text": "서울 중구",
 "category": "맛집",
 "campaign_type": "방문형",
-"channels": [],
+"channels": [
+"블로그"
+],
 "slots": 4,
 "applicants": 2,
 "apply_deadline": "2026-12-13",
@@ -38896,7 +38901,8 @@
 "competition_ratio": 0.5,
 "remaining_slots": 2,
 "dedupe_key": "서울중구일미옥숯불구이",
-"search_text": "일미옥숯불구이 식사권 3만 5천원 제공 서울 중구 맛집"
+"search_text": "일미옥숯불구이 식사권 3만 5천원 제공 서울 중구 맛집 블로그",
+"media_evidence": "dinnerqueen_detail:mandatory_blog_mission"
 },
 {
 "id": "dinnerqueen:1648742",

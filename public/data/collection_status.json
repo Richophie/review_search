@@ -214,14 +214,14 @@
   },
   "media_counts": {
     "네이버클립": 3160,
-    "블로그": 9912,
+    "블로그": 9914,
     "쇼츠": 57,
     "스레드": 1,
     "유튜브": 70,
     "인스타그램": 4216,
     "틱톡": 4
   },
-  "media_unknown": 2161,
+  "media_unknown": 2159,
   "deadline_unknown": 94,
   "images_present": 18080,
   "images_missing": 54,
@@ -232,7 +232,7 @@
     "assaview": 35,
     "bqueens": 62,
     "chvu": 3,
-    "dinnerqueen": 1846,
+    "dinnerqueen": 1844,
     "fourblog": 1,
     "modan": 42,
     "openreview": 1,
@@ -292,7 +292,7 @@
       "records": 5966,
       "images_present": 5966,
       "images_missing": 0,
-      "media_unknown": 1846,
+      "media_unknown": 1844,
       "deadline_unknown": 0
     },
     "fourblog": {
