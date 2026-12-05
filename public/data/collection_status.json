@@ -1,14 +1,14 @@
 {
   "as_of_date_kst": "2026-12-05",
-  "snapshot_records": 18733,
+  "snapshot_records": 18964,
   "target_records": 20000,
-  "records_to_target": 1267,
-  "target_progress_pct": 93.67,
+  "records_to_target": 1036,
+  "target_progress_pct": 94.82,
   "platforms_with_records": 24,
   "source_scan_status": {
     "gangnammat": {
-      "last_scan_at": "2026-12-02T23:08:22.578518+00:00",
-      "verified_during_last_scan": 264,
+      "last_scan_at": "2026-12-05T09:35:16.845496+00:00",
+      "verified_during_last_scan": 306,
       "discovered_list_urls": 19,
       "scan_complete": false,
       "traversal_capped": false,
@@ -81,10 +81,10 @@
       "full_coverage_proven": false
     },
     "gangnammat": {
-      "retained_records": 679,
-      "seen_last_24h": 28,
-      "seen_last_48h": 54,
-      "not_reverified_last_48h": 625,
+      "retained_records": 910,
+      "seen_last_24h": 306,
+      "seen_last_48h": 331,
+      "not_reverified_last_48h": 579,
       "full_coverage_proven": false
     },
     "huki": {
@@ -196,7 +196,7 @@
     "dinnerqueen": "2026-12-05T16:28:03.561482+09:00",
     "fourblog": "2026-12-05T16:28:03.561482+09:00",
     "gaboja": "2026-12-05T16:28:03.561482+09:00",
-    "gangnammat": "2026-12-05T16:28:03.561482+09:00",
+    "gangnammat": "2026-12-05T18:34:22.345778+09:00",
     "huki": "2026-12-05T16:28:03.561482+09:00",
     "modan": "2026-12-05T17:30:45.345469+09:00",
     "modootogether": "2026-12-05T16:28:03.561482+09:00",
@@ -213,8 +213,8 @@
     "tqueens": "2026-12-05T16:28:03.561482+09:00"
   },
   "media_counts": {
-    "네이버클립": 3515,
-    "블로그": 10025,
+    "네이버클립": 3524,
+    "블로그": 10247,
     "쇼츠": 57,
     "스레드": 1,
     "유튜브": 71,
@@ -223,7 +223,7 @@
   },
   "media_unknown": 2295,
   "deadline_unknown": 94,
-  "images_present": 18679,
+  "images_present": 18910,
   "images_missing": 54,
   "images_missing_sources": {
     "revu": 54
@@ -310,8 +310,8 @@
       "deadline_unknown": 0
     },
     "gangnammat": {
-      "records": 679,
-      "images_present": 679,
+      "records": 910,
+      "images_present": 910,
       "images_missing": 0,
       "media_unknown": 0,
       "deadline_unknown": 0
