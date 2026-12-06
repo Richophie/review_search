@@ -1,9 +1,9 @@
 {
   "as_of_date_kst": "2026-12-06",
-  "snapshot_records": 19470,
+  "snapshot_records": 19476,
   "target_records": 20000,
-  "records_to_target": 530,
-  "target_progress_pct": 97.35,
+  "records_to_target": 524,
+  "target_progress_pct": 97.38,
   "platforms_with_records": 24,
   "source_scan_status": {
     "gangnammat": {
@@ -130,9 +130,9 @@
       "full_coverage_proven": false
     },
     "popomon": {
-      "retained_records": 64,
-      "seen_last_24h": 18,
-      "seen_last_48h": 24,
+      "retained_records": 70,
+      "seen_last_24h": 24,
+      "seen_last_48h": 30,
       "not_reverified_last_48h": 40,
       "full_coverage_proven": false
     },
@@ -203,27 +203,27 @@
     "mrblog": "2026-12-06T16:15:10.019905+09:00",
     "ohmyblog": "2026-11-30T19:22:11.629248+09:00",
     "openreview": "2026-12-06T16:15:10.019905+09:00",
-    "popomon": "2026-12-06T06:19:32.872291+09:00",
+    "popomon": "2026-12-06T17:55:58.561012+09:00",
     "realreview": "2026-12-06T17:04:05.368250+09:00",
     "reviewnote": "2026-12-06T16:15:10.019905+09:00",
     "reviewplace": "2026-12-06T16:15:10.019905+09:00",
-    "revu": "2026-12-06T06:19:32.872291+09:00",
+    "revu": "2026-12-06T17:55:58.561012+09:00",
     "ringble": "2026-12-06T16:15:10.019905+09:00",
     "storyn": "2026-12-06T16:15:10.019905+09:00",
     "tqueens": "2026-12-06T16:15:10.019905+09:00"
   },
   "media_counts": {
     "네이버클립": 3573,
-    "블로그": 9922,
+    "블로그": 9926,
     "쇼츠": 53,
     "스레드": 1,
     "유튜브": 65,
-    "인스타그램": 4462,
+    "인스타그램": 4463,
     "틱톡": 4
   },
-  "media_unknown": 2742,
+  "media_unknown": 2743,
   "deadline_unknown": 100,
-  "images_present": 19416,
+  "images_present": 19422,
   "images_missing": 54,
   "images_missing_sources": {
     "revu": 54
@@ -236,7 +236,7 @@
     "fourblog": 1,
     "modan": 47,
     "openreview": 1,
-    "popomon": 6,
+    "popomon": 7,
     "realreview": 63,
     "reviewplace": 9,
     "revu": 2,
@@ -359,10 +359,10 @@
       "deadline_unknown": 0
     },
     "popomon": {
-      "records": 64,
-      "images_present": 64,
+      "records": 70,
+      "images_present": 70,
       "images_missing": 0,
-      "media_unknown": 6,
+      "media_unknown": 7,
       "deadline_unknown": 0
     },
     "realreview": {
