@@ -33,7 +33,7 @@
     },
     "cherivu": {
       "retained_records": 199,
-      "seen_last_24h": 82,
+      "seen_last_24h": 71,
       "seen_last_48h": 110,
       "not_reverified_last_48h": 89,
       "full_coverage_proven": false
@@ -187,7 +187,7 @@
     }
   },
   "source_last_observed": {
-    "assaview": "2026-12-07T02:47:07.915329+09:00",
+    "assaview": "2026-12-07T06:31:58.762458+09:00",
     "bqueens": "2026-12-07T02:47:07.915329+09:00",
     "cherivu": "2026-12-07T06:30:04.231072+09:00",
     "cherrycook": "2026-12-07T02:47:07.915329+09:00",
