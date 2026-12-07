@@ -96,9 +96,9 @@
     },
     "modan": {
       "retained_records": 46,
-      "seen_last_24h": 30,
-      "seen_last_48h": 44,
-      "not_reverified_last_48h": 2,
+      "seen_last_24h": 41,
+      "seen_last_48h": 45,
+      "not_reverified_last_48h": 1,
       "full_coverage_proven": false
     },
     "modootogether": {
@@ -131,7 +131,7 @@
     },
     "popomon": {
       "retained_records": 63,
-      "seen_last_24h": 18,
+      "seen_last_24h": 12,
       "seen_last_48h": 29,
       "not_reverified_last_48h": 34,
       "full_coverage_proven": false
@@ -159,7 +159,7 @@
     },
     "revu": {
       "retained_records": 69,
-      "seen_last_24h": 45,
+      "seen_last_24h": 42,
       "seen_last_48h": 47,
       "not_reverified_last_48h": 22,
       "full_coverage_proven": false
@@ -198,7 +198,7 @@
     "gaboja": "2026-12-07T16:49:43.553396+09:00",
     "gangnammat": "2026-12-07T16:49:43.553396+09:00",
     "huki": "2026-12-07T16:49:43.553396+09:00",
-    "modan": "2026-12-07T16:49:43.553396+09:00",
+    "modan": "2026-12-07T18:04:32.585262+09:00",
     "modootogether": "2026-12-07T16:49:43.553396+09:00",
     "mrblog": "2026-12-07T16:49:43.553396+09:00",
     "ohmyblog": "2026-11-30T19:22:11.629248+09:00",
