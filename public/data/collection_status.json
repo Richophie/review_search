@@ -1,9 +1,9 @@
 {
   "as_of_date_kst": "2026-12-07",
-  "snapshot_records": 19721,
+  "snapshot_records": 19753,
   "target_records": 20000,
-  "records_to_target": 279,
-  "target_progress_pct": 98.61,
+  "records_to_target": 247,
+  "target_progress_pct": 98.77,
   "platforms_with_records": 24,
   "source_scan_status": {
     "gangnammat": {
@@ -32,10 +32,10 @@
       "full_coverage_proven": false
     },
     "cherivu": {
-      "retained_records": 196,
-      "seen_last_24h": 71,
-      "seen_last_48h": 95,
-      "not_reverified_last_48h": 101,
+      "retained_records": 193,
+      "seen_last_24h": 57,
+      "seen_last_48h": 82,
+      "not_reverified_last_48h": 111,
       "full_coverage_proven": false
     },
     "cherrycook": {
@@ -82,9 +82,9 @@
     },
     "gangnammat": {
       "retained_records": 710,
-      "seen_last_24h": 317,
-      "seen_last_48h": 332,
-      "not_reverified_last_48h": 378,
+      "seen_last_24h": 54,
+      "seen_last_48h": 317,
+      "not_reverified_last_48h": 393,
       "full_coverage_proven": false
     },
     "huki": {
@@ -130,10 +130,10 @@
       "full_coverage_proven": false
     },
     "popomon": {
-      "retained_records": 63,
-      "seen_last_24h": 12,
+      "retained_records": 69,
+      "seen_last_24h": 18,
       "seen_last_48h": 29,
-      "not_reverified_last_48h": 34,
+      "not_reverified_last_48h": 40,
       "full_coverage_proven": false
     },
     "realreview": {
@@ -158,10 +158,10 @@
       "full_coverage_proven": false
     },
     "revu": {
-      "retained_records": 69,
-      "seen_last_24h": 42,
-      "seen_last_48h": 47,
-      "not_reverified_last_48h": 22,
+      "retained_records": 98,
+      "seen_last_24h": 72,
+      "seen_last_48h": 75,
+      "not_reverified_last_48h": 23,
       "full_coverage_proven": false
     },
     "ringble": {
@@ -203,29 +203,29 @@
     "mrblog": "2026-12-07T16:49:43.553396+09:00",
     "ohmyblog": "2026-11-30T19:22:11.629248+09:00",
     "openreview": "2026-12-07T16:49:43.553396+09:00",
-    "popomon": "2026-12-07T06:20:44.316125+09:00",
+    "popomon": "2026-12-07T18:53:53.705551+09:00",
     "realreview": "2026-12-07T17:51:22.209370+09:00",
     "reviewnote": "2026-12-07T16:49:43.553396+09:00",
     "reviewplace": "2026-12-07T16:49:43.553396+09:00",
-    "revu": "2026-12-07T06:20:44.316125+09:00",
+    "revu": "2026-12-07T18:53:53.705551+09:00",
     "ringble": "2026-12-07T16:49:43.553396+09:00",
     "storyn": "2026-12-07T16:49:43.553396+09:00",
     "tqueens": "2026-12-07T16:49:43.553396+09:00"
   },
   "media_counts": {
-    "네이버클립": 3958,
-    "블로그": 8964,
+    "네이버클립": 3959,
+    "블로그": 8976,
     "쇼츠": 51,
     "유튜브": 65,
-    "인스타그램": 4294,
+    "인스타그램": 4310,
     "틱톡": 4
   },
-  "media_unknown": 3636,
-  "deadline_unknown": 155,
-  "images_present": 19688,
-  "images_missing": 33,
+  "media_unknown": 3639,
+  "deadline_unknown": 167,
+  "images_present": 19708,
+  "images_missing": 45,
   "images_missing_sources": {
-    "revu": 33
+    "revu": 45
   },
   "media_unknown_sources": {
     "assaview": 34,
@@ -237,7 +237,7 @@
     "popomon": 7,
     "realreview": 65,
     "reviewplace": 11,
-    "revu": 2,
+    "revu": 5,
     "ringble": 3,
     "storyn": 2,
     "tqueens": 80
@@ -260,11 +260,11 @@
       "deadline_unknown": 0
     },
     "cherivu": {
-      "records": 196,
-      "images_present": 196,
+      "records": 193,
+      "images_present": 193,
       "images_missing": 0,
       "media_unknown": 0,
-      "deadline_unknown": 43
+      "deadline_unknown": 40
     },
     "cherrycook": {
       "records": 20,
@@ -358,8 +358,8 @@
       "deadline_unknown": 0
     },
     "popomon": {
-      "records": 63,
-      "images_present": 63,
+      "records": 69,
+      "images_present": 69,
       "images_missing": 0,
       "media_unknown": 7,
       "deadline_unknown": 0
@@ -386,11 +386,11 @@
       "deadline_unknown": 0
     },
     "revu": {
-      "records": 69,
-      "images_present": 36,
-      "images_missing": 33,
-      "media_unknown": 2,
-      "deadline_unknown": 34
+      "records": 98,
+      "images_present": 53,
+      "images_missing": 45,
+      "media_unknown": 5,
+      "deadline_unknown": 49
     },
     "ringble": {
       "records": 105,
