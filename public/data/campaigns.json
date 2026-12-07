@@ -268328,7 +268328,9 @@
 "region_text": "서울 종로",
 "category": "기타",
 "campaign_type": "방문형",
-"channels": [],
+"channels": [
+"블로그"
+],
 "slots": 2,
 "applicants": 31,
 "apply_deadline": "2026-12-09",
@@ -268341,7 +268343,8 @@
 "competition_ratio": 15.5,
 "remaining_slots": 0,
 "dedupe_key": "서울종로달의뒷편",
-"search_text": "달의뒷편 점심 : 정식 2인분 제공 / 자유롭게 주문 가능 서울 종로 기타"
+"search_text": "달의뒷편 점심 : 정식 2인분 제공 / 자유롭게 주문 가능 서울 종로 기타 블로그",
+"media_evidence": "dinnerqueen_detail:mandatory_blog_mission"
 },
 {
 "id": "dinnerqueen:1683615",
