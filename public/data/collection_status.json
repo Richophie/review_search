@@ -1,14 +1,14 @@
 {
   "as_of_date_kst": "2026-12-07",
-  "snapshot_records": 19753,
+  "snapshot_records": 19950,
   "target_records": 20000,
-  "records_to_target": 247,
-  "target_progress_pct": 98.77,
+  "records_to_target": 50,
+  "target_progress_pct": 99.75,
   "platforms_with_records": 24,
   "source_scan_status": {
     "gangnammat": {
-      "last_scan_at": "2026-12-06T09:15:08.673121+00:00",
-      "verified_during_last_scan": 291,
+      "last_scan_at": "2026-12-07T10:18:07.725176+00:00",
+      "verified_during_last_scan": 292,
       "discovered_list_urls": 19,
       "scan_complete": false,
       "traversal_capped": false,
@@ -81,9 +81,9 @@
       "full_coverage_proven": false
     },
     "gangnammat": {
-      "retained_records": 710,
-      "seen_last_24h": 54,
-      "seen_last_48h": 317,
+      "retained_records": 907,
+      "seen_last_24h": 334,
+      "seen_last_48h": 514,
       "not_reverified_last_48h": 393,
       "full_coverage_proven": false
     },
@@ -196,7 +196,7 @@
     "dinnerqueen": "2026-12-07T16:49:43.553396+09:00",
     "fourblog": "2026-12-07T16:49:43.553396+09:00",
     "gaboja": "2026-12-07T16:49:43.553396+09:00",
-    "gangnammat": "2026-12-07T16:49:43.553396+09:00",
+    "gangnammat": "2026-12-07T19:17:23.224959+09:00",
     "huki": "2026-12-07T16:49:43.553396+09:00",
     "modan": "2026-12-07T18:04:32.585262+09:00",
     "modootogether": "2026-12-07T16:49:43.553396+09:00",
@@ -213,8 +213,8 @@
     "tqueens": "2026-12-07T16:49:43.553396+09:00"
   },
   "media_counts": {
-    "네이버클립": 3959,
-    "블로그": 8976,
+    "네이버클립": 3963,
+    "블로그": 9169,
     "쇼츠": 51,
     "유튜브": 65,
     "인스타그램": 4310,
@@ -222,7 +222,7 @@
   },
   "media_unknown": 3639,
   "deadline_unknown": 167,
-  "images_present": 19708,
+  "images_present": 19905,
   "images_missing": 45,
   "images_missing_sources": {
     "revu": 45
@@ -309,8 +309,8 @@
       "deadline_unknown": 0
     },
     "gangnammat": {
-      "records": 710,
-      "images_present": 710,
+      "records": 907,
+      "images_present": 907,
       "images_missing": 0,
       "media_unknown": 0,
       "deadline_unknown": 0
