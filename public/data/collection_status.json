@@ -146,8 +146,8 @@
     "reviewnote": {
       "retained_records": 9197,
       "seen_last_24h": 2119,
-      "seen_last_48h": 3512,
-      "not_reverified_last_48h": 5685,
+      "seen_last_48h": 2188,
+      "not_reverified_last_48h": 7009,
       "full_coverage_proven": false
     },
     "reviewplace": {
@@ -204,7 +204,7 @@
     "ohmyblog": "2026-11-30T19:22:11.629248+09:00",
     "openreview": "2026-12-09T20:02:47.144002+09:00",
     "popomon": "2026-12-09T09:08:48.715977+09:00",
-    "realreview": "2026-12-09T20:02:47.144002+09:00",
+    "realreview": "2026-12-09T20:55:01.240643+09:00",
     "reviewnote": "2026-12-09T20:02:47.144002+09:00",
     "reviewplace": "2026-12-09T20:02:47.144002+09:00",
     "revu": "2026-12-09T09:08:48.715977+09:00",
