@@ -30370,7 +30370,9 @@
 "region_text": "서울 강동",
 "category": "맛집",
 "campaign_type": "방문형",
-"channels": [],
+"channels": [
+"블로그"
+],
 "slots": 5,
 "applicants": 57,
 "apply_deadline": "2026-12-10",
@@ -30383,7 +30385,8 @@
 "competition_ratio": 11.4,
 "remaining_slots": 0,
 "dedupe_key": "서울강동브루브루천호점",
-"search_text": "브루브루 천호점 2만 5천원 식사권 서울 강동 맛집"
+"search_text": "브루브루 천호점 2만 5천원 식사권 서울 강동 맛집 블로그",
+"media_evidence": "dinnerqueen_detail:mandatory_blog_mission"
 },
 {
 "id": "dinnerqueen:1671730",
@@ -32330,7 +32333,9 @@
 "region_text": "경남 양산",
 "category": "맛집",
 "campaign_type": "방문형",
-"channels": [],
+"channels": [
+"블로그"
+],
 "slots": 5,
 "applicants": 9,
 "apply_deadline": "2026-12-13",
@@ -32343,7 +32348,8 @@
 "competition_ratio": 1.8,
 "remaining_slots": 0,
 "dedupe_key": "경남양산와와수산",
-"search_text": "와와수산 식사권 5만원권 제공 경남 양산 맛집"
+"search_text": "와와수산 식사권 5만원권 제공 경남 양산 맛집 블로그",
+"media_evidence": "dinnerqueen_detail:mandatory_blog_mission"
 },
 {
 "id": "dinnerqueen:1672988",
@@ -32358,7 +32364,9 @@
 "region_text": "전남 여수",
 "category": "맛집",
 "campaign_type": "방문형",
-"channels": [],
+"channels": [
+"블로그"
+],
 "slots": 5,
 "applicants": 3,
 "apply_deadline": "2026-12-13",
@@ -32371,7 +32379,8 @@
 "competition_ratio": 0.6,
 "remaining_slots": 2,
 "dedupe_key": "전남여수뒷골목포차",
-"search_text": "뒷골목포차 식사권 3만원 제공 전남 여수 맛집"
+"search_text": "뒷골목포차 식사권 3만원 제공 전남 여수 맛집 블로그",
+"media_evidence": "dinnerqueen_detail:mandatory_blog_mission"
 },
 {
 "id": "dinnerqueen:1672989",
@@ -32560,7 +32569,9 @@
 "region_text": "인천 강화",
 "category": "맛집",
 "campaign_type": "방문형",
-"channels": [],
+"channels": [
+"블로그"
+],
 "slots": 5,
 "applicants": 72,
 "apply_deadline": "2026-12-13",
@@ -32573,7 +32584,8 @@
 "competition_ratio": 14.4,
 "remaining_slots": 0,
 "dedupe_key": "인천강화금문도",
-"search_text": "금문도 식사권 7만원권 제공 인천 강화 맛집"
+"search_text": "금문도 식사권 7만원권 제공 인천 강화 맛집 블로그",
+"media_evidence": "dinnerqueen_detail:mandatory_blog_mission"
 },
 {
 "id": "dinnerqueen:1673006",
@@ -32588,7 +32600,9 @@
 "region_text": "경기 안양",
 "category": "맛집",
 "campaign_type": "방문형",
-"channels": [],
+"channels": [
+"블로그"
+],
 "slots": 5,
 "applicants": 36,
 "apply_deadline": "2026-12-13",
@@ -32601,7 +32615,8 @@
 "competition_ratio": 7.2,
 "remaining_slots": 0,
 "dedupe_key": "경기안양안양통가마구이",
-"search_text": "안양통가마구이 식사권 4만원 제공 경기 안양 맛집"
+"search_text": "안양통가마구이 식사권 4만원 제공 경기 안양 맛집 블로그",
+"media_evidence": "dinnerqueen_detail:mandatory_blog_mission"
 },
 {
 "id": "dinnerqueen:1673013",
@@ -33138,7 +33153,9 @@
 "region_text": "경기 용인",
 "category": "맛집",
 "campaign_type": "방문형",
-"channels": [],
+"channels": [
+"블로그"
+],
 "slots": 5,
 "applicants": 82,
 "apply_deadline": "2026-12-13",
@@ -33151,7 +33168,8 @@
 "competition_ratio": 16.4,
 "remaining_slots": 0,
 "dedupe_key": "경기용인비아산토리노",
-"search_text": "비아 산토리노 식사권 4만원 제공 경기 용인 맛집"
+"search_text": "비아 산토리노 식사권 4만원 제공 경기 용인 맛집 블로그",
+"media_evidence": "dinnerqueen_detail:mandatory_blog_mission"
 },
 {
 "id": "dinnerqueen:1673216",
@@ -33436,7 +33454,9 @@
 "region_text": "인천 강화",
 "category": "맛집",
 "campaign_type": "방문형",
-"channels": [],
+"channels": [
+"블로그"
+],
 "slots": 4,
 "applicants": 51,
 "apply_deadline": "2026-12-13",
@@ -33449,7 +33469,8 @@
 "competition_ratio": 12.75,
 "remaining_slots": 0,
 "dedupe_key": "인천강화강화섬쌀밥집",
-"search_text": "강화섬쌀밥집 ★ 식사권 6만원 제공/ 4인이상 불가 인천 강화 맛집"
+"search_text": "강화섬쌀밥집 ★ 식사권 6만원 제공/ 4인이상 불가 인천 강화 맛집 블로그",
+"media_evidence": "dinnerqueen_detail:mandatory_blog_mission"
 },
 {
 "id": "dinnerqueen:1673277",
