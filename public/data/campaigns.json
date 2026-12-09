@@ -30865,7 +30865,9 @@
 "region_text": "전남 영암",
 "category": "기타",
 "campaign_type": "방문형",
-"channels": [],
+"channels": [
+"블로그"
+],
 "slots": 3,
 "applicants": 1,
 "apply_deadline": "2026-12-15",
@@ -30878,7 +30880,8 @@
 "competition_ratio": 0.3333333333333333,
 "remaining_slots": 2,
 "dedupe_key": "전남영암108막회",
-"search_text": "108막회 ★ 방어회 중자 / 모듬회한상 중자 ( 2가지 중 택 1 ) 전남 영암 기타"
+"search_text": "108막회 ★ 방어회 중자 / 모듬회한상 중자 ( 2가지 중 택 1 ) 전남 영암 기타 블로그",
+"media_evidence": "dinnerqueen_detail:mandatory_blog_mission"
 },
 {
 "id": "dinnerqueen:1677121",
