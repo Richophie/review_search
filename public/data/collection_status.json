@@ -1,9 +1,9 @@
 {
   "as_of_date_kst": "2026-12-12",
-  "snapshot_records": 19075,
+  "snapshot_records": 19094,
   "target_records": 20000,
-  "records_to_target": 925,
-  "target_progress_pct": 95.38,
+  "records_to_target": 906,
+  "target_progress_pct": 95.47,
   "platforms_with_records": 24,
   "source_scan_status": {
     "gangnammat": {
@@ -18,10 +18,10 @@
   },
   "source_observation_freshness": {
     "assaview": {
-      "retained_records": 303,
-      "seen_last_24h": 278,
-      "seen_last_48h": 287,
-      "not_reverified_last_48h": 16,
+      "retained_records": 322,
+      "seen_last_24h": 299,
+      "seen_last_48h": 307,
+      "not_reverified_last_48h": 15,
       "full_coverage_proven": false
     },
     "bqueens": {
@@ -33,7 +33,7 @@
     },
     "cherivu": {
       "retained_records": 143,
-      "seen_last_24h": 69,
+      "seen_last_24h": 56,
       "seen_last_48h": 69,
       "not_reverified_last_48h": 74,
       "full_coverage_proven": false
@@ -187,7 +187,7 @@
     }
   },
   "source_last_observed": {
-    "assaview": "2026-12-11T23:53:16.119225+09:00",
+    "assaview": "2026-12-12T15:47:59.015988+09:00",
     "bqueens": "2026-12-11T23:53:16.119225+09:00",
     "cherivu": "2026-12-12T15:46:18.020195+09:00",
     "cherrycook": "2026-12-11T23:53:16.119225+09:00",
@@ -214,23 +214,23 @@
   },
   "media_counts": {
     "네이버클립": 3646,
-    "블로그": 10999,
+    "블로그": 11014,
     "쇼츠": 26,
     "스레드": 2,
     "유튜브": 40,
-    "인스타그램": 3344,
+    "인스타그램": 3347,
     "틱톡": 13
   },
-  "media_unknown": 2704,
+  "media_unknown": 2705,
   "deadline_unknown": 101,
-  "images_present": 19028,
+  "images_present": 19047,
   "images_missing": 47,
   "images_missing_sources": {
     "popomon": 1,
     "revu": 46
   },
   "media_unknown_sources": {
-    "assaview": 34,
+    "assaview": 35,
     "bqueens": 61,
     "cherivu": 1,
     "dinnerqueen": 2358,
@@ -248,10 +248,10 @@
   "duplicate_id_or_original_url_count": 0,
   "sources": {
     "assaview": {
-      "records": 303,
-      "images_present": 303,
+      "records": 322,
+      "images_present": 322,
       "images_missing": 0,
-      "media_unknown": 34,
+      "media_unknown": 35,
       "deadline_unknown": 0
     },
     "bqueens": {
