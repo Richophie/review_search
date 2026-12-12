@@ -19,7 +19,7 @@
   "source_observation_freshness": {
     "assaview": {
       "retained_records": 322,
-      "seen_last_24h": 299,
+      "seen_last_24h": 297,
       "seen_last_48h": 307,
       "not_reverified_last_48h": 15,
       "full_coverage_proven": false
