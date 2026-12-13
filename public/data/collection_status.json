@@ -7,7 +7,7 @@
   "platforms_with_records": 24,
   "source_scan_status": {
     "gangnammat": {
-      "last_scan_at": "2026-12-12T15:55:02.633877+00:00",
+      "last_scan_at": "2026-12-13T14:49:55.143296+00:00",
       "verified_during_last_scan": 272,
       "discovered_list_urls": 19,
       "scan_complete": false,
@@ -26,7 +26,7 @@
     },
     "bqueens": {
       "retained_records": 138,
-      "seen_last_24h": 129,
+      "seen_last_24h": 128,
       "seen_last_48h": 129,
       "not_reverified_last_48h": 9,
       "full_coverage_proven": false
@@ -61,7 +61,7 @@
     },
     "dinnerqueen": {
       "retained_records": 7119,
-      "seen_last_24h": 3260,
+      "seen_last_24h": 1800,
       "seen_last_48h": 4841,
       "not_reverified_last_48h": 2278,
       "full_coverage_proven": false
@@ -75,7 +75,7 @@
     },
     "gaboja": {
       "retained_records": 15,
-      "seen_last_24h": 15,
+      "seen_last_24h": 5,
       "seen_last_48h": 15,
       "not_reverified_last_48h": 0,
       "full_coverage_proven": false
@@ -96,7 +96,7 @@
     },
     "modan": {
       "retained_records": 68,
-      "seen_last_24h": 62,
+      "seen_last_24h": 48,
       "seen_last_48h": 66,
       "not_reverified_last_48h": 2,
       "full_coverage_proven": false
@@ -110,7 +110,7 @@
     },
     "mrblog": {
       "retained_records": 51,
-      "seen_last_24h": 34,
+      "seen_last_24h": 7,
       "seen_last_48h": 48,
       "not_reverified_last_48h": 3,
       "full_coverage_proven": false
@@ -152,7 +152,7 @@
     },
     "reviewplace": {
       "retained_records": 23,
-      "seen_last_24h": 23,
+      "seen_last_24h": 20,
       "seen_last_48h": 23,
       "not_reverified_last_48h": 0,
       "full_coverage_proven": false
@@ -166,7 +166,7 @@
     },
     "ringble": {
       "retained_records": 102,
-      "seen_last_24h": 33,
+      "seen_last_24h": 28,
       "seen_last_48h": 34,
       "not_reverified_last_48h": 68,
       "full_coverage_proven": false
@@ -180,7 +180,7 @@
     },
     "tqueens": {
       "retained_records": 146,
-      "seen_last_24h": 142,
+      "seen_last_24h": 125,
       "seen_last_48h": 142,
       "not_reverified_last_48h": 4,
       "full_coverage_proven": false
@@ -196,7 +196,7 @@
     "dinnerqueen": "2026-12-13T22:11:07.633477+09:00",
     "fourblog": "2026-12-13T22:11:07.633477+09:00",
     "gaboja": "2026-12-13T22:11:07.633477+09:00",
-    "gangnammat": "2026-12-13T22:11:07.633477+09:00",
+    "gangnammat": "2026-12-13T23:48:58.144290+09:00",
     "huki": "2026-12-13T22:11:07.633477+09:00",
     "modan": "2026-12-13T22:11:07.633477+09:00",
     "modootogether": "2026-12-13T22:11:07.633477+09:00",
