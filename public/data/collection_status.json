@@ -1,9 +1,9 @@
 {
   "as_of_date_kst": "2026-12-14",
-  "snapshot_records": 18127,
+  "snapshot_records": 18132,
   "target_records": 20000,
-  "records_to_target": 1873,
-  "target_progress_pct": 90.64,
+  "records_to_target": 1868,
+  "target_progress_pct": 90.66,
   "platforms_with_records": 24,
   "source_scan_status": {
     "gangnammat": {
@@ -95,10 +95,10 @@
       "full_coverage_proven": false
     },
     "modan": {
-      "retained_records": 65,
-      "seen_last_24h": 47,
-      "seen_last_48h": 59,
-      "not_reverified_last_48h": 6,
+      "retained_records": 70,
+      "seen_last_24h": 67,
+      "seen_last_48h": 68,
+      "not_reverified_last_48h": 2,
       "full_coverage_proven": false
     },
     "modootogether": {
@@ -198,7 +198,7 @@
     "gaboja": "2026-12-13T22:11:07.633477+09:00",
     "gangnammat": "2026-12-13T23:48:58.144290+09:00",
     "huki": "2026-12-13T22:11:07.633477+09:00",
-    "modan": "2026-12-13T22:11:07.633477+09:00",
+    "modan": "2026-12-14T12:59:59.685082+09:00",
     "modootogether": "2026-12-13T22:11:07.633477+09:00",
     "mrblog": "2026-12-13T22:11:07.633477+09:00",
     "ohmyblog": "2026-11-30T19:22:11.629248+09:00",
@@ -214,16 +214,16 @@
   },
   "media_counts": {
     "네이버클립": 3558,
-    "블로그": 9151,
+    "블로그": 9153,
     "쇼츠": 24,
     "스레드": 2,
     "유튜브": 35,
     "인스타그램": 3398,
     "틱톡": 10
   },
-  "media_unknown": 3329,
+  "media_unknown": 3332,
   "deadline_unknown": 107,
-  "images_present": 18093,
+  "images_present": 18098,
   "images_missing": 34,
   "images_missing_sources": {
     "popomon": 1,
@@ -235,7 +235,7 @@
     "cherivu": 1,
     "dinnerqueen": 3005,
     "fourblog": 3,
-    "modan": 63,
+    "modan": 66,
     "openreview": 1,
     "popomon": 4,
     "realreview": 54,
@@ -325,10 +325,10 @@
       "deadline_unknown": 10
     },
     "modan": {
-      "records": 65,
-      "images_present": 65,
+      "records": 70,
+      "images_present": 70,
       "images_missing": 0,
-      "media_unknown": 63,
+      "media_unknown": 66,
       "deadline_unknown": 0
     },
     "modootogether": {
