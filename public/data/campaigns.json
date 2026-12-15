@@ -22482,7 +22482,9 @@
 "region_text": "강원 강릉",
 "category": "기타",
 "campaign_type": "방문형",
-"channels": [],
+"channels": [
+"블로그"
+],
 "slots": 5,
 "applicants": 9,
 "apply_deadline": "2026-12-20",
@@ -22495,7 +22497,8 @@
 "competition_ratio": 1.8,
 "remaining_slots": 0,
 "dedupe_key": "강원강릉장미경양식강릉중앙시장점",
-"search_text": "장미경양식 강릉중앙시장점 ★ 치즈돈까스 1개 + 기본 돈까스 1개 ( 2인 기준 ) 강원 강릉 기타"
+"search_text": "장미경양식 강릉중앙시장점 ★ 치즈돈까스 1개 + 기본 돈까스 1개 ( 2인 기준 ) 강원 강릉 기타 블로그",
+"media_evidence": "dinnerqueen_detail:mandatory_blog_mission"
 },
 {
 "id": "dinnerqueen:1674084",
@@ -22540,7 +22543,9 @@
 "region_text": "부산 수영",
 "category": "기타",
 "campaign_type": "방문형",
-"channels": [],
+"channels": [
+"블로그"
+],
 "slots": 5,
 "applicants": 30,
 "apply_deadline": "2026-12-20",
@@ -22553,7 +22558,8 @@
 "competition_ratio": 6.0,
 "remaining_slots": 0,
 "dedupe_key": "부산수영부산댁광안리직영점",
-"search_text": "부산댁 광안리직영점 모듬 한판 (소) (550g) 부산 수영 기타"
+"search_text": "부산댁 광안리직영점 모듬 한판 (소) (550g) 부산 수영 기타 블로그",
+"media_evidence": "dinnerqueen_detail:mandatory_blog_mission"
 },
 {
 "id": "dinnerqueen:1674093",
@@ -26260,7 +26266,9 @@
 "region_text": "제주 제주시",
 "category": "숙박·여행",
 "campaign_type": "방문형",
-"channels": [],
+"channels": [
+"블로그"
+],
 "slots": 5,
 "applicants": 1,
 "apply_deadline": "2026-12-20",
@@ -26273,7 +26281,8 @@
 "competition_ratio": 0.2,
 "remaining_slots": 4,
 "dedupe_key": "제주제주시낯선단골게스트하우스",
-"search_text": "낯선단골 게스트하우스 낯선단골 도미토리 1박 숙박제공 제주 제주시 숙박·여행"
+"search_text": "낯선단골 게스트하우스 낯선단골 도미토리 1박 숙박제공 제주 제주시 숙박·여행 블로그",
+"media_evidence": "dinnerqueen_detail:mandatory_blog_mission"
 },
 {
 "id": "dinnerqueen:1684327",
@@ -26546,7 +26555,9 @@
 "region_text": "서울 강동",
 "category": "맛집",
 "campaign_type": "방문형",
-"channels": [],
+"channels": [
+"블로그"
+],
 "slots": 5,
 "applicants": 105,
 "apply_deadline": "2026-12-20",
@@ -26559,7 +26570,8 @@
 "competition_ratio": 21.0,
 "remaining_slots": 0,
 "dedupe_key": "서울강동브루브루천호점",
-"search_text": "브루브루 천호점 2만 5천원 식사권 서울 강동 맛집"
+"search_text": "브루브루 천호점 2만 5천원 식사권 서울 강동 맛집 블로그",
+"media_evidence": "dinnerqueen_detail:mandatory_blog_mission"
 },
 {
 "id": "dinnerqueen:1684337",
