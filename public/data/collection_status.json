@@ -1,9 +1,9 @@
 {
   "as_of_date_kst": "2026-12-16",
-  "snapshot_records": 16400,
+  "snapshot_records": 16412,
   "target_records": 20000,
-  "records_to_target": 3600,
-  "target_progress_pct": 82.0,
+  "records_to_target": 3588,
+  "target_progress_pct": 82.06,
   "platforms_with_records": 24,
   "source_scan_status": {
     "gangnammat": {
@@ -18,10 +18,10 @@
   },
   "source_observation_freshness": {
     "assaview": {
-      "retained_records": 329,
-      "seen_last_24h": 302,
-      "seen_last_48h": 308,
-      "not_reverified_last_48h": 21,
+      "retained_records": 341,
+      "seen_last_24h": 315,
+      "seen_last_48h": 321,
+      "not_reverified_last_48h": 20,
       "full_coverage_proven": false
     },
     "bqueens": {
@@ -187,7 +187,7 @@
     }
   },
   "source_last_observed": {
-    "assaview": "2026-12-16T04:25:16.380233+09:00",
+    "assaview": "2026-12-16T15:48:58.164495+09:00",
     "bqueens": "2026-12-16T04:25:16.380233+09:00",
     "cherivu": "2026-12-16T15:47:48.857631+09:00",
     "cherrycook": "2026-12-16T04:25:16.380233+09:00",
@@ -214,16 +214,16 @@
   },
   "media_counts": {
     "네이버클립": 2728,
-    "블로그": 10213,
+    "블로그": 10223,
     "쇼츠": 25,
     "스레드": 1,
     "유튜브": 37,
-    "인스타그램": 3491,
+    "인스타그램": 3493,
     "틱톡": 9
   },
   "media_unknown": 1557,
   "deadline_unknown": 116,
-  "images_present": 16355,
+  "images_present": 16367,
   "images_missing": 45,
   "images_missing_sources": {
     "popomon": 1,
@@ -247,8 +247,8 @@
   "duplicate_id_or_original_url_count": 0,
   "sources": {
     "assaview": {
-      "records": 329,
-      "images_present": 329,
+      "records": 341,
+      "images_present": 341,
       "images_missing": 0,
       "media_unknown": 40,
       "deadline_unknown": 0
