@@ -1,9 +1,9 @@
 {
   "as_of_date_kst": "2026-12-16",
-  "snapshot_records": 16373,
+  "snapshot_records": 16348,
   "target_records": 20000,
-  "records_to_target": 3627,
-  "target_progress_pct": 81.86,
+  "records_to_target": 3652,
+  "target_progress_pct": 81.74,
   "platforms_with_records": 24,
   "source_scan_status": {
     "gangnammat": {
@@ -20,8 +20,8 @@
     "assaview": {
       "retained_records": 329,
       "seen_last_24h": 302,
-      "seen_last_48h": 314,
-      "not_reverified_last_48h": 15,
+      "seen_last_48h": 308,
+      "not_reverified_last_48h": 21,
       "full_coverage_proven": false
     },
     "bqueens": {
@@ -34,8 +34,8 @@
     "cherivu": {
       "retained_records": 163,
       "seen_last_24h": 0,
-      "seen_last_48h": 57,
-      "not_reverified_last_48h": 106,
+      "seen_last_48h": 0,
+      "not_reverified_last_48h": 163,
       "full_coverage_proven": false
     },
     "cherrycook": {
@@ -46,10 +46,10 @@
       "full_coverage_proven": false
     },
     "chvu": {
-      "retained_records": 7,
+      "retained_records": 6,
       "seen_last_24h": 0,
       "seen_last_48h": 0,
-      "not_reverified_last_48h": 7,
+      "not_reverified_last_48h": 6,
       "full_coverage_proven": false
     },
     "cometoplay": {
@@ -97,8 +97,8 @@
     "modan": {
       "retained_records": 76,
       "seen_last_24h": 69,
-      "seen_last_48h": 75,
-      "not_reverified_last_48h": 1,
+      "seen_last_48h": 73,
+      "not_reverified_last_48h": 3,
       "full_coverage_proven": false
     },
     "modootogether": {
@@ -132,14 +132,14 @@
     "popomon": {
       "retained_records": 43,
       "seen_last_24h": 11,
-      "seen_last_48h": 19,
-      "not_reverified_last_48h": 24,
+      "seen_last_48h": 11,
+      "not_reverified_last_48h": 32,
       "full_coverage_proven": false
     },
     "realreview": {
-      "retained_records": 57,
+      "retained_records": 56,
       "seen_last_24h": 54,
-      "seen_last_48h": 57,
+      "seen_last_48h": 56,
       "not_reverified_last_48h": 0,
       "full_coverage_proven": false
     },
@@ -158,10 +158,10 @@
       "full_coverage_proven": false
     },
     "revu": {
-      "retained_records": 85,
+      "retained_records": 62,
       "seen_last_24h": 42,
-      "seen_last_48h": 77,
-      "not_reverified_last_48h": 8,
+      "seen_last_48h": 42,
+      "not_reverified_last_48h": 20,
       "full_coverage_proven": false
     },
     "ringble": {
@@ -213,17 +213,17 @@
     "tqueens": "2026-12-16T04:25:16.380233+09:00"
   },
   "media_counts": {
-    "네이버클립": 2726,
-    "블로그": 10197,
+    "네이버클립": 2725,
+    "블로그": 10178,
     "쇼츠": 25,
     "스레드": 1,
     "유튜브": 37,
-    "인스타그램": 3483,
+    "인스타그램": 3479,
     "틱톡": 9
   },
-  "media_unknown": 1556,
-  "deadline_unknown": 109,
-  "images_present": 16340,
+  "media_unknown": 1555,
+  "deadline_unknown": 85,
+  "images_present": 16315,
   "images_missing": 33,
   "images_missing_sources": {
     "popomon": 1,
@@ -238,7 +238,7 @@
     "modan": 73,
     "openreview": 1,
     "popomon": 3,
-    "realreview": 44,
+    "realreview": 43,
     "reviewplace": 8,
     "tqueens": 66
   },
@@ -274,8 +274,8 @@
       "deadline_unknown": 0
     },
     "chvu": {
-      "records": 7,
-      "images_present": 7,
+      "records": 6,
+      "images_present": 6,
       "images_missing": 0,
       "media_unknown": 0,
       "deadline_unknown": 0
@@ -365,11 +365,11 @@
       "deadline_unknown": 0
     },
     "realreview": {
-      "records": 57,
-      "images_present": 57,
+      "records": 56,
+      "images_present": 56,
       "images_missing": 0,
-      "media_unknown": 44,
-      "deadline_unknown": 50
+      "media_unknown": 43,
+      "deadline_unknown": 49
     },
     "reviewnote": {
       "records": 10164,
@@ -386,11 +386,11 @@
       "deadline_unknown": 0
     },
     "revu": {
-      "records": 85,
-      "images_present": 53,
+      "records": 62,
+      "images_present": 30,
       "images_missing": 32,
       "media_unknown": 0,
-      "deadline_unknown": 48
+      "deadline_unknown": 25
     },
     "ringble": {
       "records": 76,
