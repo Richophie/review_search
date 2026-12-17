@@ -1,9 +1,9 @@
 {
   "as_of_date_kst": "2026-12-17",
-  "snapshot_records": 18416,
+  "snapshot_records": 19762,
   "target_records": 20000,
-  "records_to_target": 1584,
-  "target_progress_pct": 92.08,
+  "records_to_target": 238,
+  "target_progress_pct": 98.81,
   "platforms_with_records": 24,
   "source_scan_status": {
     "gangnammat": {
@@ -67,10 +67,10 @@
       "full_coverage_proven": false
     },
     "fourblog": {
-      "retained_records": 253,
+      "retained_records": 252,
       "seen_last_24h": 126,
       "seen_last_48h": 126,
-      "not_reverified_last_48h": 127,
+      "not_reverified_last_48h": 126,
       "full_coverage_proven": false
     },
     "gaboja": {
@@ -144,10 +144,10 @@
       "full_coverage_proven": false
     },
     "reviewnote": {
-      "retained_records": 11225,
-      "seen_last_24h": 2196,
-      "seen_last_48h": 3596,
-      "not_reverified_last_48h": 7629,
+      "retained_records": 12572,
+      "seen_last_24h": 3544,
+      "seen_last_48h": 4944,
+      "not_reverified_last_48h": 7628,
       "full_coverage_proven": false
     },
     "reviewplace": {
@@ -205,7 +205,7 @@
     "openreview": "2026-12-17T14:38:36.362768+09:00",
     "popomon": "2026-12-17T16:21:29.845930+09:00",
     "realreview": "2026-12-17T15:29:53.518616+09:00",
-    "reviewnote": "2026-12-17T14:38:36.362768+09:00",
+    "reviewnote": "2026-12-17T17:36:28.491958+09:00",
     "reviewplace": "2026-12-17T14:38:36.362768+09:00",
     "revu": "2026-12-17T16:21:29.845930+09:00",
     "ringble": "2026-12-17T14:38:36.362768+09:00",
@@ -213,17 +213,17 @@
     "tqueens": "2026-12-17T14:38:36.362768+09:00"
   },
   "media_counts": {
-    "네이버클립": 3187,
-    "블로그": 11319,
-    "쇼츠": 33,
+    "네이버클립": 3413,
+    "블로그": 12445,
+    "쇼츠": 35,
     "스레드": 1,
-    "유튜브": 47,
-    "인스타그램": 3817,
-    "틱톡": 9
+    "유튜브": 50,
+    "인스타그램": 4030,
+    "틱톡": 10
   },
   "media_unknown": 1898,
   "deadline_unknown": 147,
-  "images_present": 18375,
+  "images_present": 19721,
   "images_missing": 41,
   "images_missing_sources": {
     "popomon": 1,
@@ -297,8 +297,8 @@
       "deadline_unknown": 0
     },
     "fourblog": {
-      "records": 253,
-      "images_present": 253,
+      "records": 252,
+      "images_present": 252,
       "images_missing": 0,
       "media_unknown": 2,
       "deadline_unknown": 0
@@ -374,8 +374,8 @@
       "deadline_unknown": 55
     },
     "reviewnote": {
-      "records": 11225,
-      "images_present": 11225,
+      "records": 12572,
+      "images_present": 12572,
       "images_missing": 0,
       "media_unknown": 0,
       "deadline_unknown": 0
