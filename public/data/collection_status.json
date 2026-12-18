@@ -1,6 +1,6 @@
 {
   "as_of_date_kst": "2026-12-18",
-  "snapshot_records": 20443,
+  "snapshot_records": 21555,
   "target_records": 20000,
   "records_to_target": 0,
   "target_progress_pct": 100.0,
@@ -19,7 +19,7 @@
   "source_observation_freshness": {
     "assaview": {
       "retained_records": 367,
-      "seen_last_24h": 341,
+      "seen_last_24h": 335,
       "seen_last_48h": 353,
       "not_reverified_last_48h": 14,
       "full_coverage_proven": false
@@ -33,7 +33,7 @@
     },
     "cherivu": {
       "retained_records": 161,
-      "seen_last_24h": 81,
+      "seen_last_24h": 66,
       "seen_last_48h": 95,
       "not_reverified_last_48h": 66,
       "full_coverage_proven": false
@@ -82,7 +82,7 @@
     },
     "gangnammat": {
       "retained_records": 1056,
-      "seen_last_24h": 520,
+      "seen_last_24h": 360,
       "seen_last_48h": 716,
       "not_reverified_last_48h": 340,
       "full_coverage_proven": false
@@ -144,9 +144,9 @@
       "full_coverage_proven": false
     },
     "reviewnote": {
-      "retained_records": 11603,
-      "seen_last_24h": 2134,
-      "seen_last_48h": 3610,
+      "retained_records": 12715,
+      "seen_last_24h": 3246,
+      "seen_last_48h": 4722,
       "not_reverified_last_48h": 7993,
       "full_coverage_proven": false
     },
@@ -205,7 +205,7 @@
     "openreview": "2026-12-18T14:03:57.502348+09:00",
     "popomon": "2026-12-18T15:41:18.874122+09:00",
     "realreview": "2026-12-18T14:50:43.843656+09:00",
-    "reviewnote": "2026-12-18T14:03:57.502348+09:00",
+    "reviewnote": "2026-12-18T17:28:50.097526+09:00",
     "reviewplace": "2026-12-18T14:03:57.502348+09:00",
     "revu": "2026-12-18T15:41:18.874122+09:00",
     "ringble": "2026-12-17T14:38:36.362768+09:00",
@@ -213,17 +213,17 @@
     "tqueens": "2026-12-18T14:03:57.502348+09:00"
   },
   "media_counts": {
-    "네이버클립": 3595,
-    "블로그": 11615,
+    "네이버클립": 3802,
+    "블로그": 12532,
     "쇼츠": 35,
     "스레드": 1,
-    "유튜브": 49,
-    "인스타그램": 4896,
+    "유튜브": 51,
+    "인스타그램": 5089,
     "틱톡": 9
   },
   "media_unknown": 2241,
   "deadline_unknown": 115,
-  "images_present": 20400,
+  "images_present": 21512,
   "images_missing": 43,
   "images_missing_sources": {
     "popomon": 1,
@@ -374,8 +374,8 @@
       "deadline_unknown": 50
     },
     "reviewnote": {
-      "records": 11603,
-      "images_present": 11603,
+      "records": 12715,
+      "images_present": 12715,
       "images_missing": 0,
       "media_unknown": 0,
       "deadline_unknown": 0
