@@ -19,7 +19,7 @@
   "source_observation_freshness": {
     "assaview": {
       "retained_records": 363,
-      "seen_last_24h": 345,
+      "seen_last_24h": 339,
       "seen_last_48h": 350,
       "not_reverified_last_48h": 13,
       "full_coverage_proven": false
@@ -33,7 +33,7 @@
     },
     "cherivu": {
       "retained_records": 158,
-      "seen_last_24h": 82,
+      "seen_last_24h": 68,
       "seen_last_48h": 97,
       "not_reverified_last_48h": 61,
       "full_coverage_proven": false
@@ -96,14 +96,14 @@
     },
     "modan": {
       "retained_records": 71,
-      "seen_last_24h": 67,
+      "seen_last_24h": 62,
       "seen_last_48h": 67,
       "not_reverified_last_48h": 4,
       "full_coverage_proven": false
     },
     "modootogether": {
       "retained_records": 15,
-      "seen_last_24h": 14,
+      "seen_last_24h": 12,
       "seen_last_48h": 14,
       "not_reverified_last_48h": 1,
       "full_coverage_proven": false
@@ -131,14 +131,14 @@
     },
     "popomon": {
       "retained_records": 54,
-      "seen_last_24h": 24,
+      "seen_last_24h": 18,
       "seen_last_48h": 30,
       "not_reverified_last_48h": 24,
       "full_coverage_proven": false
     },
     "realreview": {
       "retained_records": 55,
-      "seen_last_24h": 45,
+      "seen_last_24h": 42,
       "seen_last_48h": 46,
       "not_reverified_last_48h": 9,
       "full_coverage_proven": false
@@ -146,8 +146,8 @@
     "reviewnote": {
       "retained_records": 11509,
       "seen_last_24h": 2041,
-      "seen_last_48h": 4912,
-      "not_reverified_last_48h": 6597,
+      "seen_last_48h": 3516,
+      "not_reverified_last_48h": 7993,
       "full_coverage_proven": false
     },
     "reviewplace": {
@@ -159,7 +159,7 @@
     },
     "revu": {
       "retained_records": 102,
-      "seen_last_24h": 87,
+      "seen_last_24h": 54,
       "seen_last_48h": 96,
       "not_reverified_last_48h": 6,
       "full_coverage_proven": false
