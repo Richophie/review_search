@@ -19,7 +19,7 @@
   "source_observation_freshness": {
     "assaview": {
       "retained_records": 368,
-      "seen_last_24h": 345,
+      "seen_last_24h": 339,
       "seen_last_48h": 358,
       "not_reverified_last_48h": 10,
       "full_coverage_proven": false
@@ -33,7 +33,7 @@
     },
     "cherivu": {
       "retained_records": 175,
-      "seen_last_24h": 85,
+      "seen_last_24h": 73,
       "seen_last_48h": 114,
       "not_reverified_last_48h": 61,
       "full_coverage_proven": false
