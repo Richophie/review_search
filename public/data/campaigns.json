@@ -36519,7 +36519,9 @@
 "region_text": "서울 종로",
 "category": "기타",
 "campaign_type": "방문형",
-"channels": [],
+"channels": [
+"블로그"
+],
 "slots": 2,
 "applicants": 1,
 "apply_deadline": "2026-12-27",
@@ -36532,7 +36534,8 @@
 "competition_ratio": 0.5,
 "remaining_slots": 1,
 "dedupe_key": "서울종로달의뒷편",
-"search_text": "달의뒷편 점심 : 정식 2인분 제공 / 자유롭게 주문 가능 서울 종로 기타"
+"search_text": "달의뒷편 점심 : 정식 2인분 제공 / 자유롭게 주문 가능 서울 종로 기타 블로그",
+"media_evidence": "dinnerqueen_detail:mandatory_blog_mission"
 },
 {
 "id": "dinnerqueen:1695493",
@@ -36899,7 +36902,9 @@
 "region_text": "경남 양산",
 "category": "맛집",
 "campaign_type": "방문형",
-"channels": [],
+"channels": [
+"블로그"
+],
 "slots": 5,
 "applicants": 0,
 "apply_deadline": "2026-12-27",
@@ -36912,7 +36917,8 @@
 "competition_ratio": 0.0,
 "remaining_slots": 5,
 "dedupe_key": "경남양산와와수산",
-"search_text": "와와수산 식사권 4만원권 제공 경남 양산 맛집"
+"search_text": "와와수산 식사권 4만원권 제공 경남 양산 맛집 블로그",
+"media_evidence": "dinnerqueen_detail:mandatory_blog_mission"
 },
 {
 "id": "dinnerqueen:1696854",
