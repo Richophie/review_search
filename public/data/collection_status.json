@@ -132,15 +132,15 @@
     "popomon": {
       "retained_records": 54,
       "seen_last_24h": 18,
-      "seen_last_48h": 30,
-      "not_reverified_last_48h": 24,
+      "seen_last_48h": 24,
+      "not_reverified_last_48h": 30,
       "full_coverage_proven": false
     },
     "realreview": {
       "retained_records": 51,
       "seen_last_24h": 47,
-      "seen_last_48h": 51,
-      "not_reverified_last_48h": 0,
+      "seen_last_48h": 50,
+      "not_reverified_last_48h": 1,
       "full_coverage_proven": false
     },
     "reviewnote": {
@@ -160,8 +160,8 @@
     "revu": {
       "retained_records": 102,
       "seen_last_24h": 54,
-      "seen_last_48h": 96,
-      "not_reverified_last_48h": 6,
+      "seen_last_48h": 87,
+      "not_reverified_last_48h": 15,
       "full_coverage_proven": false
     },
     "ringble": {
