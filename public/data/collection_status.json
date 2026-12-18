@@ -131,7 +131,7 @@
     },
     "popomon": {
       "retained_records": 58,
-      "seen_last_24h": 19,
+      "seen_last_24h": 18,
       "seen_last_48h": 31,
       "not_reverified_last_48h": 27,
       "full_coverage_proven": false
@@ -159,7 +159,7 @@
     },
     "revu": {
       "retained_records": 127,
-      "seen_last_24h": 77,
+      "seen_last_24h": 52,
       "seen_last_48h": 121,
       "not_reverified_last_48h": 6,
       "full_coverage_proven": false
@@ -187,7 +187,7 @@
     }
   },
   "source_last_observed": {
-    "assaview": "2026-12-19T00:41:47.852440+09:00",
+    "assaview": "2026-12-19T03:28:03.779364+09:00",
     "bqueens": "2026-12-19T00:41:47.852440+09:00",
     "cherivu": "2026-12-19T03:24:18.424862+09:00",
     "cherrycook": "2026-12-19T00:41:47.852440+09:00",
