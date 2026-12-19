@@ -1,14 +1,14 @@
 {
   "as_of_date_kst": "2026-12-19",
-  "snapshot_records": 22416,
+  "snapshot_records": 22503,
   "target_records": 20000,
   "records_to_target": 0,
   "target_progress_pct": 100.0,
   "platforms_with_records": 24,
   "source_scan_status": {
     "gangnammat": {
-      "last_scan_at": "2026-12-18T06:58:42.676280+00:00",
-      "verified_during_last_scan": 316,
+      "last_scan_at": "2026-12-19T06:45:52.438889+00:00",
+      "verified_during_last_scan": 294,
       "discovered_list_urls": 19,
       "scan_complete": false,
       "traversal_capped": false,
@@ -81,9 +81,9 @@
       "full_coverage_proven": false
     },
     "gangnammat": {
-      "retained_records": 1082,
-      "seen_last_24h": 342,
-      "seen_last_48h": 546,
+      "retained_records": 1169,
+      "seen_last_24h": 429,
+      "seen_last_48h": 633,
       "not_reverified_last_48h": 536,
       "full_coverage_proven": false
     },
@@ -131,7 +131,7 @@
     },
     "popomon": {
       "retained_records": 59,
-      "seen_last_24h": 19,
+      "seen_last_24h": 13,
       "seen_last_48h": 26,
       "not_reverified_last_48h": 33,
       "full_coverage_proven": false
@@ -159,7 +159,7 @@
     },
     "revu": {
       "retained_records": 108,
-      "seen_last_24h": 54,
+      "seen_last_24h": 44,
       "seen_last_48h": 90,
       "not_reverified_last_48h": 18,
       "full_coverage_proven": false
@@ -196,7 +196,7 @@
     "dinnerqueen": "2026-12-19T13:55:32.751043+09:00",
     "fourblog": "2026-12-19T00:41:47.852440+09:00",
     "gaboja": "2026-12-19T13:55:32.751043+09:00",
-    "gangnammat": "2026-12-19T13:55:32.751043+09:00",
+    "gangnammat": "2026-12-19T15:45:05.769488+09:00",
     "huki": "2026-12-19T13:55:32.751043+09:00",
     "modan": "2026-12-19T14:46:52.433135+09:00",
     "modootogether": "2026-12-19T13:55:32.751043+09:00",
@@ -214,7 +214,7 @@
   },
   "media_counts": {
     "네이버클립": 4500,
-    "블로그": 11501,
+    "블로그": 11588,
     "쇼츠": 30,
     "스레드": 1,
     "유튜브": 45,
@@ -223,7 +223,7 @@
   },
   "media_unknown": 3400,
   "deadline_unknown": 97,
-  "images_present": 22374,
+  "images_present": 22461,
   "images_missing": 42,
   "images_missing_sources": {
     "revu": 42
@@ -310,8 +310,8 @@
       "deadline_unknown": 0
     },
     "gangnammat": {
-      "records": 1082,
-      "images_present": 1082,
+      "records": 1169,
+      "images_present": 1169,
       "images_missing": 0,
       "media_unknown": 0,
       "deadline_unknown": 0
