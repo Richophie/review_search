@@ -61,16 +61,16 @@
     },
     "dinnerqueen": {
       "retained_records": 8271,
-      "seen_last_24h": 4655,
-      "seen_last_48h": 7419,
-      "not_reverified_last_48h": 852,
+      "seen_last_24h": 3240,
+      "seen_last_48h": 6094,
+      "not_reverified_last_48h": 2177,
       "full_coverage_proven": false
     },
     "fourblog": {
       "retained_records": 263,
-      "seen_last_24h": 122,
-      "seen_last_48h": 158,
-      "not_reverified_last_48h": 105,
+      "seen_last_24h": 113,
+      "seen_last_48h": 139,
+      "not_reverified_last_48h": 124,
       "full_coverage_proven": false
     },
     "gaboja": {
@@ -83,8 +83,8 @@
     "gangnammat": {
       "retained_records": 1169,
       "seen_last_24h": 294,
-      "seen_last_48h": 473,
-      "not_reverified_last_48h": 696,
+      "seen_last_48h": 449,
+      "not_reverified_last_48h": 720,
       "full_coverage_proven": false
     },
     "huki": {
@@ -96,7 +96,7 @@
     },
     "modan": {
       "retained_records": 67,
-      "seen_last_24h": 62,
+      "seen_last_24h": 51,
       "seen_last_48h": 65,
       "not_reverified_last_48h": 2,
       "full_coverage_proven": false
@@ -110,9 +110,9 @@
     },
     "mrblog": {
       "retained_records": 70,
-      "seen_last_24h": 54,
-      "seen_last_48h": 69,
-      "not_reverified_last_48h": 1,
+      "seen_last_24h": 44,
+      "seen_last_48h": 62,
+      "not_reverified_last_48h": 8,
       "full_coverage_proven": false
     },
     "ohmyblog": {
@@ -145,16 +145,16 @@
     },
     "reviewnote": {
       "retained_records": 10234,
-      "seen_last_24h": 2039,
-      "seen_last_48h": 2366,
-      "not_reverified_last_48h": 7868,
+      "seen_last_24h": 2028,
+      "seen_last_48h": 2298,
+      "not_reverified_last_48h": 7936,
       "full_coverage_proven": false
     },
     "reviewplace": {
       "retained_records": 24,
       "seen_last_24h": 20,
-      "seen_last_48h": 24,
-      "not_reverified_last_48h": 0,
+      "seen_last_48h": 22,
+      "not_reverified_last_48h": 2,
       "full_coverage_proven": false
     },
     "revu": {
@@ -181,8 +181,8 @@
     "tqueens": {
       "retained_records": 123,
       "seen_last_24h": 118,
-      "seen_last_48h": 119,
-      "not_reverified_last_48h": 4,
+      "seen_last_48h": 118,
+      "not_reverified_last_48h": 5,
       "full_coverage_proven": false
     }
   },
