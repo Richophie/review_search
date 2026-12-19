@@ -82,7 +82,7 @@
     },
     "gangnammat": {
       "retained_records": 1169,
-      "seen_last_24h": 429,
+      "seen_last_24h": 294,
       "seen_last_48h": 633,
       "not_reverified_last_48h": 536,
       "full_coverage_proven": false
@@ -187,7 +187,7 @@
     }
   },
   "source_last_observed": {
-    "assaview": "2026-12-19T13:55:32.751043+09:00",
+    "assaview": "2026-12-19T16:04:40.298274+09:00",
     "bqueens": "2026-12-19T13:55:32.751043+09:00",
     "cherivu": "2026-12-19T03:24:18.424862+09:00",
     "cherrycook": "2026-12-19T13:55:32.751043+09:00",
