@@ -20,8 +20,8 @@
     "assaview": {
       "retained_records": 370,
       "seen_last_24h": 331,
-      "seen_last_48h": 335,
-      "not_reverified_last_48h": 35,
+      "seen_last_48h": 334,
+      "not_reverified_last_48h": 36,
       "full_coverage_proven": false
     },
     "bqueens": {
