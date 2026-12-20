@@ -34,8 +34,8 @@
     "cherivu": {
       "retained_records": 179,
       "seen_last_24h": 52,
-      "seen_last_48h": 80,
-      "not_reverified_last_48h": 99,
+      "seen_last_48h": 68,
+      "not_reverified_last_48h": 111,
       "full_coverage_proven": false
     },
     "cherrycook": {
