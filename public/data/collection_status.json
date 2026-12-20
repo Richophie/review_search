@@ -1,6 +1,6 @@
 {
   "as_of_date_kst": "2026-12-20",
-  "snapshot_records": 21526,
+  "snapshot_records": 21599,
   "target_records": 20000,
   "records_to_target": 0,
   "target_progress_pct": 100.0,
@@ -20,8 +20,8 @@
     "assaview": {
       "retained_records": 368,
       "seen_last_24h": 331,
-      "seen_last_48h": 337,
-      "not_reverified_last_48h": 31,
+      "seen_last_48h": 332,
+      "not_reverified_last_48h": 36,
       "full_coverage_proven": false
     },
     "bqueens": {
@@ -34,8 +34,8 @@
     "cherivu": {
       "retained_records": 175,
       "seen_last_24h": 56,
-      "seen_last_48h": 85,
-      "not_reverified_last_48h": 90,
+      "seen_last_48h": 68,
+      "not_reverified_last_48h": 107,
       "full_coverage_proven": false
     },
     "cherrycook": {
@@ -144,10 +144,10 @@
       "full_coverage_proven": false
     },
     "reviewnote": {
-      "retained_records": 10329,
-      "seen_last_24h": 2123,
-      "seen_last_48h": 2393,
-      "not_reverified_last_48h": 7936,
+      "retained_records": 10402,
+      "seen_last_24h": 1912,
+      "seen_last_48h": 2484,
+      "not_reverified_last_48h": 7918,
       "full_coverage_proven": false
     },
     "reviewplace": {
@@ -205,7 +205,7 @@
     "openreview": "2026-12-20T13:45:07.589440+09:00",
     "popomon": "2026-12-20T15:28:14.899368+09:00",
     "realreview": "2026-12-20T14:34:12.908956+09:00",
-    "reviewnote": "2026-12-20T13:45:07.589440+09:00",
+    "reviewnote": "2026-12-20T17:24:01.213057+09:00",
     "reviewplace": "2026-12-20T13:45:07.589440+09:00",
     "revu": "2026-12-20T15:28:14.899368+09:00",
     "ringble": "2026-12-17T14:38:36.362768+09:00",
@@ -213,16 +213,16 @@
     "tqueens": "2026-12-20T13:45:07.589440+09:00"
   },
   "media_counts": {
-    "네이버클립": 4377,
-    "블로그": 10681,
+    "네이버클립": 4384,
+    "블로그": 10743,
     "쇼츠": 27,
     "유튜브": 41,
-    "인스타그램": 4695,
+    "인스타그램": 4703,
     "틱톡": 6
   },
   "media_unknown": 3437,
   "deadline_unknown": 87,
-  "images_present": 21485,
+  "images_present": 21558,
   "images_missing": 41,
   "images_missing_sources": {
     "revu": 41
@@ -372,8 +372,8 @@
       "deadline_unknown": 29
     },
     "reviewnote": {
-      "records": 10329,
-      "images_present": 10329,
+      "records": 10402,
+      "images_present": 10402,
       "images_missing": 0,
       "media_unknown": 0,
       "deadline_unknown": 0
