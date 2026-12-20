@@ -96,9 +96,9 @@
     },
     "modan": {
       "retained_records": 69,
-      "seen_last_24h": 62,
-      "seen_last_48h": 66,
-      "not_reverified_last_48h": 3,
+      "seen_last_24h": 61,
+      "seen_last_48h": 65,
+      "not_reverified_last_48h": 4,
       "full_coverage_proven": false
     },
     "modootogether": {
@@ -131,7 +131,7 @@
     },
     "popomon": {
       "retained_records": 57,
-      "seen_last_24h": 18,
+      "seen_last_24h": 12,
       "seen_last_48h": 24,
       "not_reverified_last_48h": 33,
       "full_coverage_proven": false
@@ -139,8 +139,8 @@
     "realreview": {
       "retained_records": 44,
       "seen_last_24h": 41,
-      "seen_last_48h": 44,
-      "not_reverified_last_48h": 0,
+      "seen_last_48h": 41,
+      "not_reverified_last_48h": 3,
       "full_coverage_proven": false
     },
     "reviewnote": {
@@ -159,7 +159,7 @@
     },
     "revu": {
       "retained_records": 88,
-      "seen_last_24h": 44,
+      "seen_last_24h": 42,
       "seen_last_48h": 56,
       "not_reverified_last_48h": 32,
       "full_coverage_proven": false
