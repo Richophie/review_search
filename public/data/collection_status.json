@@ -1,14 +1,14 @@
 {
   "as_of_date_kst": "2026-12-20",
-  "snapshot_records": 21536,
+  "snapshot_records": 21526,
   "target_records": 20000,
   "records_to_target": 0,
   "target_progress_pct": 100.0,
   "platforms_with_records": 24,
   "source_scan_status": {
     "gangnammat": {
-      "last_scan_at": "2026-12-19T06:45:52.438889+00:00",
-      "verified_during_last_scan": 294,
+      "last_scan_at": "2026-12-20T06:53:45.424801+00:00",
+      "verified_during_last_scan": 266,
       "discovered_list_urls": 19,
       "scan_complete": false,
       "traversal_capped": false,
@@ -82,7 +82,7 @@
     },
     "gangnammat": {
       "retained_records": 1169,
-      "seen_last_24h": 294,
+      "seen_last_24h": 266,
       "seen_last_48h": 429,
       "not_reverified_last_48h": 740,
       "full_coverage_proven": false
@@ -132,8 +132,8 @@
     "popomon": {
       "retained_records": 62,
       "seen_last_24h": 17,
-      "seen_last_48h": 29,
-      "not_reverified_last_48h": 33,
+      "seen_last_48h": 23,
+      "not_reverified_last_48h": 39,
       "full_coverage_proven": false
     },
     "realreview": {
@@ -158,9 +158,9 @@
       "full_coverage_proven": false
     },
     "revu": {
-      "retained_records": 88,
+      "retained_records": 78,
       "seen_last_24h": 43,
-      "seen_last_48h": 57,
+      "seen_last_48h": 47,
       "not_reverified_last_48h": 31,
       "full_coverage_proven": false
     },
@@ -196,7 +196,7 @@
     "dinnerqueen": "2026-12-20T13:45:07.589440+09:00",
     "fourblog": "2026-12-20T13:45:07.589440+09:00",
     "gaboja": "2026-12-20T13:45:07.589440+09:00",
-    "gangnammat": "2026-12-20T13:45:07.589440+09:00",
+    "gangnammat": "2026-12-20T15:52:56.416593+09:00",
     "huki": "2026-12-20T13:45:07.589440+09:00",
     "modan": "2026-12-20T14:43:45.246771+09:00",
     "modootogether": "2026-12-20T13:45:07.589440+09:00",
@@ -214,15 +214,15 @@
   },
   "media_counts": {
     "네이버클립": 4377,
-    "블로그": 10685,
+    "블로그": 10681,
     "쇼츠": 27,
     "유튜브": 41,
-    "인스타그램": 4701,
+    "인스타그램": 4695,
     "틱톡": 6
   },
   "media_unknown": 3437,
-  "deadline_unknown": 97,
-  "images_present": 21495,
+  "deadline_unknown": 87,
+  "images_present": 21485,
   "images_missing": 41,
   "images_missing_sources": {
     "revu": 41
@@ -386,11 +386,11 @@
       "deadline_unknown": 0
     },
     "revu": {
-      "records": 88,
-      "images_present": 47,
+      "records": 78,
+      "images_present": 37,
       "images_missing": 41,
       "media_unknown": 3,
-      "deadline_unknown": 38
+      "deadline_unknown": 28
     },
     "ringble": {
       "records": 60,
