@@ -62,15 +62,15 @@
     "dinnerqueen": {
       "retained_records": 8398,
       "seen_last_24h": 2523,
-      "seen_last_48h": 6762,
-      "not_reverified_last_48h": 1636,
+      "seen_last_48h": 5382,
+      "not_reverified_last_48h": 3016,
       "full_coverage_proven": false
     },
     "fourblog": {
       "retained_records": 263,
       "seen_last_24h": 111,
-      "seen_last_48h": 125,
-      "not_reverified_last_48h": 138,
+      "seen_last_48h": 116,
+      "not_reverified_last_48h": 147,
       "full_coverage_proven": false
     },
     "gaboja": {
@@ -111,8 +111,8 @@
     "mrblog": {
       "retained_records": 24,
       "seen_last_24h": 13,
-      "seen_last_48h": 23,
-      "not_reverified_last_48h": 1,
+      "seen_last_48h": 21,
+      "not_reverified_last_48h": 3,
       "full_coverage_proven": false
     },
     "openreview": {
@@ -139,8 +139,8 @@
     "reviewnote": {
       "retained_records": 8877,
       "seen_last_24h": 1919,
-      "seen_last_48h": 2236,
-      "not_reverified_last_48h": 6641,
+      "seen_last_48h": 2225,
+      "not_reverified_last_48h": 6652,
       "full_coverage_proven": false
     },
     "reviewplace": {
