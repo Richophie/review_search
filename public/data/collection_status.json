@@ -96,9 +96,9 @@
     },
     "modan": {
       "retained_records": 71,
-      "seen_last_24h": 54,
-      "seen_last_48h": 68,
-      "not_reverified_last_48h": 3,
+      "seen_last_24h": 49,
+      "seen_last_48h": 67,
+      "not_reverified_last_48h": 4,
       "full_coverage_proven": false
     },
     "modootogether": {
@@ -196,7 +196,7 @@
     "mrblog": "2026-12-21T14:17:28.308587+09:00",
     "openreview": "2026-12-20T13:45:07.589440+09:00",
     "popomon": "2026-12-21T02:49:11.424816+09:00",
-    "realreview": "2026-12-21T14:17:28.308587+09:00",
+    "realreview": "2026-12-21T15:11:43.093215+09:00",
     "reviewnote": "2026-12-21T14:17:28.308587+09:00",
     "reviewplace": "2026-12-21T14:17:28.308587+09:00",
     "revu": "2026-12-21T02:49:11.424816+09:00",
