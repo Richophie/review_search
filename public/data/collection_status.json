@@ -1,6 +1,6 @@
 {
   "as_of_date_kst": "2026-12-21",
-  "snapshot_records": 20055,
+  "snapshot_records": 20095,
   "target_records": 20000,
   "records_to_target": 0,
   "target_progress_pct": 100.0,
@@ -82,9 +82,9 @@
     },
     "gangnammat": {
       "retained_records": 1022,
-      "seen_last_24h": 292,
-      "seen_last_48h": 320,
-      "not_reverified_last_48h": 702,
+      "seen_last_24h": 54,
+      "seen_last_48h": 292,
+      "not_reverified_last_48h": 730,
       "full_coverage_proven": false
     },
     "huki": {
@@ -123,9 +123,9 @@
       "full_coverage_proven": false
     },
     "popomon": {
-      "retained_records": 63,
-      "seen_last_24h": 12,
-      "seen_last_48h": 23,
+      "retained_records": 69,
+      "seen_last_24h": 18,
+      "seen_last_48h": 29,
       "not_reverified_last_48h": 40,
       "full_coverage_proven": false
     },
@@ -151,9 +151,9 @@
       "full_coverage_proven": false
     },
     "revu": {
-      "retained_records": 58,
-      "seen_last_24h": 42,
-      "seen_last_48h": 44,
+      "retained_records": 92,
+      "seen_last_24h": 76,
+      "seen_last_48h": 78,
       "not_reverified_last_48h": 14,
       "full_coverage_proven": false
     },
@@ -195,30 +195,30 @@
     "modootogether": "2026-12-21T14:17:28.308587+09:00",
     "mrblog": "2026-12-21T14:17:28.308587+09:00",
     "openreview": "2026-12-20T13:45:07.589440+09:00",
-    "popomon": "2026-12-21T02:49:11.424816+09:00",
+    "popomon": "2026-12-21T16:19:58.406221+09:00",
     "realreview": "2026-12-21T15:11:43.093215+09:00",
     "reviewnote": "2026-12-21T14:17:28.308587+09:00",
     "reviewplace": "2026-12-21T14:17:28.308587+09:00",
-    "revu": "2026-12-21T02:49:11.424816+09:00",
+    "revu": "2026-12-21T16:19:58.406221+09:00",
     "ringble": "2026-12-17T14:38:36.362768+09:00",
     "storyn": "2026-12-21T14:17:28.308587+09:00",
     "tqueens": "2026-12-21T14:17:28.308587+09:00"
   },
   "media_counts": {
-    "네이버클립": 4265,
-    "블로그": 9408,
+    "네이버클립": 4266,
+    "블로그": 9431,
     "쇼츠": 23,
-    "스레드": 1,
+    "스레드": 2,
     "유튜브": 34,
-    "인스타그램": 4465,
-    "틱톡": 3
+    "인스타그램": 4478,
+    "틱톡": 4
   },
-  "media_unknown": 3413,
-  "deadline_unknown": 97,
-  "images_present": 20029,
-  "images_missing": 26,
+  "media_unknown": 3414,
+  "deadline_unknown": 113,
+  "images_present": 20057,
+  "images_missing": 38,
   "images_missing_sources": {
-    "revu": 26
+    "revu": 38
   },
   "media_unknown_sources": {
     "assaview": 45,
@@ -230,7 +230,7 @@
     "openreview": 1,
     "popomon": 5,
     "realreview": 24,
-    "revu": 3,
+    "revu": 4,
     "tqueens": 67
   },
   "published_today_confirmed": 3,
@@ -342,8 +342,8 @@
       "deadline_unknown": 0
     },
     "popomon": {
-      "records": 63,
-      "images_present": 63,
+      "records": 69,
+      "images_present": 69,
       "images_missing": 0,
       "media_unknown": 5,
       "deadline_unknown": 0
@@ -370,11 +370,11 @@
       "deadline_unknown": 0
     },
     "revu": {
-      "records": 58,
-      "images_present": 32,
-      "images_missing": 26,
-      "media_unknown": 3,
-      "deadline_unknown": 35
+      "records": 92,
+      "images_present": 54,
+      "images_missing": 38,
+      "media_unknown": 4,
+      "deadline_unknown": 51
     },
     "ringble": {
       "records": 43,
