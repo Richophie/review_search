@@ -1,14 +1,14 @@
 {
   "as_of_date_kst": "2026-12-21",
-  "snapshot_records": 20095,
+  "snapshot_records": 20280,
   "target_records": 20000,
   "records_to_target": 0,
   "target_progress_pct": 100.0,
   "platforms_with_records": 23,
   "source_scan_status": {
     "gangnammat": {
-      "last_scan_at": "2026-12-20T06:53:45.424801+00:00",
-      "verified_during_last_scan": 266,
+      "last_scan_at": "2026-12-21T07:40:44.511537+00:00",
+      "verified_during_last_scan": 265,
       "discovered_list_urls": 19,
       "scan_complete": false,
       "traversal_capped": false,
@@ -81,9 +81,9 @@
       "full_coverage_proven": false
     },
     "gangnammat": {
-      "retained_records": 1022,
-      "seen_last_24h": 54,
-      "seen_last_48h": 292,
+      "retained_records": 1207,
+      "seen_last_24h": 315,
+      "seen_last_48h": 477,
       "not_reverified_last_48h": 730,
       "full_coverage_proven": false
     },
@@ -189,7 +189,7 @@
     "dinnerqueen": "2026-12-21T14:17:28.308587+09:00",
     "fourblog": "2026-12-21T14:17:28.308587+09:00",
     "gaboja": "2026-12-21T14:17:28.308587+09:00",
-    "gangnammat": "2026-12-21T14:17:28.308587+09:00",
+    "gangnammat": "2026-12-21T16:39:44.966209+09:00",
     "huki": "2026-12-21T14:17:28.308587+09:00",
     "modan": "2026-12-21T15:29:21.017578+09:00",
     "modootogether": "2026-12-21T14:17:28.308587+09:00",
@@ -205,8 +205,8 @@
     "tqueens": "2026-12-21T14:17:28.308587+09:00"
   },
   "media_counts": {
-    "네이버클립": 4266,
-    "블로그": 9431,
+    "네이버클립": 4270,
+    "블로그": 9612,
     "쇼츠": 23,
     "스레드": 2,
     "유튜브": 34,
@@ -215,7 +215,7 @@
   },
   "media_unknown": 3414,
   "deadline_unknown": 113,
-  "images_present": 20057,
+  "images_present": 20242,
   "images_missing": 38,
   "images_missing_sources": {
     "revu": 38
@@ -300,8 +300,8 @@
       "deadline_unknown": 0
     },
     "gangnammat": {
-      "records": 1022,
-      "images_present": 1022,
+      "records": 1207,
+      "images_present": 1207,
       "images_missing": 0,
       "media_unknown": 0,
       "deadline_unknown": 0
