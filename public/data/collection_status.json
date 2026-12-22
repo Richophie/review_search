@@ -82,7 +82,7 @@
     },
     "modan": {
       "retained_records": 68,
-      "seen_last_24h": 45,
+      "seen_last_24h": 58,
       "seen_last_48h": 63,
       "not_reverified_last_48h": 5,
       "full_coverage_proven": false
@@ -175,7 +175,7 @@
     "gaboja": "2026-12-22T15:32:46.174649+09:00",
     "gangnammat": "2026-12-22T15:32:46.174649+09:00",
     "huki": "2026-12-22T15:32:46.174649+09:00",
-    "modan": "2026-12-22T15:32:46.174649+09:00",
+    "modan": "2026-12-22T16:06:06.770130+09:00",
     "modootogether": "2026-12-22T15:32:46.174649+09:00",
     "mrblog": "2026-12-22T15:32:46.174649+09:00",
     "openreview": "2026-12-22T15:32:46.174649+09:00",
@@ -193,11 +193,11 @@
     "블로그": 9610,
     "쇼츠": 21,
     "스레드": 3,
-    "유튜브": 31,
+    "유튜브": 32,
     "인스타그램": 4111,
     "틱톡": 4
   },
-  "media_unknown": 2595,
+  "media_unknown": 2594,
   "deadline_unknown": 124,
   "images_present": 18380,
   "images_missing": 33,
@@ -209,7 +209,7 @@
     "bqueens": 67,
     "dinnerqueen": 2298,
     "fourblog": 1,
-    "modan": 67,
+    "modan": 66,
     "popomon": 6,
     "realreview": 25,
     "reviewplace": 2,
@@ -286,7 +286,7 @@
       "records": 68,
       "images_present": 68,
       "images_missing": 0,
-      "media_unknown": 67,
+      "media_unknown": 66,
       "deadline_unknown": 0
     },
     "modootogether": {
