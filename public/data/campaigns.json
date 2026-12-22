@@ -536624,37 +536624,6 @@
 "media_evidence": "revu_public_card"
 },
 {
-"id": "revu:1454106",
-"source_id": "revu",
-"original_url": "https://webview.revu.net/campaign/1454106",
-"title": "[햇살푸드]한우품은 소스 함박스테이크",
-"description": "함박 스테이크 3팩",
-"benefit": "함박 스테이크 3팩",
-"image_url": "https://files.weble.net/campaign/data/1454106/thumb200_1bdc65496298c7b495a89c0c54dd1c75.jpg?bust=1797748104657",
-"country_code": "KR",
-"region_sido": null,
-"region_text": null,
-"category": "기타",
-"campaign_type": null,
-"channels": [
-"블로그"
-],
-"slots": 30,
-"applicants": 1630,
-"apply_deadline": null,
-"deadline_precision": "unknown",
-"open_verified": true,
-"first_seen_at": "2026-12-18T15:41:18.874122+09:00",
-"published_at": null,
-"last_seen_at": "2026-12-20T15:28:14.899368+09:00",
-"timezone": "Asia/Seoul",
-"competition_ratio": 54.333333333333336,
-"remaining_slots": 0,
-"dedupe_key": "햇살푸드한우품은소스함박스테이크",
-"search_text": "[햇살푸드]한우품은 소스 함박스테이크 함박 스테이크 3팩 함박 스테이크 3팩 기타 블로그",
-"media_evidence": "revu_public_card"
-},
-{
 "id": "revu:1454253",
 "source_id": "revu",
 "original_url": "https://webview.revu.net/campaign/1454253",
