@@ -1,8 +1,8 @@
 {
   "as_of_date_kst": "2026-12-22",
-  "snapshot_records": 18661,
+  "snapshot_records": 18663,
   "target_records": 20000,
-  "records_to_target": 1339,
+  "records_to_target": 1337,
   "target_progress_pct": 93.31,
   "platforms_with_records": 21,
   "source_scan_status": {
@@ -18,9 +18,9 @@
   },
   "source_observation_freshness": {
     "assaview": {
-      "retained_records": 380,
-      "seen_last_24h": 338,
-      "seen_last_48h": 350,
+      "retained_records": 382,
+      "seen_last_24h": 340,
+      "seen_last_48h": 352,
       "not_reverified_last_48h": 30,
       "full_coverage_proven": false
     },
@@ -166,7 +166,7 @@
     }
   },
   "source_last_observed": {
-    "assaview": "2026-12-22T15:32:46.174649+09:00",
+    "assaview": "2026-12-22T17:02:51.704872+09:00",
     "bqueens": "2026-12-22T15:32:46.174649+09:00",
     "cherivu": "2026-12-22T16:58:01.561306+09:00",
     "cherrycook": "2026-12-22T15:32:46.174649+09:00",
@@ -190,22 +190,22 @@
   },
   "media_counts": {
     "네이버클립": 3648,
-    "블로그": 9842,
+    "블로그": 9843,
     "쇼츠": 21,
     "스레드": 3,
     "유튜브": 32,
     "인스타그램": 4120,
     "틱톡": 4
   },
-  "media_unknown": 2596,
+  "media_unknown": 2597,
   "deadline_unknown": 142,
-  "images_present": 18616,
+  "images_present": 18618,
   "images_missing": 45,
   "images_missing_sources": {
     "revu": 45
   },
   "media_unknown_sources": {
-    "assaview": 45,
+    "assaview": 46,
     "bqueens": 67,
     "cherivu": 1,
     "dinnerqueen": 2298,
@@ -221,10 +221,10 @@
   "duplicate_id_or_original_url_count": 0,
   "sources": {
     "assaview": {
-      "records": 380,
-      "images_present": 380,
+      "records": 382,
+      "images_present": 382,
       "images_missing": 0,
-      "media_unknown": 45,
+      "media_unknown": 46,
       "deadline_unknown": 0
     },
     "bqueens": {
