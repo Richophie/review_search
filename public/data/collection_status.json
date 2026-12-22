@@ -1,9 +1,9 @@
 {
   "as_of_date_kst": "2026-12-22",
-  "snapshot_records": 18637,
+  "snapshot_records": 18661,
   "target_records": 20000,
-  "records_to_target": 1363,
-  "target_progress_pct": 93.19,
+  "records_to_target": 1339,
+  "target_progress_pct": 93.31,
   "platforms_with_records": 21,
   "source_scan_status": {
     "gangnammat": {
@@ -19,7 +19,7 @@
   "source_observation_freshness": {
     "assaview": {
       "retained_records": 380,
-      "seen_last_24h": 339,
+      "seen_last_24h": 338,
       "seen_last_48h": 350,
       "not_reverified_last_48h": 30,
       "full_coverage_proven": false
@@ -32,10 +32,10 @@
       "full_coverage_proven": false
     },
     "cherivu": {
-      "retained_records": 169,
-      "seen_last_24h": 0,
-      "seen_last_48h": 84,
-      "not_reverified_last_48h": 85,
+      "retained_records": 193,
+      "seen_last_24h": 58,
+      "seen_last_48h": 113,
+      "not_reverified_last_48h": 80,
       "full_coverage_proven": false
     },
     "cherrycook": {
@@ -168,7 +168,7 @@
   "source_last_observed": {
     "assaview": "2026-12-22T15:32:46.174649+09:00",
     "bqueens": "2026-12-22T15:32:46.174649+09:00",
-    "cherivu": "2026-12-21T16:55:25.978540+09:00",
+    "cherivu": "2026-12-22T16:58:01.561306+09:00",
     "cherrycook": "2026-12-22T15:32:46.174649+09:00",
     "dinnerqueen": "2026-12-22T15:32:46.174649+09:00",
     "fourblog": "2026-12-22T03:50:34.050655+09:00",
@@ -190,16 +190,16 @@
   },
   "media_counts": {
     "네이버클립": 3648,
-    "블로그": 9819,
+    "블로그": 9842,
     "쇼츠": 21,
     "스레드": 3,
     "유튜브": 32,
     "인스타그램": 4120,
     "틱톡": 4
   },
-  "media_unknown": 2595,
-  "deadline_unknown": 135,
-  "images_present": 18592,
+  "media_unknown": 2596,
+  "deadline_unknown": 142,
+  "images_present": 18616,
   "images_missing": 45,
   "images_missing_sources": {
     "revu": 45
@@ -207,6 +207,7 @@
   "media_unknown_sources": {
     "assaview": 45,
     "bqueens": 67,
+    "cherivu": 1,
     "dinnerqueen": 2298,
     "fourblog": 1,
     "modan": 66,
@@ -234,11 +235,11 @@
       "deadline_unknown": 0
     },
     "cherivu": {
-      "records": 169,
-      "images_present": 169,
+      "records": 193,
+      "images_present": 193,
       "images_missing": 0,
-      "media_unknown": 0,
-      "deadline_unknown": 27
+      "media_unknown": 1,
+      "deadline_unknown": 34
     },
     "cherrycook": {
       "records": 38,
