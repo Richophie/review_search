@@ -19,7 +19,7 @@
   "source_observation_freshness": {
     "assaview": {
       "retained_records": 368,
-      "seen_last_24h": 340,
+      "seen_last_24h": 333,
       "seen_last_48h": 344,
       "not_reverified_last_48h": 24,
       "full_coverage_proven": false
@@ -110,14 +110,14 @@
     },
     "popomon": {
       "retained_records": 74,
-      "seen_last_24h": 24,
+      "seen_last_24h": 18,
       "seen_last_48h": 30,
       "not_reverified_last_48h": 44,
       "full_coverage_proven": false
     },
     "realreview": {
       "retained_records": 20,
-      "seen_last_24h": 20,
+      "seen_last_24h": 18,
       "seen_last_48h": 20,
       "not_reverified_last_48h": 0,
       "full_coverage_proven": false
@@ -138,7 +138,7 @@
     },
     "revu": {
       "retained_records": 91,
-      "seen_last_24h": 79,
+      "seen_last_24h": 52,
       "seen_last_48h": 87,
       "not_reverified_last_48h": 4,
       "full_coverage_proven": false
