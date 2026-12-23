@@ -41,22 +41,22 @@
     "cherrycook": {
       "retained_records": 20,
       "seen_last_24h": 13,
-      "seen_last_48h": 20,
-      "not_reverified_last_48h": 0,
+      "seen_last_48h": 15,
+      "not_reverified_last_48h": 5,
       "full_coverage_proven": false
     },
     "dinnerqueen": {
       "retained_records": 3269,
       "seen_last_24h": 1885,
-      "seen_last_48h": 3178,
-      "not_reverified_last_48h": 91,
+      "seen_last_48h": 3154,
+      "not_reverified_last_48h": 115,
       "full_coverage_proven": false
     },
     "fourblog": {
       "retained_records": 175,
       "seen_last_24h": 0,
-      "seen_last_48h": 70,
-      "not_reverified_last_48h": 105,
+      "seen_last_48h": 0,
+      "not_reverified_last_48h": 175,
       "full_coverage_proven": false
     },
     "gaboja": {
@@ -69,8 +69,8 @@
     "gangnammat": {
       "retained_records": 1017,
       "seen_last_24h": 334,
-      "seen_last_48h": 582,
-      "not_reverified_last_48h": 435,
+      "seen_last_48h": 558,
+      "not_reverified_last_48h": 459,
       "full_coverage_proven": false
     },
     "huki": {
@@ -83,8 +83,8 @@
     "modan": {
       "retained_records": 61,
       "seen_last_24h": 41,
-      "seen_last_48h": 56,
-      "not_reverified_last_48h": 5,
+      "seen_last_48h": 55,
+      "not_reverified_last_48h": 6,
       "full_coverage_proven": false
     },
     "modootogether": {
@@ -97,8 +97,8 @@
     "mrblog": {
       "retained_records": 19,
       "seen_last_24h": 11,
-      "seen_last_48h": 19,
-      "not_reverified_last_48h": 0,
+      "seen_last_48h": 18,
+      "not_reverified_last_48h": 1,
       "full_coverage_proven": false
     },
     "openreview": {
@@ -125,8 +125,8 @@
     "reviewnote": {
       "retained_records": 10355,
       "seen_last_24h": 1468,
-      "seen_last_48h": 2557,
-      "not_reverified_last_48h": 7798,
+      "seen_last_48h": 2486,
+      "not_reverified_last_48h": 7869,
       "full_coverage_proven": false
     },
     "reviewplace": {
