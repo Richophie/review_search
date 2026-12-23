@@ -124,9 +124,9 @@
     },
     "reviewnote": {
       "retained_records": 10720,
-      "seen_last_24h": 2487,
-      "seen_last_48h": 3963,
-      "not_reverified_last_48h": 6757,
+      "seen_last_24h": 1483,
+      "seen_last_48h": 2560,
+      "not_reverified_last_48h": 8160,
       "full_coverage_proven": false
     },
     "reviewplace": {
