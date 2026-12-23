@@ -1,9 +1,9 @@
 {
   "as_of_date_kst": "2026-12-23",
-  "snapshot_records": 15511,
+  "snapshot_records": 15525,
   "target_records": 20000,
-  "records_to_target": 4489,
-  "target_progress_pct": 77.56,
+  "records_to_target": 4475,
+  "target_progress_pct": 77.62,
   "platforms_with_records": 21,
   "source_scan_status": {
     "gangnammat": {
@@ -32,10 +32,10 @@
       "full_coverage_proven": false
     },
     "cherivu": {
-      "retained_records": 186,
-      "seen_last_24h": 88,
-      "seen_last_48h": 104,
-      "not_reverified_last_48h": 82,
+      "retained_records": 200,
+      "seen_last_24h": 106,
+      "seen_last_48h": 121,
+      "not_reverified_last_48h": 79,
       "full_coverage_proven": false
     },
     "cherrycook": {
@@ -168,7 +168,7 @@
   "source_last_observed": {
     "assaview": "2026-12-23T14:49:04.330094+09:00",
     "bqueens": "2026-12-23T14:49:04.330094+09:00",
-    "cherivu": "2026-12-23T05:01:50.023386+09:00",
+    "cherivu": "2026-12-23T16:51:21.702471+09:00",
     "cherrycook": "2026-12-23T14:49:04.330094+09:00",
     "dinnerqueen": "2026-12-23T14:49:04.330094+09:00",
     "fourblog": "2026-12-22T03:50:34.050655+09:00",
@@ -190,16 +190,16 @@
   },
   "media_counts": {
     "네이버클립": 2500,
-    "블로그": 10360,
+    "블로그": 10373,
     "쇼츠": 24,
     "스레드": 3,
     "유튜브": 34,
     "인스타그램": 3224,
     "틱톡": 6
   },
-  "media_unknown": 1116,
-  "deadline_unknown": 123,
-  "images_present": 15483,
+  "media_unknown": 1117,
+  "deadline_unknown": 115,
+  "images_present": 15497,
   "images_missing": 28,
   "images_missing_sources": {
     "revu": 28
@@ -207,7 +207,7 @@
   "media_unknown_sources": {
     "assaview": 44,
     "bqueens": 65,
-    "cherivu": 1,
+    "cherivu": 2,
     "dinnerqueen": 811,
     "modan": 64,
     "popomon": 8,
@@ -234,11 +234,11 @@
       "deadline_unknown": 0
     },
     "cherivu": {
-      "records": 186,
-      "images_present": 186,
+      "records": 200,
+      "images_present": 200,
       "images_missing": 0,
-      "media_unknown": 1,
-      "deadline_unknown": 35
+      "media_unknown": 2,
+      "deadline_unknown": 27
     },
     "cherrycook": {
       "records": 34,
