@@ -1,9 +1,9 @@
 {
   "as_of_date_kst": "2026-12-23",
-  "snapshot_records": 15525,
+  "snapshot_records": 15531,
   "target_records": 20000,
-  "records_to_target": 4475,
-  "target_progress_pct": 77.62,
+  "records_to_target": 4469,
+  "target_progress_pct": 77.66,
   "platforms_with_records": 21,
   "source_scan_status": {
     "gangnammat": {
@@ -18,10 +18,10 @@
   },
   "source_observation_freshness": {
     "assaview": {
-      "retained_records": 373,
-      "seen_last_24h": 337,
-      "seen_last_48h": 346,
-      "not_reverified_last_48h": 27,
+      "retained_records": 382,
+      "seen_last_24h": 346,
+      "seen_last_48h": 354,
+      "not_reverified_last_48h": 28,
       "full_coverage_proven": false
     },
     "bqueens": {
@@ -32,10 +32,10 @@
       "full_coverage_proven": false
     },
     "cherivu": {
-      "retained_records": 200,
-      "seen_last_24h": 106,
-      "seen_last_48h": 121,
-      "not_reverified_last_48h": 79,
+      "retained_records": 197,
+      "seen_last_24h": 85,
+      "seen_last_48h": 106,
+      "not_reverified_last_48h": 91,
       "full_coverage_proven": false
     },
     "cherrycook": {
@@ -166,7 +166,7 @@
     }
   },
   "source_last_observed": {
-    "assaview": "2026-12-23T14:49:04.330094+09:00",
+    "assaview": "2026-12-23T16:56:20.510913+09:00",
     "bqueens": "2026-12-23T14:49:04.330094+09:00",
     "cherivu": "2026-12-23T16:51:21.702471+09:00",
     "cherrycook": "2026-12-23T14:49:04.330094+09:00",
@@ -194,18 +194,18 @@
     "쇼츠": 24,
     "스레드": 3,
     "유튜브": 34,
-    "인스타그램": 3224,
+    "인스타그램": 3228,
     "틱톡": 6
   },
-  "media_unknown": 1117,
-  "deadline_unknown": 115,
-  "images_present": 15497,
+  "media_unknown": 1119,
+  "deadline_unknown": 112,
+  "images_present": 15503,
   "images_missing": 28,
   "images_missing_sources": {
     "revu": 28
   },
   "media_unknown_sources": {
-    "assaview": 44,
+    "assaview": 46,
     "bqueens": 65,
     "cherivu": 2,
     "dinnerqueen": 811,
@@ -220,10 +220,10 @@
   "duplicate_id_or_original_url_count": 0,
   "sources": {
     "assaview": {
-      "records": 373,
-      "images_present": 373,
+      "records": 382,
+      "images_present": 382,
       "images_missing": 0,
-      "media_unknown": 44,
+      "media_unknown": 46,
       "deadline_unknown": 0
     },
     "bqueens": {
@@ -234,11 +234,11 @@
       "deadline_unknown": 0
     },
     "cherivu": {
-      "records": 200,
-      "images_present": 200,
+      "records": 197,
+      "images_present": 197,
       "images_missing": 0,
       "media_unknown": 2,
-      "deadline_unknown": 27
+      "deadline_unknown": 24
     },
     "cherrycook": {
       "records": 34,
