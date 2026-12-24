@@ -1,9 +1,9 @@
 {
   "as_of_date_kst": "2026-12-24",
-  "snapshot_records": 17654,
+  "snapshot_records": 17647,
   "target_records": 20000,
-  "records_to_target": 2346,
-  "target_progress_pct": 88.27,
+  "records_to_target": 2353,
+  "target_progress_pct": 88.23,
   "platforms_with_records": 21,
   "source_scan_status": {
     "gangnammat": {
@@ -18,9 +18,9 @@
   },
   "source_observation_freshness": {
     "assaview": {
-      "retained_records": 369,
-      "seen_last_24h": 327,
-      "seen_last_48h": 342,
+      "retained_records": 372,
+      "seen_last_24h": 328,
+      "seen_last_48h": 345,
       "not_reverified_last_48h": 27,
       "full_coverage_proven": false
     },
@@ -32,10 +32,10 @@
       "full_coverage_proven": false
     },
     "cherivu": {
-      "retained_records": 201,
+      "retained_records": 191,
       "seen_last_24h": 54,
-      "seen_last_48h": 131,
-      "not_reverified_last_48h": 70,
+      "seen_last_48h": 112,
+      "not_reverified_last_48h": 79,
       "full_coverage_proven": false
     },
     "cherrycook": {
@@ -166,7 +166,7 @@
     }
   },
   "source_last_observed": {
-    "assaview": "2026-12-24T14:53:07.085908+09:00",
+    "assaview": "2026-12-24T16:56:28.083260+09:00",
     "bqueens": "2026-12-24T14:53:07.085908+09:00",
     "cherivu": "2026-12-24T16:53:02.095586+09:00",
     "cherrycook": "2026-12-24T14:53:07.085908+09:00",
@@ -190,16 +190,16 @@
   },
   "media_counts": {
     "네이버클립": 2688,
-    "블로그": 10823,
+    "블로그": 10815,
     "쇼츠": 25,
     "스레드": 3,
     "유튜브": 37,
-    "인스타그램": 4232,
+    "인스타그램": 4234,
     "틱톡": 8
   },
-  "media_unknown": 1721,
-  "deadline_unknown": 110,
-  "images_present": 17610,
+  "media_unknown": 1720,
+  "deadline_unknown": 100,
+  "images_present": 17603,
   "images_missing": 44,
   "images_missing_sources": {
     "revu": 44
@@ -207,7 +207,7 @@
   "media_unknown_sources": {
     "assaview": 43,
     "bqueens": 65,
-    "cherivu": 2,
+    "cherivu": 1,
     "dinnerqueen": 1403,
     "modan": 62,
     "popomon": 8,
@@ -221,8 +221,8 @@
   "duplicate_id_or_original_url_count": 0,
   "sources": {
     "assaview": {
-      "records": 369,
-      "images_present": 369,
+      "records": 372,
+      "images_present": 372,
       "images_missing": 0,
       "media_unknown": 43,
       "deadline_unknown": 0
@@ -235,11 +235,11 @@
       "deadline_unknown": 0
     },
     "cherivu": {
-      "records": 201,
-      "images_present": 201,
+      "records": 191,
+      "images_present": 191,
       "images_missing": 0,
-      "media_unknown": 2,
-      "deadline_unknown": 19
+      "media_unknown": 1,
+      "deadline_unknown": 9
     },
     "cherrycook": {
       "records": 27,
