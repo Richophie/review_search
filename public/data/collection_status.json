@@ -1,9 +1,9 @@
 {
   "as_of_date_kst": "2026-12-24",
-  "snapshot_records": 17647,
+  "snapshot_records": 17969,
   "target_records": 20000,
-  "records_to_target": 2353,
-  "target_progress_pct": 88.23,
+  "records_to_target": 2031,
+  "target_progress_pct": 89.84,
   "platforms_with_records": 21,
   "source_scan_status": {
     "gangnammat": {
@@ -20,8 +20,8 @@
     "assaview": {
       "retained_records": 372,
       "seen_last_24h": 328,
-      "seen_last_48h": 345,
-      "not_reverified_last_48h": 27,
+      "seen_last_48h": 341,
+      "not_reverified_last_48h": 31,
       "full_coverage_proven": false
     },
     "bqueens": {
@@ -123,9 +123,9 @@
       "full_coverage_proven": false
     },
     "reviewnote": {
-      "retained_records": 10448,
-      "seen_last_24h": 1558,
-      "seen_last_48h": 2577,
+      "retained_records": 10770,
+      "seen_last_24h": 1455,
+      "seen_last_48h": 2899,
       "not_reverified_last_48h": 7871,
       "full_coverage_proven": false
     },
@@ -181,7 +181,7 @@
     "openreview": "2026-12-24T14:53:07.085908+09:00",
     "popomon": "2026-12-24T16:28:54.495893+09:00",
     "realreview": "2026-12-24T15:38:51.073721+09:00",
-    "reviewnote": "2026-12-24T14:53:07.085908+09:00",
+    "reviewnote": "2026-12-24T17:59:51.247134+09:00",
     "reviewplace": "2026-12-24T14:53:07.085908+09:00",
     "revu": "2026-12-24T16:28:54.495893+09:00",
     "ringble": "2026-12-16T20:40:12.274927+09:00",
@@ -189,17 +189,17 @@
     "tqueens": "2026-12-24T14:53:07.085908+09:00"
   },
   "media_counts": {
-    "네이버클립": 2688,
-    "블로그": 10815,
+    "네이버클립": 2713,
+    "블로그": 11107,
     "쇼츠": 25,
     "스레드": 3,
     "유튜브": 37,
-    "인스타그램": 4234,
+    "인스타그램": 4264,
     "틱톡": 8
   },
   "media_unknown": 1720,
   "deadline_unknown": 100,
-  "images_present": 17603,
+  "images_present": 17925,
   "images_missing": 44,
   "images_missing_sources": {
     "revu": 44
@@ -326,8 +326,8 @@
       "deadline_unknown": 43
     },
     "reviewnote": {
-      "records": 10448,
-      "images_present": 10448,
+      "records": 10770,
+      "images_present": 10770,
       "images_missing": 0,
       "media_unknown": 0,
       "deadline_unknown": 0
