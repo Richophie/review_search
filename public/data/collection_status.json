@@ -1,9 +1,9 @@
 {
   "as_of_date_kst": "2026-12-24",
-  "snapshot_records": 17632,
+  "snapshot_records": 17633,
   "target_records": 20000,
-  "records_to_target": 2368,
-  "target_progress_pct": 88.16,
+  "records_to_target": 2367,
+  "target_progress_pct": 88.17,
   "platforms_with_records": 21,
   "source_scan_status": {
     "gangnammat": {
@@ -33,7 +33,7 @@
     },
     "cherivu": {
       "retained_records": 180,
-      "seen_last_24h": 55,
+      "seen_last_24h": 0,
       "seen_last_48h": 106,
       "not_reverified_last_48h": 74,
       "full_coverage_proven": false
@@ -69,8 +69,8 @@
     "gangnammat": {
       "retained_records": 1236,
       "seen_last_24h": 354,
-      "seen_last_48h": 756,
-      "not_reverified_last_48h": 480,
+      "seen_last_48h": 576,
+      "not_reverified_last_48h": 660,
       "full_coverage_proven": false
     },
     "huki": {
@@ -88,9 +88,9 @@
       "full_coverage_proven": false
     },
     "modootogether": {
-      "retained_records": 15,
-      "seen_last_24h": 12,
-      "seen_last_48h": 12,
+      "retained_records": 16,
+      "seen_last_24h": 13,
+      "seen_last_48h": 13,
       "not_reverified_last_48h": 3,
       "full_coverage_proven": false
     },
@@ -176,7 +176,7 @@
     "gangnammat": "2026-12-24T16:43:23.585414+09:00",
     "huki": "2026-12-24T14:53:07.085908+09:00",
     "modan": "2026-12-24T15:49:47.447361+09:00",
-    "modootogether": "2026-12-24T14:53:07.085908+09:00",
+    "modootogether": "2026-12-24T16:51:03.882123+09:00",
     "mrblog": "2026-12-24T14:53:07.085908+09:00",
     "openreview": "2026-12-24T14:53:07.085908+09:00",
     "popomon": "2026-12-24T16:28:54.495893+09:00",
@@ -194,12 +194,12 @@
     "쇼츠": 25,
     "스레드": 3,
     "유튜브": 37,
-    "인스타그램": 4231,
+    "인스타그램": 4232,
     "틱톡": 8
   },
   "media_unknown": 1721,
   "deadline_unknown": 115,
-  "images_present": 17588,
+  "images_present": 17589,
   "images_missing": 44,
   "images_missing_sources": {
     "revu": 44
@@ -291,8 +291,8 @@
       "deadline_unknown": 0
     },
     "modootogether": {
-      "records": 15,
-      "images_present": 15,
+      "records": 16,
+      "images_present": 16,
       "images_missing": 0,
       "media_unknown": 0,
       "deadline_unknown": 4
