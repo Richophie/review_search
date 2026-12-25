@@ -1,9 +1,9 @@
 {
   "as_of_date_kst": "2026-12-26",
-  "snapshot_records": 19743,
+  "snapshot_records": 19751,
   "target_records": 20000,
-  "records_to_target": 257,
-  "target_progress_pct": 98.72,
+  "records_to_target": 249,
+  "target_progress_pct": 98.75,
   "platforms_with_records": 21,
   "source_scan_status": {
     "gangnammat": {
@@ -109,9 +109,9 @@
       "full_coverage_proven": false
     },
     "popomon": {
-      "retained_records": 56,
-      "seen_last_24h": 11,
-      "seen_last_48h": 22,
+      "retained_records": 63,
+      "seen_last_24h": 18,
+      "seen_last_48h": 29,
       "not_reverified_last_48h": 34,
       "full_coverage_proven": false
     },
@@ -137,9 +137,9 @@
       "full_coverage_proven": false
     },
     "revu": {
-      "retained_records": 92,
-      "seen_last_24h": 43,
-      "seen_last_48h": 75,
+      "retained_records": 93,
+      "seen_last_24h": 44,
+      "seen_last_48h": 76,
       "not_reverified_last_48h": 17,
       "full_coverage_proven": false
     },
@@ -179,27 +179,27 @@
     "modootogether": "2026-12-26T01:27:51.006020+09:00",
     "mrblog": "2026-12-26T01:27:51.006020+09:00",
     "openreview": "2026-12-26T01:27:51.006020+09:00",
-    "popomon": "2026-12-25T16:42:51.475597+09:00",
+    "popomon": "2026-12-26T04:21:21.405571+09:00",
     "realreview": "2026-12-26T03:57:00.411488+09:00",
     "reviewnote": "2026-12-26T01:27:51.006020+09:00",
     "reviewplace": "2026-12-26T01:27:51.006020+09:00",
-    "revu": "2026-12-25T16:42:51.475597+09:00",
+    "revu": "2026-12-26T04:21:21.405571+09:00",
     "ringble": "2026-12-16T20:40:12.274927+09:00",
     "storyn": "2026-12-26T01:27:51.006020+09:00",
     "tqueens": "2026-12-26T01:27:51.006020+09:00"
   },
   "media_counts": {
     "네이버클립": 4138,
-    "블로그": 9356,
+    "블로그": 9362,
     "쇼츠": 23,
     "스레드": 2,
     "유튜브": 32,
-    "인스타그램": 4276,
-    "틱톡": 8
+    "인스타그램": 4277,
+    "틱톡": 9
   },
   "media_unknown": 3430,
   "deadline_unknown": 80,
-  "images_present": 19702,
+  "images_present": 19710,
   "images_missing": 41,
   "images_missing_sources": {
     "revu": 41
@@ -313,8 +313,8 @@
       "deadline_unknown": 0
     },
     "popomon": {
-      "records": 56,
-      "images_present": 56,
+      "records": 63,
+      "images_present": 63,
       "images_missing": 0,
       "media_unknown": 7,
       "deadline_unknown": 0
@@ -341,8 +341,8 @@
       "deadline_unknown": 0
     },
     "revu": {
-      "records": 92,
-      "images_present": 51,
+      "records": 93,
+      "images_present": 52,
       "images_missing": 41,
       "media_unknown": 3,
       "deadline_unknown": 30
