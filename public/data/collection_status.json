@@ -19,9 +19,9 @@
   "source_observation_freshness": {
     "assaview": {
       "retained_records": 339,
-      "seen_last_24h": 308,
-      "seen_last_48h": 318,
-      "not_reverified_last_48h": 21,
+      "seen_last_24h": 307,
+      "seen_last_48h": 311,
+      "not_reverified_last_48h": 28,
       "full_coverage_proven": false
     },
     "bqueens": {
@@ -33,7 +33,7 @@
     },
     "cherivu": {
       "retained_records": 213,
-      "seen_last_24h": 90,
+      "seen_last_24h": 79,
       "seen_last_48h": 104,
       "not_reverified_last_48h": 109,
       "full_coverage_proven": false
@@ -111,8 +111,8 @@
     "popomon": {
       "retained_records": 63,
       "seen_last_24h": 18,
-      "seen_last_48h": 29,
-      "not_reverified_last_48h": 34,
+      "seen_last_48h": 23,
+      "not_reverified_last_48h": 40,
       "full_coverage_proven": false
     },
     "realreview": {
@@ -138,9 +138,9 @@
     },
     "revu": {
       "retained_records": 93,
-      "seen_last_24h": 44,
-      "seen_last_48h": 76,
-      "not_reverified_last_48h": 17,
+      "seen_last_24h": 43,
+      "seen_last_48h": 52,
+      "not_reverified_last_48h": 41,
       "full_coverage_proven": false
     },
     "ringble": {
