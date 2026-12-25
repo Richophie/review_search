@@ -1,14 +1,14 @@
 {
   "as_of_date_kst": "2026-12-25",
-  "snapshot_records": 19366,
+  "snapshot_records": 19450,
   "target_records": 20000,
-  "records_to_target": 634,
-  "target_progress_pct": 96.83,
+  "records_to_target": 550,
+  "target_progress_pct": 97.25,
   "platforms_with_records": 21,
   "source_scan_status": {
     "gangnammat": {
-      "last_scan_at": "2026-12-24T07:44:01.076963+00:00",
-      "verified_during_last_scan": 306,
+      "last_scan_at": "2026-12-25T07:56:12.615634+00:00",
+      "verified_during_last_scan": 308,
       "discovered_list_urls": 19,
       "scan_complete": false,
       "traversal_capped": false,
@@ -32,10 +32,10 @@
       "full_coverage_proven": false
     },
     "cherivu": {
-      "retained_records": 195,
-      "seen_last_24h": 69,
-      "seen_last_48h": 95,
-      "not_reverified_last_48h": 100,
+      "retained_records": 192,
+      "seen_last_24h": 55,
+      "seen_last_48h": 69,
+      "not_reverified_last_48h": 123,
       "full_coverage_proven": false
     },
     "cherrycook": {
@@ -67,9 +67,9 @@
       "full_coverage_proven": false
     },
     "gangnammat": {
-      "retained_records": 1263,
-      "seen_last_24h": 333,
-      "seen_last_48h": 381,
+      "retained_records": 1350,
+      "seen_last_24h": 308,
+      "seen_last_48h": 468,
       "not_reverified_last_48h": 882,
       "full_coverage_proven": false
     },
@@ -173,7 +173,7 @@
     "dinnerqueen": "2026-12-25T14:44:26.196813+09:00",
     "fourblog": "2026-12-22T03:50:34.050655+09:00",
     "gaboja": "2026-12-25T14:44:26.196813+09:00",
-    "gangnammat": "2026-12-25T14:44:26.196813+09:00",
+    "gangnammat": "2026-12-25T16:55:15.896017+09:00",
     "huki": "2026-12-25T14:44:26.196813+09:00",
     "modan": "2026-12-25T16:05:48.801703+09:00",
     "modootogether": "2026-12-25T14:44:26.196813+09:00",
@@ -190,7 +190,7 @@
   },
   "media_counts": {
     "네이버클립": 3683,
-    "블로그": 10197,
+    "블로그": 10281,
     "쇼츠": 26,
     "스레드": 3,
     "유튜브": 35,
@@ -198,8 +198,8 @@
     "틱톡": 8
   },
   "media_unknown": 2671,
-  "deadline_unknown": 83,
-  "images_present": 19325,
+  "deadline_unknown": 80,
+  "images_present": 19409,
   "images_missing": 41,
   "images_missing_sources": {
     "revu": 41
@@ -236,11 +236,11 @@
       "deadline_unknown": 0
     },
     "cherivu": {
-      "records": 195,
-      "images_present": 195,
+      "records": 192,
+      "images_present": 192,
       "images_missing": 0,
       "media_unknown": 1,
-      "deadline_unknown": 6
+      "deadline_unknown": 3
     },
     "cherrycook": {
       "records": 25,
@@ -271,8 +271,8 @@
       "deadline_unknown": 0
     },
     "gangnammat": {
-      "records": 1263,
-      "images_present": 1263,
+      "records": 1350,
+      "images_present": 1350,
       "images_missing": 0,
       "media_unknown": 0,
       "deadline_unknown": 0
