@@ -1,8 +1,8 @@
 {
   "as_of_date_kst": "2026-12-25",
-  "snapshot_records": 19366,
+  "snapshot_records": 19365,
   "target_records": 20000,
-  "records_to_target": 634,
+  "records_to_target": 635,
   "target_progress_pct": 96.83,
   "platforms_with_records": 21,
   "source_scan_status": {
@@ -82,7 +82,7 @@
     },
     "modan": {
       "retained_records": 67,
-      "seen_last_24h": 49,
+      "seen_last_24h": 46,
       "seen_last_48h": 62,
       "not_reverified_last_48h": 5,
       "full_coverage_proven": false
@@ -116,9 +116,9 @@
       "full_coverage_proven": false
     },
     "realreview": {
-      "retained_records": 44,
+      "retained_records": 43,
       "seen_last_24h": 43,
-      "seen_last_48h": 44,
+      "seen_last_48h": 43,
       "not_reverified_last_48h": 0,
       "full_coverage_proven": false
     },
@@ -180,7 +180,7 @@
     "mrblog": "2026-12-25T14:44:26.196813+09:00",
     "openreview": "2026-12-25T01:21:27.067123+09:00",
     "popomon": "2026-12-25T04:33:20.723387+09:00",
-    "realreview": "2026-12-25T14:44:26.196813+09:00",
+    "realreview": "2026-12-25T15:53:18.361758+09:00",
     "reviewnote": "2026-12-25T14:44:26.196813+09:00",
     "reviewplace": "2026-12-25T14:44:26.196813+09:00",
     "revu": "2026-12-25T04:33:20.723387+09:00",
@@ -194,12 +194,12 @@
     "쇼츠": 26,
     "스레드": 3,
     "유튜브": 35,
-    "인스타그램": 4488,
+    "인스타그램": 4487,
     "틱톡": 8
   },
   "media_unknown": 2671,
-  "deadline_unknown": 84,
-  "images_present": 19325,
+  "deadline_unknown": 83,
+  "images_present": 19324,
   "images_missing": 41,
   "images_missing_sources": {
     "revu": 41
@@ -320,11 +320,11 @@
       "deadline_unknown": 0
     },
     "realreview": {
-      "records": 44,
-      "images_present": 44,
+      "records": 43,
+      "images_present": 43,
       "images_missing": 0,
       "media_unknown": 39,
-      "deadline_unknown": 44
+      "deadline_unknown": 43
     },
     "reviewnote": {
       "records": 9654,
