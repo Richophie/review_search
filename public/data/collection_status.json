@@ -1,8 +1,8 @@
 {
   "as_of_date_kst": "2026-12-25",
-  "snapshot_records": 19365,
+  "snapshot_records": 19366,
   "target_records": 20000,
-  "records_to_target": 635,
+  "records_to_target": 634,
   "target_progress_pct": 96.83,
   "platforms_with_records": 21,
   "source_scan_status": {
@@ -69,8 +69,8 @@
     "gangnammat": {
       "retained_records": 1263,
       "seen_last_24h": 333,
-      "seen_last_48h": 564,
-      "not_reverified_last_48h": 699,
+      "seen_last_48h": 381,
+      "not_reverified_last_48h": 882,
       "full_coverage_proven": false
     },
     "huki": {
@@ -110,7 +110,7 @@
     },
     "popomon": {
       "retained_records": 68,
-      "seen_last_24h": 18,
+      "seen_last_24h": 12,
       "seen_last_48h": 24,
       "not_reverified_last_48h": 44,
       "full_coverage_proven": false
@@ -137,9 +137,9 @@
       "full_coverage_proven": false
     },
     "revu": {
-      "retained_records": 91,
-      "seen_last_24h": 50,
-      "seen_last_48h": 74,
+      "retained_records": 92,
+      "seen_last_24h": 43,
+      "seen_last_48h": 75,
       "not_reverified_last_48h": 17,
       "full_coverage_proven": false
     },
@@ -179,18 +179,18 @@
     "modootogether": "2026-12-25T14:44:26.196813+09:00",
     "mrblog": "2026-12-25T14:44:26.196813+09:00",
     "openreview": "2026-12-25T01:21:27.067123+09:00",
-    "popomon": "2026-12-25T04:33:20.723387+09:00",
+    "popomon": "2026-12-25T16:42:51.475597+09:00",
     "realreview": "2026-12-25T15:53:18.361758+09:00",
     "reviewnote": "2026-12-25T14:44:26.196813+09:00",
     "reviewplace": "2026-12-25T14:44:26.196813+09:00",
-    "revu": "2026-12-25T04:33:20.723387+09:00",
+    "revu": "2026-12-25T16:42:51.475597+09:00",
     "ringble": "2026-12-16T20:40:12.274927+09:00",
     "storyn": "2026-12-25T14:44:26.196813+09:00",
     "tqueens": "2026-12-25T14:44:26.196813+09:00"
   },
   "media_counts": {
     "네이버클립": 3683,
-    "블로그": 10196,
+    "블로그": 10197,
     "쇼츠": 26,
     "스레드": 3,
     "유튜브": 35,
@@ -199,7 +199,7 @@
   },
   "media_unknown": 2671,
   "deadline_unknown": 83,
-  "images_present": 19324,
+  "images_present": 19325,
   "images_missing": 41,
   "images_missing_sources": {
     "revu": 41
@@ -341,8 +341,8 @@
       "deadline_unknown": 0
     },
     "revu": {
-      "records": 91,
-      "images_present": 50,
+      "records": 92,
+      "images_present": 51,
       "images_missing": 41,
       "media_unknown": 3,
       "deadline_unknown": 30
