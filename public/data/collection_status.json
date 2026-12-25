@@ -19,9 +19,9 @@
   "source_observation_freshness": {
     "assaview": {
       "retained_records": 349,
-      "seen_last_24h": 311,
-      "seen_last_48h": 324,
-      "not_reverified_last_48h": 25,
+      "seen_last_24h": 309,
+      "seen_last_48h": 321,
+      "not_reverified_last_48h": 28,
       "full_coverage_proven": false
     },
     "bqueens": {
@@ -176,7 +176,7 @@
     "gangnammat": "2026-12-25T16:55:15.896017+09:00",
     "huki": "2026-12-25T14:44:26.196813+09:00",
     "modan": "2026-12-25T16:05:48.801703+09:00",
-    "modootogether": "2026-12-25T14:44:26.196813+09:00",
+    "modootogether": "2026-12-25T17:03:34.876006+09:00",
     "mrblog": "2026-12-25T14:44:26.196813+09:00",
     "openreview": "2026-12-25T01:21:27.067123+09:00",
     "popomon": "2026-12-25T16:42:51.475597+09:00",
