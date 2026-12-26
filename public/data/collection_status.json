@@ -1,14 +1,14 @@
 {
   "as_of_date_kst": "2026-12-26",
-  "snapshot_records": 19842,
+  "snapshot_records": 19834,
   "target_records": 20000,
-  "records_to_target": 158,
-  "target_progress_pct": 99.21,
+  "records_to_target": 166,
+  "target_progress_pct": 99.17,
   "platforms_with_records": 21,
   "source_scan_status": {
     "gangnammat": {
-      "last_scan_at": "2026-12-25T07:56:12.615634+00:00",
-      "verified_during_last_scan": 308,
+      "last_scan_at": "2026-12-26T07:38:58.079105+00:00",
+      "verified_during_last_scan": 299,
       "discovered_list_urls": 19,
       "scan_complete": false,
       "traversal_capped": false,
@@ -111,8 +111,8 @@
     "popomon": {
       "retained_records": 68,
       "seen_last_24h": 23,
-      "seen_last_48h": 28,
-      "not_reverified_last_48h": 40,
+      "seen_last_48h": 23,
+      "not_reverified_last_48h": 45,
       "full_coverage_proven": false
     },
     "realreview": {
@@ -137,9 +137,9 @@
       "full_coverage_proven": false
     },
     "revu": {
-      "retained_records": 81,
+      "retained_records": 73,
       "seen_last_24h": 43,
-      "seen_last_48h": 52,
+      "seen_last_48h": 44,
       "not_reverified_last_48h": 29,
       "full_coverage_proven": false
     },
@@ -173,7 +173,7 @@
     "dinnerqueen": "2026-12-26T14:39:10.068778+09:00",
     "fourblog": "2026-12-22T03:50:34.050655+09:00",
     "gaboja": "2026-12-26T14:39:10.068778+09:00",
-    "gangnammat": "2026-12-26T14:39:10.068778+09:00",
+    "gangnammat": "2026-12-26T16:38:02.488976+09:00",
     "huki": "2026-12-26T14:39:10.068778+09:00",
     "modan": "2026-12-26T15:47:04.552890+09:00",
     "modootogether": "2026-12-26T14:39:10.068778+09:00",
@@ -189,8 +189,8 @@
     "tqueens": "2026-12-26T14:39:10.068778+09:00"
   },
   "media_counts": {
-    "네이버클립": 4192,
-    "블로그": 9393,
+    "네이버클립": 4191,
+    "블로그": 9386,
     "쇼츠": 23,
     "스레드": 2,
     "유튜브": 32,
@@ -198,8 +198,8 @@
     "틱톡": 9
   },
   "media_unknown": 3442,
-  "deadline_unknown": 76,
-  "images_present": 19801,
+  "deadline_unknown": 68,
+  "images_present": 19793,
   "images_missing": 41,
   "images_missing_sources": {
     "revu": 41
@@ -341,11 +341,11 @@
       "deadline_unknown": 0
     },
     "revu": {
-      "records": 81,
-      "images_present": 40,
+      "records": 73,
+      "images_present": 32,
       "images_missing": 41,
       "media_unknown": 3,
-      "deadline_unknown": 18
+      "deadline_unknown": 10
     },
     "ringble": {
       "records": 1,
