@@ -48,8 +48,8 @@
     "dinnerqueen": {
       "retained_records": 8643,
       "seen_last_24h": 3212,
-      "seen_last_48h": 7109,
-      "not_reverified_last_48h": 1534,
+      "seen_last_48h": 5688,
+      "not_reverified_last_48h": 2955,
       "full_coverage_proven": false
     },
     "fourblog": {
@@ -62,8 +62,8 @@
     "gaboja": {
       "retained_records": 19,
       "seen_last_24h": 3,
-      "seen_last_48h": 18,
-      "not_reverified_last_48h": 1,
+      "seen_last_48h": 17,
+      "not_reverified_last_48h": 2,
       "full_coverage_proven": false
     },
     "gangnammat": {
@@ -97,8 +97,8 @@
     "mrblog": {
       "retained_records": 69,
       "seen_last_24h": 9,
-      "seen_last_48h": 64,
-      "not_reverified_last_48h": 5,
+      "seen_last_48h": 54,
+      "not_reverified_last_48h": 15,
       "full_coverage_proven": false
     },
     "openreview": {
@@ -132,8 +132,8 @@
     "reviewplace": {
       "retained_records": 37,
       "seen_last_24h": 21,
-      "seen_last_48h": 23,
-      "not_reverified_last_48h": 14,
+      "seen_last_48h": 22,
+      "not_reverified_last_48h": 15,
       "full_coverage_proven": false
     },
     "revu": {
@@ -180,7 +180,7 @@
     "mrblog": "2026-12-27T14:29:30.568043+09:00",
     "openreview": "2026-12-27T14:29:30.568043+09:00",
     "popomon": "2026-12-27T03:09:16.116458+09:00",
-    "realreview": "2026-12-27T14:29:30.568043+09:00",
+    "realreview": "2026-12-27T15:25:28.306081+09:00",
     "reviewnote": "2026-12-27T14:29:30.568043+09:00",
     "reviewplace": "2026-12-27T14:29:30.568043+09:00",
     "revu": "2026-12-27T03:09:16.116458+09:00",
