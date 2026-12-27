@@ -83,8 +83,8 @@
     "modan": {
       "retained_records": 70,
       "seen_last_24h": 60,
-      "seen_last_48h": 67,
-      "not_reverified_last_48h": 3,
+      "seen_last_48h": 66,
+      "not_reverified_last_48h": 4,
       "full_coverage_proven": false
     },
     "modootogether": {
