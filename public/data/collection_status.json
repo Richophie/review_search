@@ -125,8 +125,8 @@
     "reviewnote": {
       "retained_records": 6317,
       "seen_last_24h": 1552,
-      "seen_last_48h": 1774,
-      "not_reverified_last_48h": 4543,
+      "seen_last_48h": 1601,
+      "not_reverified_last_48h": 4716,
       "full_coverage_proven": false
     },
     "reviewplace": {
@@ -176,7 +176,7 @@
     "gangnammat": "2026-12-28T17:37:38.583058+09:00",
     "huki": "2026-12-28T14:59:20.014138+09:00",
     "modan": "2026-12-28T16:30:05.230017+09:00",
-    "modootogether": "2026-12-28T14:59:20.014138+09:00",
+    "modootogether": "2026-12-28T17:50:01.630948+09:00",
     "mrblog": "2026-12-28T14:59:20.014138+09:00",
     "openreview": "2026-12-28T14:59:20.014138+09:00",
     "popomon": "2026-12-28T17:15:10.934390+09:00",
