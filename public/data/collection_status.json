@@ -1,8 +1,8 @@
 {
   "as_of_date_kst": "2026-12-29",
-  "snapshot_records": 14059,
+  "snapshot_records": 14060,
   "target_records": 20000,
-  "records_to_target": 5941,
+  "records_to_target": 5940,
   "target_progress_pct": 70.3,
   "platforms_with_records": 21,
   "source_scan_status": {
@@ -81,10 +81,10 @@
       "full_coverage_proven": false
     },
     "modan": {
-      "retained_records": 60,
-      "seen_last_24h": 39,
-      "seen_last_48h": 56,
-      "not_reverified_last_48h": 4,
+      "retained_records": 61,
+      "seen_last_24h": 57,
+      "seen_last_48h": 58,
+      "not_reverified_last_48h": 3,
       "full_coverage_proven": false
     },
     "modootogether": {
@@ -175,7 +175,7 @@
     "gaboja": "2026-12-29T04:57:06.665283+09:00",
     "gangnammat": "2026-12-29T04:57:06.665283+09:00",
     "huki": "2026-12-29T04:57:06.665283+09:00",
-    "modan": "2026-12-29T04:57:06.665283+09:00",
+    "modan": "2026-12-29T08:02:47.754371+09:00",
     "modootogether": "2026-12-29T04:57:06.665283+09:00",
     "mrblog": "2026-12-29T04:57:06.665283+09:00",
     "openreview": "2026-12-29T04:57:06.665283+09:00",
@@ -197,9 +197,9 @@
     "인스타그램": 3062,
     "틱톡": 11
   },
-  "media_unknown": 2333,
+  "media_unknown": 2334,
   "deadline_unknown": 129,
-  "images_present": 14035,
+  "images_present": 14036,
   "images_missing": 24,
   "images_missing_sources": {
     "revu": 24
@@ -209,7 +209,7 @@
     "bqueens": 50,
     "cherivu": 2,
     "dinnerqueen": 2072,
-    "modan": 60,
+    "modan": 61,
     "openreview": 2,
     "popomon": 7,
     "realreview": 34,
@@ -285,10 +285,10 @@
       "deadline_unknown": 17
     },
     "modan": {
-      "records": 60,
-      "images_present": 60,
+      "records": 61,
+      "images_present": 61,
       "images_missing": 0,
-      "media_unknown": 60,
+      "media_unknown": 61,
       "deadline_unknown": 0
     },
     "modootogether": {
