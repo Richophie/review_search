@@ -1,9 +1,9 @@
 {
   "as_of_date_kst": "2026-12-29",
-  "snapshot_records": 14127,
+  "snapshot_records": 14124,
   "target_records": 20000,
-  "records_to_target": 5873,
-  "target_progress_pct": 70.64,
+  "records_to_target": 5876,
+  "target_progress_pct": 70.62,
   "platforms_with_records": 21,
   "source_scan_status": {
     "gangnammat": {
@@ -19,14 +19,14 @@
   "source_observation_freshness": {
     "assaview": {
       "retained_records": 337,
-      "seen_last_24h": 307,
+      "seen_last_24h": 304,
       "seen_last_48h": 319,
       "not_reverified_last_48h": 18,
       "full_coverage_proven": false
     },
     "bqueens": {
       "retained_records": 111,
-      "seen_last_24h": 105,
+      "seen_last_24h": 69,
       "seen_last_48h": 105,
       "not_reverified_last_48h": 6,
       "full_coverage_proven": false
@@ -40,16 +40,16 @@
     },
     "cherrycook": {
       "retained_records": 20,
-      "seen_last_24h": 20,
+      "seen_last_24h": 15,
       "seen_last_48h": 20,
       "not_reverified_last_48h": 0,
       "full_coverage_proven": false
     },
     "dinnerqueen": {
       "retained_records": 6004,
-      "seen_last_24h": 2733,
-      "seen_last_48h": 4543,
-      "not_reverified_last_48h": 1461,
+      "seen_last_24h": 1800,
+      "seen_last_48h": 3103,
+      "not_reverified_last_48h": 2901,
       "full_coverage_proven": false
     },
     "fourblog": {
@@ -61,28 +61,28 @@
     },
     "gaboja": {
       "retained_records": 14,
-      "seen_last_24h": 13,
+      "seen_last_24h": 10,
       "seen_last_48h": 14,
       "not_reverified_last_48h": 0,
       "full_coverage_proven": false
     },
     "gangnammat": {
       "retained_records": 1057,
-      "seen_last_24h": 299,
+      "seen_last_24h": 280,
       "seen_last_48h": 515,
       "not_reverified_last_48h": 542,
       "full_coverage_proven": false
     },
     "huki": {
-      "retained_records": 71,
-      "seen_last_24h": 68,
-      "seen_last_48h": 71,
+      "retained_records": 68,
+      "seen_last_24h": 61,
+      "seen_last_48h": 68,
       "not_reverified_last_48h": 0,
       "full_coverage_proven": false
     },
     "modan": {
       "retained_records": 61,
-      "seen_last_24h": 57,
+      "seen_last_24h": 46,
       "seen_last_48h": 58,
       "not_reverified_last_48h": 3,
       "full_coverage_proven": false
@@ -96,9 +96,9 @@
     },
     "mrblog": {
       "retained_records": 18,
-      "seen_last_24h": 11,
-      "seen_last_48h": 17,
-      "not_reverified_last_48h": 1,
+      "seen_last_24h": 5,
+      "seen_last_48h": 16,
+      "not_reverified_last_48h": 2,
       "full_coverage_proven": false
     },
     "openreview": {
@@ -124,7 +124,7 @@
     },
     "reviewnote": {
       "retained_records": 5851,
-      "seen_last_24h": 1443,
+      "seen_last_24h": 1437,
       "seen_last_48h": 2307,
       "not_reverified_last_48h": 3544,
       "full_coverage_proven": false
@@ -152,14 +152,14 @@
     },
     "storyn": {
       "retained_records": 15,
-      "seen_last_24h": 15,
+      "seen_last_24h": 14,
       "seen_last_48h": 15,
       "not_reverified_last_48h": 0,
       "full_coverage_proven": false
     },
     "tqueens": {
       "retained_records": 79,
-      "seen_last_24h": 79,
+      "seen_last_24h": 48,
       "seen_last_48h": 79,
       "not_reverified_last_48h": 0,
       "full_coverage_proven": false
@@ -190,7 +190,7 @@
   },
   "media_counts": {
     "네이버클립": 2813,
-    "블로그": 6845,
+    "블로그": 6842,
     "쇼츠": 12,
     "스레드": 2,
     "유튜브": 14,
@@ -198,8 +198,8 @@
     "틱톡": 11
   },
   "media_unknown": 2336,
-  "deadline_unknown": 142,
-  "images_present": 14103,
+  "deadline_unknown": 139,
+  "images_present": 14100,
   "images_missing": 24,
   "images_missing_sources": {
     "revu": 24
@@ -278,11 +278,11 @@
       "deadline_unknown": 0
     },
     "huki": {
-      "records": 71,
-      "images_present": 71,
+      "records": 68,
+      "images_present": 68,
       "images_missing": 0,
       "media_unknown": 0,
-      "deadline_unknown": 17
+      "deadline_unknown": 14
     },
     "modan": {
       "records": 61,
