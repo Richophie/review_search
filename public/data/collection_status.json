@@ -69,8 +69,8 @@
     "gangnammat": {
       "retained_records": 1083,
       "seen_last_24h": 306,
-      "seen_last_48h": 541,
-      "not_reverified_last_48h": 542,
+      "seen_last_48h": 351,
+      "not_reverified_last_48h": 732,
       "full_coverage_proven": false
     },
     "huki": {
@@ -82,7 +82,7 @@
     },
     "modan": {
       "retained_records": 65,
-      "seen_last_24h": 51,
+      "seen_last_24h": 47,
       "seen_last_48h": 62,
       "not_reverified_last_48h": 3,
       "full_coverage_proven": false
@@ -111,8 +111,8 @@
     "popomon": {
       "retained_records": 70,
       "seen_last_24h": 18,
-      "seen_last_48h": 30,
-      "not_reverified_last_48h": 40,
+      "seen_last_48h": 24,
+      "not_reverified_last_48h": 46,
       "full_coverage_proven": false
     },
     "realreview": {
@@ -180,7 +180,7 @@
     "mrblog": "2026-12-29T15:55:41.233960+09:00",
     "openreview": "2026-12-29T15:55:41.233960+09:00",
     "popomon": "2026-12-29T08:24:32.853987+09:00",
-    "realreview": "2026-12-29T15:55:41.233960+09:00",
+    "realreview": "2026-12-29T16:37:15.729777+09:00",
     "reviewnote": "2026-12-29T15:55:41.233960+09:00",
     "reviewplace": "2026-12-29T15:55:41.233960+09:00",
     "revu": "2026-12-29T08:24:32.853987+09:00",
