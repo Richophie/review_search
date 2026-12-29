@@ -1,9 +1,9 @@
 {
   "as_of_date_kst": "2026-12-29",
-  "snapshot_records": 14372,
+  "snapshot_records": 14396,
   "target_records": 20000,
-  "records_to_target": 5628,
-  "target_progress_pct": 71.86,
+  "records_to_target": 5604,
+  "target_progress_pct": 71.98,
   "platforms_with_records": 21,
   "source_scan_status": {
     "gangnammat": {
@@ -20,8 +20,8 @@
     "assaview": {
       "retained_records": 344,
       "seen_last_24h": 311,
-      "seen_last_48h": 326,
-      "not_reverified_last_48h": 18,
+      "seen_last_48h": 325,
+      "not_reverified_last_48h": 19,
       "full_coverage_proven": false
     },
     "bqueens": {
@@ -32,10 +32,10 @@
       "full_coverage_proven": false
     },
     "cherivu": {
-      "retained_records": 183,
+      "retained_records": 172,
       "seen_last_24h": 70,
-      "seen_last_48h": 116,
-      "not_reverified_last_48h": 67,
+      "seen_last_48h": 102,
+      "not_reverified_last_48h": 70,
       "full_coverage_proven": false
     },
     "cherrycook": {
@@ -109,9 +109,9 @@
       "full_coverage_proven": false
     },
     "popomon": {
-      "retained_records": 70,
+      "retained_records": 76,
       "seen_last_24h": 18,
-      "seen_last_48h": 24,
+      "seen_last_48h": 30,
       "not_reverified_last_48h": 46,
       "full_coverage_proven": false
     },
@@ -137,9 +137,9 @@
       "full_coverage_proven": false
     },
     "revu": {
-      "retained_records": 85,
-      "seen_last_24h": 50,
-      "seen_last_48h": 85,
+      "retained_records": 114,
+      "seen_last_24h": 71,
+      "seen_last_48h": 114,
       "not_reverified_last_48h": 0,
       "full_coverage_proven": false
     },
@@ -179,30 +179,30 @@
     "modootogether": "2026-12-29T15:55:41.233960+09:00",
     "mrblog": "2026-12-29T15:55:41.233960+09:00",
     "openreview": "2026-12-29T15:55:41.233960+09:00",
-    "popomon": "2026-12-29T08:24:32.853987+09:00",
+    "popomon": "2026-12-29T17:23:58.459610+09:00",
     "realreview": "2026-12-29T16:37:15.729777+09:00",
     "reviewnote": "2026-12-29T15:55:41.233960+09:00",
     "reviewplace": "2026-12-29T15:55:41.233960+09:00",
-    "revu": "2026-12-29T08:24:32.853987+09:00",
+    "revu": "2026-12-29T17:23:58.459610+09:00",
     "ringble": "2026-12-16T20:40:12.274927+09:00",
     "storyn": "2026-12-29T15:55:41.233960+09:00",
     "tqueens": "2026-12-29T15:55:41.233960+09:00"
   },
   "media_counts": {
     "네이버클립": 2848,
-    "블로그": 6996,
+    "블로그": 7008,
     "쇼츠": 14,
     "스레드": 2,
     "유튜브": 17,
-    "인스타그램": 3138,
+    "인스타그램": 3148,
     "틱톡": 11
   },
-  "media_unknown": 2356,
-  "deadline_unknown": 137,
-  "images_present": 14348,
-  "images_missing": 24,
+  "media_unknown": 2358,
+  "deadline_unknown": 134,
+  "images_present": 14360,
+  "images_missing": 36,
   "images_missing_sources": {
-    "revu": 24
+    "revu": 36
   },
   "media_unknown_sources": {
     "assaview": 34,
@@ -211,10 +211,10 @@
     "dinnerqueen": 2073,
     "modan": 65,
     "openreview": 2,
-    "popomon": 8,
+    "popomon": 9,
     "realreview": 35,
     "reviewplace": 5,
-    "revu": 3,
+    "revu": 4,
     "storyn": 2,
     "tqueens": 74
   },
@@ -236,11 +236,11 @@
       "deadline_unknown": 0
     },
     "cherivu": {
-      "records": 183,
-      "images_present": 183,
+      "records": 172,
+      "images_present": 172,
       "images_missing": 0,
       "media_unknown": 2,
-      "deadline_unknown": 26
+      "deadline_unknown": 15
     },
     "cherrycook": {
       "records": 68,
@@ -313,10 +313,10 @@
       "deadline_unknown": 0
     },
     "popomon": {
-      "records": 70,
-      "images_present": 70,
+      "records": 76,
+      "images_present": 76,
       "images_missing": 0,
-      "media_unknown": 8,
+      "media_unknown": 9,
       "deadline_unknown": 0
     },
     "realreview": {
@@ -341,11 +341,11 @@
       "deadline_unknown": 0
     },
     "revu": {
-      "records": 85,
-      "images_present": 61,
-      "images_missing": 24,
-      "media_unknown": 3,
-      "deadline_unknown": 68
+      "records": 114,
+      "images_present": 78,
+      "images_missing": 36,
+      "media_unknown": 4,
+      "deadline_unknown": 76
     },
     "ringble": {
       "records": 1,
