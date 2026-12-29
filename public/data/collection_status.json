@@ -1,9 +1,9 @@
 {
   "as_of_date_kst": "2026-12-30",
-  "snapshot_records": 12930,
+  "snapshot_records": 12931,
   "target_records": 20000,
-  "records_to_target": 7070,
-  "target_progress_pct": 64.65,
+  "records_to_target": 7069,
+  "target_progress_pct": 64.66,
   "platforms_with_records": 21,
   "source_scan_status": {
     "gangnammat": {
@@ -81,9 +81,9 @@
       "full_coverage_proven": false
     },
     "modan": {
-      "retained_records": 66,
-      "seen_last_24h": 49,
-      "seen_last_48h": 63,
+      "retained_records": 67,
+      "seen_last_24h": 60,
+      "seen_last_48h": 64,
       "not_reverified_last_48h": 3,
       "full_coverage_proven": false
     },
@@ -175,7 +175,7 @@
     "gaboja": "2026-12-30T02:06:31.088079+09:00",
     "gangnammat": "2026-12-30T02:06:31.088079+09:00",
     "huki": "2026-12-30T02:06:31.088079+09:00",
-    "modan": "2026-12-30T02:06:31.088079+09:00",
+    "modan": "2026-12-30T05:30:09.016008+09:00",
     "modootogether": "2026-12-30T02:06:31.088079+09:00",
     "mrblog": "2026-12-30T02:06:31.088079+09:00",
     "openreview": "2026-12-30T02:06:31.088079+09:00",
@@ -190,7 +190,7 @@
   },
   "media_counts": {
     "네이버클립": 1990,
-    "블로그": 7451,
+    "블로그": 7452,
     "쇼츠": 14,
     "스레드": 1,
     "유튜브": 17,
@@ -199,7 +199,7 @@
   },
   "media_unknown": 1430,
   "deadline_unknown": 102,
-  "images_present": 12905,
+  "images_present": 12906,
   "images_missing": 25,
   "images_missing_sources": {
     "revu": 25
@@ -285,8 +285,8 @@
       "deadline_unknown": 18
     },
     "modan": {
-      "records": 66,
-      "images_present": 66,
+      "records": 67,
+      "images_present": 67,
       "images_missing": 0,
       "media_unknown": 66,
       "deadline_unknown": 0
