@@ -26,7 +26,7 @@
     },
     "bqueens": {
       "retained_records": 101,
-      "seen_last_24h": 101,
+      "seen_last_24h": 98,
       "seen_last_48h": 101,
       "not_reverified_last_48h": 0,
       "full_coverage_proven": false
@@ -40,14 +40,14 @@
     },
     "cherrycook": {
       "retained_records": 70,
-      "seen_last_24h": 70,
+      "seen_last_24h": 64,
       "seen_last_48h": 70,
       "not_reverified_last_48h": 0,
       "full_coverage_proven": false
     },
     "dinnerqueen": {
       "retained_records": 4845,
-      "seen_last_24h": 4074,
+      "seen_last_24h": 2725,
       "seen_last_48h": 4322,
       "not_reverified_last_48h": 523,
       "full_coverage_proven": false
@@ -68,21 +68,21 @@
     },
     "gangnammat": {
       "retained_records": 1045,
-      "seen_last_24h": 362,
+      "seen_last_24h": 338,
       "seen_last_48h": 575,
       "not_reverified_last_48h": 470,
       "full_coverage_proven": false
     },
     "huki": {
       "retained_records": 72,
-      "seen_last_24h": 69,
+      "seen_last_24h": 68,
       "seen_last_48h": 72,
       "not_reverified_last_48h": 0,
       "full_coverage_proven": false
     },
     "modan": {
       "retained_records": 73,
-      "seen_last_24h": 67,
+      "seen_last_24h": 58,
       "seen_last_48h": 70,
       "not_reverified_last_48h": 3,
       "full_coverage_proven": false
@@ -96,7 +96,7 @@
     },
     "mrblog": {
       "retained_records": 16,
-      "seen_last_24h": 15,
+      "seen_last_24h": 9,
       "seen_last_48h": 16,
       "not_reverified_last_48h": 0,
       "full_coverage_proven": false
@@ -124,7 +124,7 @@
     },
     "reviewnote": {
       "retained_records": 7486,
-      "seen_last_24h": 1539,
+      "seen_last_24h": 1462,
       "seen_last_48h": 2541,
       "not_reverified_last_48h": 4945,
       "full_coverage_proven": false
@@ -152,7 +152,7 @@
     },
     "storyn": {
       "retained_records": 25,
-      "seen_last_24h": 24,
+      "seen_last_24h": 14,
       "seen_last_48h": 24,
       "not_reverified_last_48h": 1,
       "full_coverage_proven": false
