@@ -1,5 +1,5 @@
 {
-  "as_of_date_kst": "2026-12-30",
+  "as_of_date_kst": "2026-12-31",
   "snapshot_records": 15642,
   "target_records": 20000,
   "records_to_target": 4358,
@@ -125,8 +125,8 @@
     "reviewnote": {
       "retained_records": 7650,
       "seen_last_24h": 1510,
-      "seen_last_48h": 3435,
-      "not_reverified_last_48h": 4215,
+      "seen_last_48h": 2534,
+      "not_reverified_last_48h": 5116,
       "full_coverage_proven": false
     },
     "reviewplace": {
@@ -218,7 +218,7 @@
     "storyn": 2,
     "tqueens": 69
   },
-  "published_today_confirmed": 3,
+  "published_today_confirmed": 0,
   "duplicate_id_or_original_url_count": 0,
   "sources": {
     "assaview": {
