@@ -19,7 +19,7 @@
   "source_observation_freshness": {
     "assaview": {
       "retained_records": 323,
-      "seen_last_24h": 304,
+      "seen_last_24h": 297,
       "seen_last_48h": 312,
       "not_reverified_last_48h": 11,
       "full_coverage_proven": false
@@ -33,7 +33,7 @@
     },
     "cherivu": {
       "retained_records": 217,
-      "seen_last_24h": 92,
+      "seen_last_24h": 57,
       "seen_last_48h": 132,
       "not_reverified_last_48h": 85,
       "full_coverage_proven": false
@@ -89,7 +89,7 @@
     },
     "modootogether": {
       "retained_records": 12,
-      "seen_last_24h": 12,
+      "seen_last_24h": 11,
       "seen_last_48h": 12,
       "not_reverified_last_48h": 0,
       "full_coverage_proven": false
