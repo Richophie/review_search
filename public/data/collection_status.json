@@ -19,7 +19,7 @@
   "source_observation_freshness": {
     "assaview": {
       "retained_records": 331,
-      "seen_last_24h": 306,
+      "seen_last_24h": 299,
       "seen_last_48h": 310,
       "not_reverified_last_48h": 21,
       "full_coverage_proven": false
@@ -33,7 +33,7 @@
     },
     "cherivu": {
       "retained_records": 199,
-      "seen_last_24h": 105,
+      "seen_last_24h": 75,
       "seen_last_48h": 119,
       "not_reverified_last_48h": 80,
       "full_coverage_proven": false
@@ -82,7 +82,7 @@
     },
     "modan": {
       "retained_records": 67,
-      "seen_last_24h": 60,
+      "seen_last_24h": 59,
       "seen_last_48h": 64,
       "not_reverified_last_48h": 3,
       "full_coverage_proven": false
@@ -110,7 +110,7 @@
     },
     "popomon": {
       "retained_records": 76,
-      "seen_last_24h": 24,
+      "seen_last_24h": 18,
       "seen_last_48h": 30,
       "not_reverified_last_48h": 46,
       "full_coverage_proven": false
@@ -138,7 +138,7 @@
     },
     "revu": {
       "retained_records": 82,
-      "seen_last_24h": 74,
+      "seen_last_24h": 43,
       "seen_last_48h": 81,
       "not_reverified_last_48h": 1,
       "full_coverage_proven": false
