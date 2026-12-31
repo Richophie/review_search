@@ -1,9 +1,9 @@
 {
   "as_of_date_kst": "2027-01-01",
-  "snapshot_records": 16637,
+  "snapshot_records": 16617,
   "target_records": 20000,
-  "records_to_target": 3363,
-  "target_progress_pct": 83.19,
+  "records_to_target": 3383,
+  "target_progress_pct": 83.08,
   "platforms_with_records": 21,
   "source_scan_status": {
     "gangnammat": {
@@ -20,8 +20,8 @@
     "assaview": {
       "retained_records": 347,
       "seen_last_24h": 321,
-      "seen_last_48h": 337,
-      "not_reverified_last_48h": 10,
+      "seen_last_48h": 331,
+      "not_reverified_last_48h": 16,
       "full_coverage_proven": false
     },
     "bqueens": {
@@ -34,8 +34,8 @@
     "cherivu": {
       "retained_records": 222,
       "seen_last_24h": 54,
-      "seen_last_48h": 104,
-      "not_reverified_last_48h": 118,
+      "seen_last_48h": 71,
+      "not_reverified_last_48h": 151,
       "full_coverage_proven": false
     },
     "cherrycook": {
@@ -111,8 +111,8 @@
     "popomon": {
       "retained_records": 76,
       "seen_last_24h": 18,
-      "seen_last_48h": 30,
-      "not_reverified_last_48h": 46,
+      "seen_last_48h": 24,
+      "not_reverified_last_48h": 52,
       "full_coverage_proven": false
     },
     "realreview": {
@@ -137,10 +137,10 @@
       "full_coverage_proven": false
     },
     "revu": {
-      "retained_records": 118,
+      "retained_records": 98,
       "seen_last_24h": 54,
-      "seen_last_48h": 110,
-      "not_reverified_last_48h": 8,
+      "seen_last_48h": 80,
+      "not_reverified_last_48h": 18,
       "full_coverage_proven": false
     },
     "ringble": {
@@ -189,20 +189,20 @@
     "tqueens": "2027-01-01T02:06:02.271519+09:00"
   },
   "media_counts": {
-    "네이버클립": 3418,
-    "블로그": 7823,
+    "네이버클립": 3417,
+    "블로그": 7810,
     "쇼츠": 16,
     "스레드": 1,
     "유튜브": 19,
-    "인스타그램": 3616,
+    "인스타그램": 3611,
     "틱톡": 8
   },
-  "media_unknown": 2911,
-  "deadline_unknown": 93,
-  "images_present": 16593,
-  "images_missing": 44,
+  "media_unknown": 2910,
+  "deadline_unknown": 73,
+  "images_present": 16575,
+  "images_missing": 42,
   "images_missing_sources": {
-    "revu": 44
+    "revu": 42
   },
   "media_unknown_sources": {
     "assaview": 38,
@@ -214,7 +214,6 @@
     "popomon": 8,
     "realreview": 32,
     "reviewplace": 9,
-    "revu": 1,
     "tqueens": 67
   },
   "published_today_confirmed": 1,
@@ -340,11 +339,11 @@
       "deadline_unknown": 0
     },
     "revu": {
-      "records": 118,
-      "images_present": 74,
-      "images_missing": 44,
-      "media_unknown": 1,
-      "deadline_unknown": 53
+      "records": 98,
+      "images_present": 56,
+      "images_missing": 42,
+      "media_unknown": 0,
+      "deadline_unknown": 33
     },
     "ringble": {
       "records": 1,
