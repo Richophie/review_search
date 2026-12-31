@@ -82,7 +82,7 @@
     },
     "modan": {
       "retained_records": 68,
-      "seen_last_24h": 41,
+      "seen_last_24h": 62,
       "seen_last_48h": 63,
       "not_reverified_last_48h": 5,
       "full_coverage_proven": false
@@ -110,7 +110,7 @@
     },
     "popomon": {
       "retained_records": 68,
-      "seen_last_24h": 16,
+      "seen_last_24h": 10,
       "seen_last_48h": 22,
       "not_reverified_last_48h": 46,
       "full_coverage_proven": false
@@ -138,7 +138,7 @@
     },
     "revu": {
       "retained_records": 106,
-      "seen_last_24h": 68,
+      "seen_last_24h": 42,
       "seen_last_48h": 98,
       "not_reverified_last_48h": 8,
       "full_coverage_proven": false
@@ -175,7 +175,7 @@
     "gaboja": "2027-01-01T02:06:02.271519+09:00",
     "gangnammat": "2027-01-01T02:06:02.271519+09:00",
     "huki": "2027-01-01T02:06:02.271519+09:00",
-    "modan": "2027-01-01T02:06:02.271519+09:00",
+    "modan": "2027-01-01T05:16:27.435416+09:00",
     "modootogether": "2027-01-01T02:06:02.271519+09:00",
     "mrblog": "2027-01-01T02:06:02.271519+09:00",
     "openreview": "2027-01-01T02:06:02.271519+09:00",
@@ -190,14 +190,14 @@
   },
   "media_counts": {
     "네이버클립": 3417,
-    "블로그": 7805,
+    "블로그": 7806,
     "쇼츠": 16,
     "스레드": 1,
     "유튜브": 19,
     "인스타그램": 3611,
     "틱톡": 8
   },
-  "media_unknown": 2910,
+  "media_unknown": 2909,
   "deadline_unknown": 85,
   "images_present": 16568,
   "images_missing": 44,
@@ -209,7 +209,7 @@
     "bqueens": 51,
     "cherivu": 3,
     "dinnerqueen": 2634,
-    "modan": 67,
+    "modan": 66,
     "openreview": 2,
     "popomon": 6,
     "realreview": 32,
@@ -287,7 +287,7 @@
       "records": 68,
       "images_present": 68,
       "images_missing": 0,
-      "media_unknown": 67,
+      "media_unknown": 66,
       "deadline_unknown": 0
     },
     "modootogether": {
