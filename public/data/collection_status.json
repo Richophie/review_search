@@ -69,8 +69,8 @@
     "gangnammat": {
       "retained_records": 1103,
       "seen_last_24h": 34,
-      "seen_last_48h": 371,
-      "not_reverified_last_48h": 732,
+      "seen_last_48h": 86,
+      "not_reverified_last_48h": 1017,
       "full_coverage_proven": false
     },
     "huki": {
@@ -110,7 +110,7 @@
     },
     "popomon": {
       "retained_records": 76,
-      "seen_last_24h": 18,
+      "seen_last_24h": 12,
       "seen_last_48h": 24,
       "not_reverified_last_48h": 52,
       "full_coverage_proven": false
@@ -138,7 +138,7 @@
     },
     "revu": {
       "retained_records": 98,
-      "seen_last_24h": 54,
+      "seen_last_24h": 42,
       "seen_last_48h": 80,
       "not_reverified_last_48h": 18,
       "full_coverage_proven": false
