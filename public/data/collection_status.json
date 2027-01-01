@@ -1,9 +1,9 @@
 {
   "as_of_date_kst": "2027-01-02",
-  "snapshot_records": 17150,
+  "snapshot_records": 17136,
   "target_records": 20000,
-  "records_to_target": 2850,
-  "target_progress_pct": 85.75,
+  "records_to_target": 2864,
+  "target_progress_pct": 85.68,
   "platforms_with_records": 21,
   "source_scan_status": {
     "gangnammat": {
@@ -82,7 +82,7 @@
     },
     "modan": {
       "retained_records": 73,
-      "seen_last_24h": 55,
+      "seen_last_24h": 45,
       "seen_last_48h": 68,
       "not_reverified_last_48h": 5,
       "full_coverage_proven": false
@@ -111,8 +111,8 @@
     "popomon": {
       "retained_records": 74,
       "seen_last_24h": 17,
-      "seen_last_48h": 29,
-      "not_reverified_last_48h": 45,
+      "seen_last_48h": 23,
+      "not_reverified_last_48h": 51,
       "full_coverage_proven": false
     },
     "realreview": {
@@ -137,10 +137,10 @@
       "full_coverage_proven": false
     },
     "revu": {
-      "retained_records": 98,
+      "retained_records": 84,
       "seen_last_24h": 42,
-      "seen_last_48h": 80,
-      "not_reverified_last_48h": 18,
+      "seen_last_48h": 54,
+      "not_reverified_last_48h": 30,
       "full_coverage_proven": false
     },
     "ringble": {
@@ -180,7 +180,7 @@
     "mrblog": "2027-01-02T02:16:05.229573+09:00",
     "openreview": "2027-01-02T02:16:05.229573+09:00",
     "popomon": "2027-01-01T17:28:16.586348+09:00",
-    "realreview": "2027-01-02T02:16:05.229573+09:00",
+    "realreview": "2027-01-02T05:23:35.982018+09:00",
     "reviewnote": "2027-01-02T02:16:05.229573+09:00",
     "reviewplace": "2027-01-02T02:16:05.229573+09:00",
     "revu": "2027-01-01T17:28:16.586348+09:00",
@@ -190,16 +190,16 @@
   },
   "media_counts": {
     "네이버클립": 3640,
-    "블로그": 7767,
+    "블로그": 7756,
     "쇼츠": 15,
     "스레드": 1,
     "유튜브": 19,
-    "인스타그램": 3583,
+    "인스타그램": 3580,
     "틱톡": 9
   },
   "media_unknown": 3216,
-  "deadline_unknown": 70,
-  "images_present": 17108,
+  "deadline_unknown": 56,
+  "images_present": 17094,
   "images_missing": 42,
   "images_missing_sources": {
     "revu": 42
@@ -339,11 +339,11 @@
       "deadline_unknown": 0
     },
     "revu": {
-      "records": 98,
-      "images_present": 56,
+      "records": 84,
+      "images_present": 42,
       "images_missing": 42,
       "media_unknown": 0,
-      "deadline_unknown": 33
+      "deadline_unknown": 19
     },
     "ringble": {
       "records": 1,
