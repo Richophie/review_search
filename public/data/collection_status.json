@@ -19,9 +19,9 @@
   "source_observation_freshness": {
     "assaview": {
       "retained_records": 348,
-      "seen_last_24h": 319,
-      "seen_last_48h": 327,
-      "not_reverified_last_48h": 21,
+      "seen_last_24h": 320,
+      "seen_last_48h": 328,
+      "not_reverified_last_48h": 20,
       "full_coverage_proven": false
     },
     "bqueens": {
@@ -166,7 +166,7 @@
     }
   },
   "source_last_observed": {
-    "assaview": "2027-01-01T15:33:48.778448+09:00",
+    "assaview": "2027-01-01T17:56:35.085874+09:00",
     "bqueens": "2027-01-01T15:33:48.778448+09:00",
     "cherivu": "2027-01-01T17:54:59.407587+09:00",
     "cherrycook": "2027-01-01T15:33:48.778448+09:00",
