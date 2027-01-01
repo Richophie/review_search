@@ -272306,36 +272306,6 @@
 "search_text": "[강원] 이영근숯불닭갈비 50,000원권 제공 50,000원권 제공 강원 기타 블로그"
 },
 {
-"id": "huki:1080",
-"source_id": "huki",
-"original_url": "https://huki.co.kr/bbs/board.php?bo_table=campaign&sti=&wr_id=1080",
-"title": "[안양/안산/광명] 쌍둥이수육국밥 고잔점",
-"description": "▶ 3만원 식사권 제공 (2인 식사 기준)",
-"benefit": "▶ 3만원 식사권 제공 (2인 식사 기준)",
-"image_url": "https://huki.co.kr/data/file/campaign/1f51363d55f5d375eb393db4a97b9f44_pbqHrfMT_3389193ecd8c8041c8db3d3d76154a635d22d49e.jpg",
-"country_code": "KR",
-"region_sido": "경기",
-"region_text": "안양/안산/광명",
-"category": "맛집",
-"campaign_type": "방문형",
-"channels": [
-"블로그"
-],
-"slots": 3,
-"applicants": 3,
-"apply_deadline": null,
-"deadline_precision": "unknown",
-"open_verified": true,
-"first_seen_at": "2026-10-10T16:14:30.026871+09:00",
-"published_at": null,
-"last_seen_at": "2026-12-30T14:59:26.992385+09:00",
-"timezone": "Asia/Seoul",
-"competition_ratio": 1.0,
-"remaining_slots": 0,
-"dedupe_key": "안양안산광명안양안산광명쌍둥이수육국밥고잔점",
-"search_text": "[안양/안산/광명] 쌍둥이수육국밥 고잔점 ▶ 3만원 식사권 제공 (2인 식사 기준) ▶ 3만원 식사권 제공 (2인 식사 기준) 안양/안산/광명 맛집 블로그"
-},
-{
 "id": "huki:1103",
 "source_id": "huki",
 "original_url": "https://huki.co.kr/bbs/board.php?bo_table=campaign&sti=&wr_id=1103",
