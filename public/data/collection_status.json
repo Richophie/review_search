@@ -1,9 +1,9 @@
 {
   "as_of_date_kst": "2027-01-02",
-  "snapshot_records": 17401,
+  "snapshot_records": 18157,
   "target_records": 20000,
-  "records_to_target": 2599,
-  "target_progress_pct": 87.0,
+  "records_to_target": 1843,
+  "target_progress_pct": 90.78,
   "platforms_with_records": 21,
   "source_scan_status": {
     "gangnammat": {
@@ -20,8 +20,8 @@
     "assaview": {
       "retained_records": 343,
       "seen_last_24h": 317,
-      "seen_last_48h": 320,
-      "not_reverified_last_48h": 23,
+      "seen_last_48h": 318,
+      "not_reverified_last_48h": 25,
       "full_coverage_proven": false
     },
     "bqueens": {
@@ -33,7 +33,7 @@
     },
     "cherivu": {
       "retained_records": 231,
-      "seen_last_24h": 71,
+      "seen_last_24h": 56,
       "seen_last_48h": 84,
       "not_reverified_last_48h": 147,
       "full_coverage_proven": false
@@ -68,7 +68,7 @@
     },
     "gangnammat": {
       "retained_records": 1287,
-      "seen_last_24h": 314,
+      "seen_last_24h": 296,
       "seen_last_48h": 314,
       "not_reverified_last_48h": 973,
       "full_coverage_proven": false
@@ -123,9 +123,9 @@
       "full_coverage_proven": false
     },
     "reviewnote": {
-      "retained_records": 6627,
-      "seen_last_24h": 1517,
-      "seen_last_48h": 2089,
+      "retained_records": 7383,
+      "seen_last_24h": 2273,
+      "seen_last_48h": 2845,
       "not_reverified_last_48h": 4538,
       "full_coverage_proven": false
     },
@@ -181,7 +181,7 @@
     "openreview": "2027-01-02T14:52:22.009940+09:00",
     "popomon": "2027-01-02T16:47:36.440242+09:00",
     "realreview": "2027-01-02T15:59:37.863992+09:00",
-    "reviewnote": "2027-01-02T14:52:22.009940+09:00",
+    "reviewnote": "2027-01-02T18:20:43.138854+09:00",
     "reviewplace": "2027-01-02T14:52:22.009940+09:00",
     "revu": "2027-01-02T16:47:36.440242+09:00",
     "ringble": "2026-12-16T20:40:12.274927+09:00",
@@ -189,17 +189,17 @@
     "tqueens": "2027-01-02T14:52:22.009940+09:00"
   },
   "media_counts": {
-    "네이버클립": 3705,
-    "블로그": 7845,
+    "네이버클립": 3802,
+    "블로그": 8503,
     "쇼츠": 18,
     "스레드": 1,
     "유튜브": 23,
-    "인스타그램": 3626,
+    "인스타그램": 3724,
     "틱톡": 9
   },
   "media_unknown": 3325,
   "deadline_unknown": 66,
-  "images_present": 17359,
+  "images_present": 18115,
   "images_missing": 42,
   "images_missing_sources": {
     "revu": 42
@@ -325,8 +325,8 @@
       "deadline_unknown": 34
     },
     "reviewnote": {
-      "records": 6627,
-      "images_present": 6627,
+      "records": 7383,
+      "images_present": 7383,
       "images_missing": 0,
       "media_unknown": 0,
       "deadline_unknown": 0
